@@ -1,6 +1,7 @@
 weld_id,pair_id,second_image,review_reason
 dry_run_w0001,,,낮은 신뢰도;강한 반사
 dry_run_w0002,dry_run_p0002,data/weld/dry_run/images/dry_run_0002_r2.png,낮은 신뢰도;강한 반사
+dry_run_w0005,dry_run_p0005,data/weld/dry_run/images/dry_run_0005_r2.png,낮은 신뢰도
 dry_run_w0006,dry_run_p0006,data/weld/dry_run/images/dry_run_0006_r2.png,낮은 신뢰도
 dry_run_w0007,,,강한 반사
 dry_run_w0008,dry_run_p0008,data/weld/dry_run/images/dry_run_0008_r2.png,낮은 신뢰도

@@ -69,8 +69,8 @@ python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconc
 
 ## 현재 상태와 남은 일
 
-- 판정 설정은 v2 이다. dev, eval 모두 게이트 5개를 통과하지만, v2 개정 뒤 eval 총비용이 288 에서 466 으로
-  늘었다(결함 최종 합격 0 -> 2). 경위와 숫자는 `docs/REPORT.md` 8절에 있다.
+- 판정 설정은 v3 이다(값은 v1 과 같음). dev, eval 모두 게이트 5개를 통과한다. v2 로 개정했다가 eval 에서
+  결함 2건을 놓쳐 되돌린 경위는 `docs/REPORT.md` 8절에 있다.
 - 검사자 판정(`outputs/reconcile/inspector_labels.csv`)은 사람이 아니라 AI 보조 판정으로 채워져 있다.
 - 탐지 방법은 규칙 기반 영상 처리(`rule_saliency`)이다. 딥러닝 검출 모델 미세조정(보너스 5,
   `weld_inspection.train`)은 아직 없다.

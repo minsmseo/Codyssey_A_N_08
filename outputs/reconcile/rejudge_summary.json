@@ -47,14 +47,14 @@
     }
   },
   "after": {
-    "disagreements": 7,
-    "reinspections": 44,
-    "total_cost": 236,
+    "disagreements": 8,
+    "reinspections": 43,
+    "total_cost": 262,
     "gate_results": [
       {
         "name": "defect_detection",
-        "count": 27,
-        "value": 27,
+        "count": 29,
+        "value": 29,
         "threshold": 14,
         "passed": true
       },
@@ -67,28 +67,28 @@
       },
       {
         "name": "normal_final_reject",
-        "count": 6,
-        "value": 6,
+        "count": 8,
+        "value": 8,
         "threshold": 24,
         "passed": true
       },
       {
         "name": "reinspections",
-        "count": 44,
-        "value": 44,
+        "count": 42,
+        "value": 42,
         "threshold": 50,
         "passed": true
       },
       {
         "name": "total_cost",
-        "count": 52,
-        "value": 466,
+        "count": 50,
+        "value": 288,
         "threshold": 900,
         "passed": true
       }
     ],
     "by_type": {
-      "ai_false_reject": 2,
+      "ai_false_reject": 3,
       "inspector_missed_defect": 3,
       "inspector_over_reject": 2
     }

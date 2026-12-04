@@ -4,11 +4,11 @@ peer_challenge_0002_r1,peer_challenge_w0002,재검,강한 반사,0.3764,rule_sal
 peer_challenge_0003_r1,peer_challenge_w0003,재검,강한 반사,0.4072,rule_saliency
 peer_challenge_0004_r1,peer_challenge_w0004,재검,낮은 신뢰도,0.5621,rule_saliency
 peer_challenge_0005_r1,peer_challenge_w0005,불합격,max_confidence>=fail_threshold,0.7477,rule_saliency
-peer_challenge_0006_r1,peer_challenge_w0006,재검,낮은 신뢰도,0.6972,rule_saliency
+peer_challenge_0006_r1,peer_challenge_w0006,불합격,max_confidence>=fail_threshold,0.6972,rule_saliency
 peer_challenge_0007_r1,peer_challenge_w0007,재검,낮은 신뢰도,0.6584,rule_saliency
 peer_challenge_0008_r1,peer_challenge_w0008,재검,낮은 신뢰도,0.5971,rule_saliency
 peer_challenge_0009_r1,peer_challenge_w0009,재검,낮은 신뢰도,0.5921,rule_saliency
-peer_challenge_0010_r1,peer_challenge_w0010,재검,강한 반사,0.5121,rule_saliency
+peer_challenge_0010_r1,peer_challenge_w0010,재검,낮은 신뢰도;강한 반사,0.5121,rule_saliency
 peer_challenge_0011_r1,peer_challenge_w0011,재검,낮은 신뢰도,0.6452,rule_saliency
 peer_challenge_0012_r1,peer_challenge_w0012,불합격,max_confidence>=fail_threshold,0.8752,rule_saliency
 peer_challenge_0013_r1,peer_challenge_w0013,재검,낮은 신뢰도,0.6502,rule_saliency
@@ -18,16 +18,16 @@ peer_challenge_0016_r1,peer_challenge_w0016,재검,낮은 신뢰도,0.5913,rule_
 peer_challenge_0017_r1,peer_challenge_w0017,재검,낮은 신뢰도,0.6007,rule_saliency
 peer_challenge_0018_r1,peer_challenge_w0018,불합격,max_confidence>=fail_threshold,0.7755,rule_saliency
 peer_challenge_0019_r1,peer_challenge_w0019,재검,낮은 신뢰도,0.5831,rule_saliency
-peer_challenge_0020_r1,peer_challenge_w0020,재검,낮은 신뢰도,0.6719,rule_saliency
+peer_challenge_0020_r1,peer_challenge_w0020,불합격,max_confidence>=fail_threshold,0.6719,rule_saliency
 peer_challenge_0021_r1,peer_challenge_w0021,불합격,max_confidence>=fail_threshold,0.7370,rule_saliency
 peer_challenge_0022_r1,peer_challenge_w0022,재검,낮은 신뢰도,0.5697,rule_saliency
-peer_challenge_0023_r1,peer_challenge_w0023,재검,낮은 신뢰도,0.6641,rule_saliency
+peer_challenge_0023_r1,peer_challenge_w0023,불합격,max_confidence>=fail_threshold,0.6641,rule_saliency
 peer_challenge_0024_r1,peer_challenge_w0024,재검,낮은 신뢰도,0.6203,rule_saliency
 peer_challenge_0025_r1,peer_challenge_w0025,재검,낮은 신뢰도,0.5840,rule_saliency
 peer_challenge_0026_r1,peer_challenge_w0026,재검,낮은 신뢰도;강한 반사,0.5279,rule_saliency
 peer_challenge_0027_r1,peer_challenge_w0027,재검,낮은 신뢰도,0.6482,rule_saliency
 peer_challenge_0028_r1,peer_challenge_w0028,불합격,max_confidence>=fail_threshold,0.8913,rule_saliency
-peer_challenge_0029_r1,peer_challenge_w0029,재검,낮은 신뢰도,0.6866,rule_saliency
+peer_challenge_0029_r1,peer_challenge_w0029,불합격,max_confidence>=fail_threshold,0.6866,rule_saliency
 peer_challenge_0030_r1,peer_challenge_w0030,재검,낮은 신뢰도,0.6107,rule_saliency
 peer_challenge_0031_r1,peer_challenge_w0031,재검,낮은 신뢰도,0.6014,rule_saliency
 peer_challenge_0032_r1,peer_challenge_w0032,자동 합격,max_confidence<pass_threshold,0.3925,rule_saliency
@@ -41,33 +41,33 @@ peer_challenge_0039_r1,peer_challenge_w0039,재검,낮은 신뢰도,0.5710,rule_
 peer_challenge_0040_r1,peer_challenge_w0040,불합격,max_confidence>=fail_threshold,0.7848,rule_saliency
 peer_challenge_0041_r1,peer_challenge_w0041,재검,낮은 신뢰도,0.6020,rule_saliency
 peer_challenge_0042_r1,peer_challenge_w0042,자동 합격,max_confidence<pass_threshold,0.4545,rule_saliency
-peer_challenge_0043_r1,peer_challenge_w0043,재검,낮은 신뢰도,0.6772,rule_saliency
+peer_challenge_0043_r1,peer_challenge_w0043,불합격,max_confidence>=fail_threshold,0.6772,rule_saliency
 peer_challenge_0044_r1,peer_challenge_w0044,자동 합격,max_confidence<pass_threshold,0.4531,rule_saliency
 peer_challenge_0045_r1,peer_challenge_w0045,재검,낮은 신뢰도,0.6452,rule_saliency
 peer_challenge_0046_r1,peer_challenge_w0046,재검,낮은 신뢰도,0.5967,rule_saliency
 peer_challenge_0047_r1,peer_challenge_w0047,재검,강한 반사,0.4792,rule_saliency
 peer_challenge_0048_r1,peer_challenge_w0048,자동 합격,max_confidence<pass_threshold,0.3794,rule_saliency
 peer_challenge_0049_r1,peer_challenge_w0049,불합격,max_confidence>=fail_threshold,0.7962,rule_saliency
-peer_challenge_0050_r1,peer_challenge_w0050,재검,낮은 신뢰도,0.6977,rule_saliency
+peer_challenge_0050_r1,peer_challenge_w0050,불합격,max_confidence>=fail_threshold,0.6977,rule_saliency
 peer_challenge_0051_r1,peer_challenge_w0051,자동 합격,max_confidence<pass_threshold,0.3837,rule_saliency
 peer_challenge_0052_r1,peer_challenge_w0052,재검,낮은 신뢰도,0.5698,rule_saliency
 peer_challenge_0053_r1,peer_challenge_w0053,불합격,max_confidence>=fail_threshold,0.7652,rule_saliency
 peer_challenge_0054_r1,peer_challenge_w0054,재검,낮은 신뢰도,0.6194,rule_saliency
 peer_challenge_0055_r1,peer_challenge_w0055,재검,낮은 신뢰도;강한 반사,0.6144,rule_saliency
 peer_challenge_0056_r1,peer_challenge_w0056,불합격,max_confidence>=fail_threshold,0.8348,rule_saliency
-peer_challenge_0057_r1,peer_challenge_w0057,재검,낮은 신뢰도,0.6845,rule_saliency
+peer_challenge_0057_r1,peer_challenge_w0057,불합격,max_confidence>=fail_threshold,0.6845,rule_saliency
 peer_challenge_0058_r1,peer_challenge_w0058,재검,낮은 신뢰도,0.5894,rule_saliency
 peer_challenge_0059_r1,peer_challenge_w0059,불합격,max_confidence>=fail_threshold,0.7418,rule_saliency
 peer_challenge_0060_r1,peer_challenge_w0060,재검,낮은 신뢰도,0.5317,rule_saliency
-peer_challenge_0061_r1,peer_challenge_w0061,자동 합격,max_confidence<pass_threshold,0.5081,rule_saliency
+peer_challenge_0061_r1,peer_challenge_w0061,재검,낮은 신뢰도,0.5081,rule_saliency
 peer_challenge_0062_r1,peer_challenge_w0062,재검,강한 반사,0.4774,rule_saliency
 peer_challenge_0063_r1,peer_challenge_w0063,재검,낮은 신뢰도,0.5658,rule_saliency
 peer_challenge_0064_r1,peer_challenge_w0064,재검,낮은 신뢰도;강한 반사,0.6212,rule_saliency
-peer_challenge_0065_r1,peer_challenge_w0065,자동 합격,max_confidence<pass_threshold,0.5043,rule_saliency
+peer_challenge_0065_r1,peer_challenge_w0065,재검,낮은 신뢰도,0.5043,rule_saliency
 peer_challenge_0066_r1,peer_challenge_w0066,자동 합격,max_confidence<pass_threshold,0.4282,rule_saliency
 peer_challenge_0067_r1,peer_challenge_w0067,재검,낮은 신뢰도,0.5722,rule_saliency
 peer_challenge_0068_r1,peer_challenge_w0068,불합격,max_confidence>=fail_threshold,0.8365,rule_saliency
-peer_challenge_0069_r1,peer_challenge_w0069,자동 합격,max_confidence<pass_threshold,0.4858,rule_saliency
+peer_challenge_0069_r1,peer_challenge_w0069,재검,낮은 신뢰도,0.4858,rule_saliency
 peer_challenge_0070_r1,peer_challenge_w0070,자동 합격,max_confidence<pass_threshold,0.4539,rule_saliency
 peer_challenge_0071_r1,peer_challenge_w0071,불합격,max_confidence>=fail_threshold,0.7959,rule_saliency
 peer_challenge_0072_r1,peer_challenge_w0072,재검,낮은 신뢰도,0.5970,rule_saliency

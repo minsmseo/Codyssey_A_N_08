@@ -12,9 +12,9 @@ eval_0010_r1,eval_w0010,재검,낮은 신뢰도,0.5615,rule_saliency
 eval_0011_r1,eval_w0011,재검,낮은 신뢰도,0.5221,rule_saliency
 eval_0012_r1,eval_w0012,자동 합격,max_confidence<pass_threshold,0.3427,rule_saliency
 eval_0013_r1,eval_w0013,자동 합격,max_confidence<pass_threshold,0.4632,rule_saliency
-eval_0014_r1,eval_w0014,재검,낮은 신뢰도,0.6842,rule_saliency
+eval_0014_r1,eval_w0014,불합격,max_confidence>=fail_threshold,0.6842,rule_saliency
 eval_0015_r1,eval_w0015,불합격,max_confidence>=fail_threshold,0.8578,rule_saliency
-eval_0016_r1,eval_w0016,자동 합격,max_confidence<pass_threshold,0.5190,rule_saliency
+eval_0016_r1,eval_w0016,재검,낮은 신뢰도,0.5190,rule_saliency
 eval_0017_r1,eval_w0017,불합격,max_confidence>=fail_threshold,0.7072,rule_saliency
 eval_0018_r1,eval_w0018,재검,낮은 신뢰도,0.5489,rule_saliency
 eval_0019_r1,eval_w0019,불합격,max_confidence>=fail_threshold,0.7059,rule_saliency
@@ -27,9 +27,9 @@ eval_0025_r1,eval_w0025,재검,낮은 신뢰도,0.6081,rule_saliency
 eval_0026_r1,eval_w0026,불합격,max_confidence>=fail_threshold,0.8004,rule_saliency
 eval_0027_r1,eval_w0027,불합격,max_confidence>=fail_threshold,0.7095,rule_saliency
 eval_0028_r1,eval_w0028,불합격,max_confidence>=fail_threshold,0.7114,rule_saliency
-eval_0029_r1,eval_w0029,재검,낮은 신뢰도,0.6952,rule_saliency
+eval_0029_r1,eval_w0029,불합격,max_confidence>=fail_threshold,0.6952,rule_saliency
 eval_0030_r1,eval_w0030,재검,강한 반사,0.4762,rule_saliency
-eval_0031_r1,eval_w0031,자동 합격,max_confidence<pass_threshold,0.4822,rule_saliency
+eval_0031_r1,eval_w0031,재검,낮은 신뢰도,0.4822,rule_saliency
 eval_0032_r1,eval_w0032,재검,낮은 신뢰도,0.5874,rule_saliency
 eval_0033_r1,eval_w0033,불합격,max_confidence>=fail_threshold,0.7615,rule_saliency
 eval_0034_r1,eval_w0034,재검,낮은 신뢰도;강한 반사,0.5454,rule_saliency
@@ -43,7 +43,7 @@ eval_0041_r1,eval_w0041,재검,낮은 신뢰도;강한 반사,0.6246,rule_salien
 eval_0042_r1,eval_w0042,재검,낮은 신뢰도,0.5795,rule_saliency
 eval_0043_r1,eval_w0043,불합격,max_confidence>=fail_threshold,0.8909,rule_saliency
 eval_0044_r1,eval_w0044,재검,낮은 신뢰도,0.5261,rule_saliency
-eval_0045_r1,eval_w0045,자동 합격,max_confidence<pass_threshold,0.4870,rule_saliency
+eval_0045_r1,eval_w0045,재검,낮은 신뢰도,0.4870,rule_saliency
 eval_0046_r1,eval_w0046,재검,낮은 신뢰도,0.5479,rule_saliency
 eval_0047_r1,eval_w0047,재검,낮은 신뢰도;강한 반사,0.5972,rule_saliency
 eval_0048_r1,eval_w0048,재검,낮은 신뢰도,0.6028,rule_saliency
@@ -56,20 +56,20 @@ eval_0054_r1,eval_w0054,자동 합격,max_confidence<pass_threshold,0.3064,rule_
 eval_0055_r1,eval_w0055,불합격,max_confidence>=fail_threshold,0.7635,rule_saliency
 eval_0056_r1,eval_w0056,자동 합격,max_confidence<pass_threshold,0.4674,rule_saliency
 eval_0057_r1,eval_w0057,불합격,max_confidence>=fail_threshold,0.7834,rule_saliency
-eval_0058_r1,eval_w0058,재검,강한 반사,0.5065,rule_saliency
+eval_0058_r1,eval_w0058,재검,낮은 신뢰도;강한 반사,0.5065,rule_saliency
 eval_0059_r1,eval_w0059,재검,낮은 신뢰도,0.6415,rule_saliency
-eval_0060_r1,eval_w0060,재검,낮은 신뢰도,0.6668,rule_saliency
+eval_0060_r1,eval_w0060,불합격,max_confidence>=fail_threshold,0.6668,rule_saliency
 eval_0061_r1,eval_w0061,재검,낮은 신뢰도,0.6423,rule_saliency
 eval_0062_r1,eval_w0062,재검,낮은 신뢰도,0.6156,rule_saliency
 eval_0063_r1,eval_w0063,불합격,max_confidence>=fail_threshold,0.7527,rule_saliency
 eval_0064_r1,eval_w0064,불합격,max_confidence>=fail_threshold,0.7039,rule_saliency
 eval_0065_r1,eval_w0065,재검,낮은 신뢰도,0.5894,rule_saliency
-eval_0066_r1,eval_w0066,재검,낮은 신뢰도,0.6717,rule_saliency
-eval_0067_r1,eval_w0067,재검,낮은 신뢰도,0.6678,rule_saliency
+eval_0066_r1,eval_w0066,불합격,max_confidence>=fail_threshold,0.6717,rule_saliency
+eval_0067_r1,eval_w0067,불합격,max_confidence>=fail_threshold,0.6678,rule_saliency
 eval_0068_r1,eval_w0068,재검,낮은 신뢰도;강한 반사,0.5336,rule_saliency
 eval_0069_r1,eval_w0069,불합격,max_confidence>=fail_threshold,0.8977,rule_saliency
-eval_0070_r1,eval_w0070,재검,낮은 신뢰도,0.6801,rule_saliency
-eval_0071_r1,eval_w0071,자동 합격,max_confidence<pass_threshold,0.4949,rule_saliency
+eval_0070_r1,eval_w0070,불합격,max_confidence>=fail_threshold,0.6801,rule_saliency
+eval_0071_r1,eval_w0071,재검,낮은 신뢰도,0.4949,rule_saliency
 eval_0072_r1,eval_w0072,재검,낮은 신뢰도;강한 반사,0.5633,rule_saliency
 eval_0073_r1,eval_w0073,재검,낮은 신뢰도;강한 반사,0.5802,rule_saliency
 eval_0074_r1,eval_w0074,불합격,max_confidence>=fail_threshold,0.7509,rule_saliency

@@ -1,7 +1,7 @@
 # 결과 보고서
 
-1~7절은 판정 설정 `configs/thresholds.yaml` version v1 기준으로 처음 평가한 결과이고, 8절이 불일치 수집 뒤 v2 로 개정해 다시 잰 결과다.
-현재 저장소의 `configs/thresholds.yaml` 과 `outputs/` 는 v2 상태다.
+현재 판정 설정은 `configs/thresholds.yaml` version v3 이며 값은 v1 과 같다(`pass_threshold` 0.48, `fail_threshold` 0.66).
+1~7절의 숫자가 현재 `outputs/` 와 일치한다. 8절은 불일치 수집 뒤 v2 로 개정했다가 v3 로 되돌린 경위다.
 
 ## 1. 탐지 방법과 점수
 
@@ -90,7 +90,7 @@ eval
 - 공개 사진은 균일 조명의 고정 촬영이고 조건은 합성이다. 복잡한 현장을 검증한 결과로 일반화하지 않는다.
 - IoU 0.3 은 교육용 위치 일치 기준이며 산업 결함 허용 기준이 아니다.
 
-## 8. 불일치 수집과 개정 (v1 -> v2)
+## 8. 불일치 수집과 개정 (v1 -> v2 -> v3)
 
 ### 검사자 표본과 불일치
 
@@ -130,7 +130,7 @@ eval
 
 `fail_threshold` 만 올리면 dev 재검이 50건으로 상한 44 를 넘는다. 그래서 `pass_threshold` 도 함께 올렸다.
 
-### 재판정 결과 (`outputs/reconcile/rejudge_summary.json`)
+### v2 재판정 결과 (`outputs/reconcile/rejudge_summary_v2.json`)
 
 | 항목 | v1 | v2 |
 | --- | --- | --- |
@@ -150,10 +150,19 @@ AI 만 불합격 사례는 임계값보다 탐지기 자체(비드 경계를 결
 
 변형 실행(v2): `seed:20260901` 총비용 474(결함 최종 합격 2), `cost:miss=120,reject=20,review=6` 총비용 624. 둘 다 게이트 통과.
 
+### v3: v1 값으로 되돌림
+
+- v2 재측정에서 eval 결함 최종 합격이 0 에서 2 로 늘어, 놓침을 재검보다 무겁게 보는 원칙에 따라
+  `pass_threshold` 0.48, `fail_threshold` 0.66 으로 되돌리고 v3 으로 기록했다(`criteria_revisions.csv`).
+- **이 결정은 eval 결과를 본 뒤에 내렸다.** 그래서 v3 의 eval 수치는 한 번 들여다본 뒤의 값이며,
+  처음 평가(v1)와 숫자가 같다는 점 외에 새로운 근거가 되지는 않는다.
+- `rejudge_summary.json` 은 v1 과 v3 을 비교한 것으로 전후가 같다(표본 불일치 8, dev 재검 43, dev 총비용 262,
+  eval 게이트 5개 통과). v2 와의 비교는 `rejudge_summary_v2.json`, `disagreements_after_v2.csv` 에 남겼다.
+- 변형 실행(v3): `seed:20260901` 총비용 503(결함 최종 합격 2), `cost:miss=120,reject=20,review=6` 총비용 412.
+- 불일치 가운데 임계값으로 풀리지 않은 AI 만 불합격 3건은 탐지기 개선 과제로 남긴다.
+
 ## 9. 남은 일
 
-- v2 를 유지할지 v1 으로 되돌릴지 결정한다. eval 결과를 보고 임계값을 다시 고르면 eval 이 더는 최종 평가가
-  아니게 되므로, 되돌린다면 "놓침을 재검보다 무겁게 본다"는 원래 원칙을 근거로 삼는다.
 - 검사자 판정을 사람이 다시 입력한다(위 표본과 같은 36구역).
 - AI 만 불합격 사례를 줄이려면 임계값이 아니라 탐지기를 바꿔야 한다. 딥러닝 검출 모델(보너스 5)은 미구현이며
   `weld_inspection/detector.py` 의 `build_detector` 에 연결 자리만 있다.

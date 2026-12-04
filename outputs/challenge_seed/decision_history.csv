@@ -1,125 +1,121 @@
 weld_id,seq,decision,actor,changed_at
-peer_challenge_w0001,1,자동 합격,system,2026-12-04T10:37:11.010836Z
-peer_challenge_w0002,1,재검,system,2026-12-04T10:37:11.010874Z
-peer_challenge_w0002,2,합격,mock_annotation_review,2026-12-04T10:37:11.010887Z
-peer_challenge_w0003,1,재검,system,2026-12-04T10:37:11.010894Z
-peer_challenge_w0003,2,합격,mock_annotation_review,2026-12-04T10:37:11.010900Z
-peer_challenge_w0004,1,재검,system,2026-12-04T10:37:11.010905Z
-peer_challenge_w0004,2,합격,mock_annotation_review,2026-12-04T10:37:11.024369Z
-peer_challenge_w0005,1,불합격,system,2026-12-04T10:37:11.024392Z
-peer_challenge_w0006,1,재검,system,2026-12-04T10:37:11.024399Z
-peer_challenge_w0006,2,불합격,mock_annotation_review,2026-12-04T10:37:11.035524Z
-peer_challenge_w0007,1,재검,system,2026-12-04T10:37:11.035542Z
-peer_challenge_w0007,2,합격,mock_annotation_review,2026-12-04T10:37:11.035548Z
-peer_challenge_w0008,1,재검,system,2026-12-04T10:37:11.035552Z
-peer_challenge_w0008,2,합격,mock_annotation_review,2026-12-04T10:37:11.044822Z
-peer_challenge_w0009,1,재검,system,2026-12-04T10:37:11.044852Z
-peer_challenge_w0009,2,합격,mock_annotation_review,2026-12-04T10:37:11.044862Z
-peer_challenge_w0010,1,재검,system,2026-12-04T10:37:11.044869Z
-peer_challenge_w0010,2,합격,mock_annotation_review,2026-12-04T10:37:11.056613Z
-peer_challenge_w0011,1,재검,system,2026-12-04T10:37:11.056634Z
-peer_challenge_w0011,2,불합격,mock_annotation_review,2026-12-04T10:37:11.056643Z
-peer_challenge_w0012,1,불합격,system,2026-12-04T10:37:11.056648Z
-peer_challenge_w0013,1,재검,system,2026-12-04T10:37:11.056653Z
-peer_challenge_w0013,2,합격,mock_annotation_review,2026-12-04T10:37:11.066890Z
-peer_challenge_w0014,1,불합격,system,2026-12-04T10:37:11.066930Z
-peer_challenge_w0015,1,재검,system,2026-12-04T10:37:11.066943Z
-peer_challenge_w0015,2,불합격,mock_annotation_review,2026-12-04T10:37:11.066953Z
-peer_challenge_w0016,1,재검,system,2026-12-04T10:37:11.066961Z
-peer_challenge_w0016,2,합격,mock_annotation_review,2026-12-04T10:37:11.066968Z
-peer_challenge_w0017,1,재검,system,2026-12-04T10:37:11.066975Z
-peer_challenge_w0017,2,불합격,mock_annotation_review,2026-12-04T10:37:11.066983Z
-peer_challenge_w0018,1,불합격,system,2026-12-04T10:37:11.066991Z
-peer_challenge_w0019,1,재검,system,2026-12-04T10:37:11.066999Z
-peer_challenge_w0019,2,불합격,mock_annotation_review,2026-12-04T10:37:11.067005Z
-peer_challenge_w0020,1,재검,system,2026-12-04T10:37:11.067012Z
-peer_challenge_w0020,2,불합격,mock_annotation_review,2026-12-04T10:37:11.082099Z
-peer_challenge_w0021,1,불합격,system,2026-12-04T10:37:11.082133Z
-peer_challenge_w0022,1,재검,system,2026-12-04T10:37:11.082143Z
-peer_challenge_w0022,2,합격,mock_annotation_review,2026-12-04T10:37:11.096822Z
-peer_challenge_w0023,1,재검,system,2026-12-04T10:37:11.096875Z
-peer_challenge_w0023,2,합격,mock_annotation_review,2026-12-04T10:37:11.111064Z
-peer_challenge_w0024,1,재검,system,2026-12-04T10:37:11.111101Z
-peer_challenge_w0024,2,합격,mock_annotation_review,2026-12-04T10:37:11.124077Z
-peer_challenge_w0025,1,재검,system,2026-12-04T10:37:11.124101Z
-peer_challenge_w0025,2,불합격,mock_annotation_review,2026-12-04T10:37:11.132997Z
-peer_challenge_w0026,1,재검,system,2026-12-04T10:37:11.133028Z
-peer_challenge_w0026,2,불합격,mock_annotation_review,2026-12-04T10:37:11.133038Z
-peer_challenge_w0027,1,재검,system,2026-12-04T10:37:11.133045Z
-peer_challenge_w0027,2,불합격,mock_annotation_review,2026-12-04T10:37:11.147666Z
-peer_challenge_w0028,1,불합격,system,2026-12-04T10:37:11.147729Z
-peer_challenge_w0029,1,재검,system,2026-12-04T10:37:11.147745Z
-peer_challenge_w0029,2,합격,mock_annotation_review,2026-12-04T10:37:11.164751Z
-peer_challenge_w0030,1,재검,system,2026-12-04T10:37:11.164796Z
-peer_challenge_w0030,2,합격,mock_annotation_review,2026-12-04T10:37:11.180562Z
-peer_challenge_w0031,1,재검,system,2026-12-04T10:37:11.180587Z
-peer_challenge_w0031,2,합격,mock_annotation_review,2026-12-04T10:37:11.180594Z
-peer_challenge_w0032,1,자동 합격,system,2026-12-04T10:37:11.180598Z
-peer_challenge_w0033,1,재검,system,2026-12-04T10:37:11.180601Z
-peer_challenge_w0033,2,불합격,mock_annotation_review,2026-12-04T10:37:11.193937Z
-peer_challenge_w0034,1,자동 합격,system,2026-12-04T10:37:11.193969Z
-peer_challenge_w0035,1,불합격,system,2026-12-04T10:37:11.193981Z
-peer_challenge_w0036,1,재검,system,2026-12-04T10:37:11.193990Z
-peer_challenge_w0036,2,합격,mock_annotation_review,2026-12-04T10:37:11.210957Z
-peer_challenge_w0037,1,불합격,system,2026-12-04T10:37:11.210997Z
-peer_challenge_w0038,1,불합격,system,2026-12-04T10:37:11.211003Z
-peer_challenge_w0039,1,재검,system,2026-12-04T10:37:11.211009Z
-peer_challenge_w0039,2,합격,mock_annotation_review,2026-12-04T10:37:11.222173Z
-peer_challenge_w0040,1,불합격,system,2026-12-04T10:37:11.222370Z
-peer_challenge_w0041,1,재검,system,2026-12-04T10:37:11.222384Z
-peer_challenge_w0041,2,불합격,mock_annotation_review,2026-12-04T10:37:11.237634Z
-peer_challenge_w0042,1,자동 합격,system,2026-12-04T10:37:11.237688Z
-peer_challenge_w0043,1,재검,system,2026-12-04T10:37:11.237703Z
-peer_challenge_w0043,2,불합격,mock_annotation_review,2026-12-04T10:37:11.253636Z
-peer_challenge_w0044,1,자동 합격,system,2026-12-04T10:37:11.253679Z
-peer_challenge_w0045,1,재검,system,2026-12-04T10:37:11.253693Z
-peer_challenge_w0045,2,불합격,mock_annotation_review,2026-12-04T10:37:11.253702Z
-peer_challenge_w0046,1,재검,system,2026-12-04T10:37:11.253710Z
-peer_challenge_w0046,2,불합격,mock_annotation_review,2026-12-04T10:37:11.272189Z
-peer_challenge_w0047,1,재검,system,2026-12-04T10:37:11.272240Z
-peer_challenge_w0047,2,합격,mock_annotation_review,2026-12-04T10:37:11.287652Z
-peer_challenge_w0048,1,자동 합격,system,2026-12-04T10:37:11.287684Z
-peer_challenge_w0049,1,불합격,system,2026-12-04T10:37:11.287693Z
-peer_challenge_w0050,1,재검,system,2026-12-04T10:37:11.287699Z
-peer_challenge_w0050,2,합격,mock_annotation_review,2026-12-04T10:37:11.301323Z
-peer_challenge_w0051,1,자동 합격,system,2026-12-04T10:37:11.301366Z
-peer_challenge_w0052,1,재검,system,2026-12-04T10:37:11.301382Z
-peer_challenge_w0052,2,합격,mock_annotation_review,2026-12-04T10:37:11.301393Z
-peer_challenge_w0053,1,불합격,system,2026-12-04T10:37:11.301401Z
-peer_challenge_w0054,1,재검,system,2026-12-04T10:37:11.301411Z
-peer_challenge_w0054,2,합격,mock_annotation_review,2026-12-04T10:37:11.301420Z
-peer_challenge_w0055,1,재검,system,2026-12-04T10:37:11.301428Z
-peer_challenge_w0055,2,불합격,mock_annotation_review,2026-12-04T10:37:11.301436Z
-peer_challenge_w0056,1,불합격,system,2026-12-04T10:37:11.301445Z
-peer_challenge_w0057,1,재검,system,2026-12-04T10:37:11.301454Z
-peer_challenge_w0057,2,불합격,mock_annotation_review,2026-12-04T10:37:11.315176Z
-peer_challenge_w0058,1,재검,system,2026-12-04T10:37:11.315203Z
-peer_challenge_w0058,2,불합격,mock_annotation_review,2026-12-04T10:37:11.330560Z
-peer_challenge_w0059,1,불합격,system,2026-12-04T10:37:11.330602Z
-peer_challenge_w0060,1,재검,system,2026-12-04T10:37:11.330612Z
-peer_challenge_w0060,2,합격,mock_annotation_review,2026-12-04T10:37:11.344313Z
-peer_challenge_w0061,1,자동 합격,system,2026-12-04T10:37:11.344349Z
-peer_challenge_w0062,1,재검,system,2026-12-04T10:37:11.344361Z
-peer_challenge_w0062,2,불합격,mock_annotation_review,2026-12-04T10:37:11.360664Z
-peer_challenge_w0063,1,재검,system,2026-12-04T10:37:11.360712Z
-peer_challenge_w0063,2,합격,mock_annotation_review,2026-12-04T10:37:11.376719Z
-peer_challenge_w0064,1,재검,system,2026-12-04T10:37:11.376764Z
-peer_challenge_w0064,2,합격,mock_annotation_review,2026-12-04T10:37:11.393738Z
-peer_challenge_w0065,1,자동 합격,system,2026-12-04T10:37:11.393780Z
-peer_challenge_w0066,1,자동 합격,system,2026-12-04T10:37:11.393794Z
-peer_challenge_w0067,1,재검,system,2026-12-04T10:37:11.393801Z
-peer_challenge_w0067,2,불합격,mock_annotation_review,2026-12-04T10:37:11.393811Z
-peer_challenge_w0068,1,불합격,system,2026-12-04T10:37:11.393819Z
-peer_challenge_w0069,1,자동 합격,system,2026-12-04T10:37:11.393826Z
-peer_challenge_w0070,1,자동 합격,system,2026-12-04T10:37:11.393833Z
-peer_challenge_w0071,1,불합격,system,2026-12-04T10:37:11.393840Z
-peer_challenge_w0072,1,재검,system,2026-12-04T10:37:11.393846Z
-peer_challenge_w0072,2,불합격,mock_annotation_review,2026-12-04T10:37:11.393852Z
-peer_challenge_w0073,1,불합격,system,2026-12-04T10:37:11.393858Z
-peer_challenge_w0074,1,재검,system,2026-12-04T10:37:11.393865Z
-peer_challenge_w0074,2,합격,mock_annotation_review,2026-12-04T10:37:11.393870Z
-peer_challenge_w0075,1,재검,system,2026-12-04T10:37:11.393876Z
-peer_challenge_w0075,2,불합격,mock_annotation_review,2026-12-04T10:37:11.409293Z
-peer_challenge_w0076,1,자동 합격,system,2026-12-04T10:37:11.409357Z
-peer_challenge_w0077,1,불합격,system,2026-12-04T10:37:11.409374Z
-peer_challenge_w0078,1,불합격,system,2026-12-04T10:37:11.409389Z
+peer_challenge_w0001,1,자동 합격,system,2026-12-04T10:39:50.337035Z
+peer_challenge_w0002,1,재검,system,2026-12-04T10:39:50.337063Z
+peer_challenge_w0002,2,합격,mock_annotation_review,2026-12-04T10:39:50.337072Z
+peer_challenge_w0003,1,재검,system,2026-12-04T10:39:50.337078Z
+peer_challenge_w0003,2,합격,mock_annotation_review,2026-12-04T10:39:50.337082Z
+peer_challenge_w0004,1,재검,system,2026-12-04T10:39:50.337086Z
+peer_challenge_w0004,2,합격,mock_annotation_review,2026-12-04T10:39:50.352115Z
+peer_challenge_w0005,1,불합격,system,2026-12-04T10:39:50.352143Z
+peer_challenge_w0006,1,불합격,system,2026-12-04T10:39:50.352151Z
+peer_challenge_w0007,1,재검,system,2026-12-04T10:39:50.352157Z
+peer_challenge_w0007,2,합격,mock_annotation_review,2026-12-04T10:39:50.352164Z
+peer_challenge_w0008,1,재검,system,2026-12-04T10:39:50.352169Z
+peer_challenge_w0008,2,합격,mock_annotation_review,2026-12-04T10:39:50.363247Z
+peer_challenge_w0009,1,재검,system,2026-12-04T10:39:50.363276Z
+peer_challenge_w0009,2,합격,mock_annotation_review,2026-12-04T10:39:50.363284Z
+peer_challenge_w0010,1,재검,system,2026-12-04T10:39:50.363290Z
+peer_challenge_w0010,2,합격,mock_annotation_review,2026-12-04T10:39:50.379009Z
+peer_challenge_w0011,1,재검,system,2026-12-04T10:39:50.379072Z
+peer_challenge_w0011,2,불합격,mock_annotation_review,2026-12-04T10:39:50.379089Z
+peer_challenge_w0012,1,불합격,system,2026-12-04T10:39:50.379098Z
+peer_challenge_w0013,1,재검,system,2026-12-04T10:39:50.379110Z
+peer_challenge_w0013,2,합격,mock_annotation_review,2026-12-04T10:39:50.392339Z
+peer_challenge_w0014,1,불합격,system,2026-12-04T10:39:50.392373Z
+peer_challenge_w0015,1,재검,system,2026-12-04T10:39:50.392381Z
+peer_challenge_w0015,2,불합격,mock_annotation_review,2026-12-04T10:39:50.392388Z
+peer_challenge_w0016,1,재검,system,2026-12-04T10:39:50.392393Z
+peer_challenge_w0016,2,합격,mock_annotation_review,2026-12-04T10:39:50.392399Z
+peer_challenge_w0017,1,재검,system,2026-12-04T10:39:50.392405Z
+peer_challenge_w0017,2,불합격,mock_annotation_review,2026-12-04T10:39:50.392409Z
+peer_challenge_w0018,1,불합격,system,2026-12-04T10:39:50.392414Z
+peer_challenge_w0019,1,재검,system,2026-12-04T10:39:50.392419Z
+peer_challenge_w0019,2,불합격,mock_annotation_review,2026-12-04T10:39:50.392424Z
+peer_challenge_w0020,1,불합격,system,2026-12-04T10:39:50.392428Z
+peer_challenge_w0021,1,불합격,system,2026-12-04T10:39:50.392433Z
+peer_challenge_w0022,1,재검,system,2026-12-04T10:39:50.392437Z
+peer_challenge_w0022,2,합격,mock_annotation_review,2026-12-04T10:39:50.404876Z
+peer_challenge_w0023,1,불합격,system,2026-12-04T10:39:50.404925Z
+peer_challenge_w0024,1,재검,system,2026-12-04T10:39:50.404937Z
+peer_challenge_w0024,2,합격,mock_annotation_review,2026-12-04T10:39:50.416550Z
+peer_challenge_w0025,1,재검,system,2026-12-04T10:39:50.416588Z
+peer_challenge_w0025,2,불합격,mock_annotation_review,2026-12-04T10:39:50.431981Z
+peer_challenge_w0026,1,재검,system,2026-12-04T10:39:50.432023Z
+peer_challenge_w0026,2,불합격,mock_annotation_review,2026-12-04T10:39:50.432036Z
+peer_challenge_w0027,1,재검,system,2026-12-04T10:39:50.432043Z
+peer_challenge_w0027,2,불합격,mock_annotation_review,2026-12-04T10:39:50.445855Z
+peer_challenge_w0028,1,불합격,system,2026-12-04T10:39:50.445903Z
+peer_challenge_w0029,1,불합격,system,2026-12-04T10:39:50.445919Z
+peer_challenge_w0030,1,재검,system,2026-12-04T10:39:50.445929Z
+peer_challenge_w0030,2,합격,mock_annotation_review,2026-12-04T10:39:50.463586Z
+peer_challenge_w0031,1,재검,system,2026-12-04T10:39:50.463637Z
+peer_challenge_w0031,2,합격,mock_annotation_review,2026-12-04T10:39:50.463654Z
+peer_challenge_w0032,1,자동 합격,system,2026-12-04T10:39:50.463664Z
+peer_challenge_w0033,1,재검,system,2026-12-04T10:39:50.463675Z
+peer_challenge_w0033,2,불합격,mock_annotation_review,2026-12-04T10:39:50.477777Z
+peer_challenge_w0034,1,자동 합격,system,2026-12-04T10:39:50.477831Z
+peer_challenge_w0035,1,불합격,system,2026-12-04T10:39:50.477846Z
+peer_challenge_w0036,1,재검,system,2026-12-04T10:39:50.477855Z
+peer_challenge_w0036,2,합격,mock_annotation_review,2026-12-04T10:39:50.493195Z
+peer_challenge_w0037,1,불합격,system,2026-12-04T10:39:50.493262Z
+peer_challenge_w0038,1,불합격,system,2026-12-04T10:39:50.493282Z
+peer_challenge_w0039,1,재검,system,2026-12-04T10:39:50.493296Z
+peer_challenge_w0039,2,합격,mock_annotation_review,2026-12-04T10:39:50.507587Z
+peer_challenge_w0040,1,불합격,system,2026-12-04T10:39:50.507638Z
+peer_challenge_w0041,1,재검,system,2026-12-04T10:39:50.507652Z
+peer_challenge_w0041,2,불합격,mock_annotation_review,2026-12-04T10:39:50.524285Z
+peer_challenge_w0042,1,자동 합격,system,2026-12-04T10:39:50.524379Z
+peer_challenge_w0043,1,불합격,system,2026-12-04T10:39:50.524401Z
+peer_challenge_w0044,1,자동 합격,system,2026-12-04T10:39:50.524413Z
+peer_challenge_w0045,1,재검,system,2026-12-04T10:39:50.524424Z
+peer_challenge_w0045,2,불합격,mock_annotation_review,2026-12-04T10:39:50.524436Z
+peer_challenge_w0046,1,재검,system,2026-12-04T10:39:50.524446Z
+peer_challenge_w0046,2,불합격,mock_annotation_review,2026-12-04T10:39:50.544593Z
+peer_challenge_w0047,1,재검,system,2026-12-04T10:39:50.544652Z
+peer_challenge_w0047,2,합격,mock_annotation_review,2026-12-04T10:39:50.559857Z
+peer_challenge_w0048,1,자동 합격,system,2026-12-04T10:39:50.559916Z
+peer_challenge_w0049,1,불합격,system,2026-12-04T10:39:50.559931Z
+peer_challenge_w0050,1,불합격,system,2026-12-04T10:39:50.559941Z
+peer_challenge_w0051,1,자동 합격,system,2026-12-04T10:39:50.559954Z
+peer_challenge_w0052,1,재검,system,2026-12-04T10:39:50.559964Z
+peer_challenge_w0052,2,합격,mock_annotation_review,2026-12-04T10:39:50.559975Z
+peer_challenge_w0053,1,불합격,system,2026-12-04T10:39:50.559984Z
+peer_challenge_w0054,1,재검,system,2026-12-04T10:39:50.559994Z
+peer_challenge_w0054,2,합격,mock_annotation_review,2026-12-04T10:39:50.560003Z
+peer_challenge_w0055,1,재검,system,2026-12-04T10:39:50.560011Z
+peer_challenge_w0055,2,불합격,mock_annotation_review,2026-12-04T10:39:50.560021Z
+peer_challenge_w0056,1,불합격,system,2026-12-04T10:39:50.560027Z
+peer_challenge_w0057,1,불합격,system,2026-12-04T10:39:50.560034Z
+peer_challenge_w0058,1,재검,system,2026-12-04T10:39:50.560043Z
+peer_challenge_w0058,2,불합격,mock_annotation_review,2026-12-04T10:39:50.578205Z
+peer_challenge_w0059,1,불합격,system,2026-12-04T10:39:50.578267Z
+peer_challenge_w0060,1,재검,system,2026-12-04T10:39:50.578285Z
+peer_challenge_w0060,2,합격,mock_annotation_review,2026-12-04T10:39:50.594458Z
+peer_challenge_w0061,1,재검,system,2026-12-04T10:39:50.594518Z
+peer_challenge_w0061,2,합격,mock_annotation_review,2026-12-04T10:39:50.594540Z
+peer_challenge_w0062,1,재검,system,2026-12-04T10:39:50.594553Z
+peer_challenge_w0062,2,불합격,mock_annotation_review,2026-12-04T10:39:50.612566Z
+peer_challenge_w0063,1,재검,system,2026-12-04T10:39:50.612635Z
+peer_challenge_w0063,2,합격,mock_annotation_review,2026-12-04T10:39:50.623704Z
+peer_challenge_w0064,1,재검,system,2026-12-04T10:39:50.623722Z
+peer_challenge_w0064,2,합격,mock_annotation_review,2026-12-04T10:39:50.631392Z
+peer_challenge_w0065,1,재검,system,2026-12-04T10:39:50.631414Z
+peer_challenge_w0065,2,합격,mock_annotation_review,2026-12-04T10:39:50.643067Z
+peer_challenge_w0066,1,자동 합격,system,2026-12-04T10:39:50.643098Z
+peer_challenge_w0067,1,재검,system,2026-12-04T10:39:50.643106Z
+peer_challenge_w0067,2,불합격,mock_annotation_review,2026-12-04T10:39:50.643111Z
+peer_challenge_w0068,1,불합격,system,2026-12-04T10:39:50.643116Z
+peer_challenge_w0069,1,재검,system,2026-12-04T10:39:50.643120Z
+peer_challenge_w0069,2,합격,mock_annotation_review,2026-12-04T10:39:50.650947Z
+peer_challenge_w0070,1,자동 합격,system,2026-12-04T10:39:50.650965Z
+peer_challenge_w0071,1,불합격,system,2026-12-04T10:39:50.650972Z
+peer_challenge_w0072,1,재검,system,2026-12-04T10:39:50.650976Z
+peer_challenge_w0072,2,불합격,mock_annotation_review,2026-12-04T10:39:50.650980Z
+peer_challenge_w0073,1,불합격,system,2026-12-04T10:39:50.650984Z
+peer_challenge_w0074,1,재검,system,2026-12-04T10:39:50.650988Z
+peer_challenge_w0074,2,합격,mock_annotation_review,2026-12-04T10:39:50.651056Z
+peer_challenge_w0075,1,재검,system,2026-12-04T10:39:50.651060Z
+peer_challenge_w0075,2,불합격,mock_annotation_review,2026-12-04T10:39:50.656862Z
+peer_challenge_w0076,1,자동 합격,system,2026-12-04T10:39:50.656878Z
+peer_challenge_w0077,1,불합격,system,2026-12-04T10:39:50.656884Z
+peer_challenge_w0078,1,불합격,system,2026-12-04T10:39:50.656889Z
