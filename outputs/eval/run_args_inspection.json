@@ -5,6 +5,7 @@
     "configs/thresholds.yaml",
     "configs/eval.yaml",
     "data/weld/eval/metadata.csv",
+    "models/weld_frcnn.pt",
     "data/weld/eval/images/eval_0001_r1.png",
     "data/weld/eval/images/eval_0002_r1.png",
     "data/weld/eval/images/eval_0003_r1.png",

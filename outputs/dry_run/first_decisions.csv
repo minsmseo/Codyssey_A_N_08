@@ -1,9 +1,9 @@
 inspection_id,weld_id,first_decision,decision_reason,max_confidence,method
-dry_run_0001_r1,dry_run_w0001,재검,낮은 신뢰도;강한 반사,0.5674,rule_saliency
-dry_run_0002_r1,dry_run_w0002,재검,낮은 신뢰도;강한 반사,0.5857,rule_saliency
-dry_run_0003_r1,dry_run_w0003,불합격,max_confidence>=fail_threshold,0.7434,rule_saliency
-dry_run_0004_r1,dry_run_w0004,불합격,max_confidence>=fail_threshold,0.7764,rule_saliency
-dry_run_0005_r1,dry_run_w0005,재검,낮은 신뢰도,0.4841,rule_saliency
-dry_run_0006_r1,dry_run_w0006,재검,낮은 신뢰도,0.6169,rule_saliency
-dry_run_0007_r1,dry_run_w0007,재검,강한 반사,0.4250,rule_saliency
-dry_run_0008_r1,dry_run_w0008,재검,낮은 신뢰도,0.5692,rule_saliency
+dry_run_0001_r1,dry_run_w0001,불합격,max_confidence>=fail_threshold,0.7090,fasterrcnn_mobilenet
+dry_run_0002_r1,dry_run_w0002,재검,강한 반사,0.0000,fasterrcnn_mobilenet
+dry_run_0003_r1,dry_run_w0003,불합격,max_confidence>=fail_threshold,0.9781,fasterrcnn_mobilenet
+dry_run_0004_r1,dry_run_w0004,불합격,max_confidence>=fail_threshold,0.9454,fasterrcnn_mobilenet
+dry_run_0005_r1,dry_run_w0005,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dry_run_0006_r1,dry_run_w0006,불합격,max_confidence>=fail_threshold,0.9722,fasterrcnn_mobilenet
+dry_run_0007_r1,dry_run_w0007,재검,강한 반사,0.0000,fasterrcnn_mobilenet
+dry_run_0008_r1,dry_run_w0008,재검,낮은 신뢰도,0.4927,fasterrcnn_mobilenet

@@ -5,6 +5,7 @@
     "configs/thresholds.yaml",
     "outputs/challenge_seed/challenge_config.yaml",
     "data/weld/peer_challenge/metadata.csv",
+    "models/weld_frcnn.pt",
     "data/weld/peer_challenge/images/peer_challenge_0001_r1.png",
     "data/weld/peer_challenge/images/peer_challenge_0002_r1.png",
     "data/weld/peer_challenge/images/peer_challenge_0003_r1.png",

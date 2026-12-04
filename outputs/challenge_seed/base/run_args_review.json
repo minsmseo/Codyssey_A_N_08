@@ -7,34 +7,25 @@
     "outputs/challenge_seed/base/first_decisions.csv",
     "data/weld/eval/metadata.csv",
     "data/weld/labels/review_outcomes_eval.csv",
-    "data/weld/eval/images/eval_0007_r2.png",
-    "data/weld/eval/images/eval_0008_r2.png",
-    "data/weld/eval/images/eval_0009_r2.png",
     "data/weld/eval/images/eval_0010_r2.png",
     "data/weld/eval/images/eval_0011_r2.png",
     "data/weld/eval/images/eval_0016_r2.png",
+    "data/weld/eval/images/eval_0019_r2.png",
     "data/weld/eval/images/eval_0025_r2.png",
-    "data/weld/eval/images/eval_0032_r2.png",
+    "data/weld/eval/images/eval_0028_r2.png",
     "data/weld/eval/images/eval_0034_r2.png",
     "data/weld/eval/images/eval_0035_r2.png",
+    "data/weld/eval/images/eval_0036_r2.png",
     "data/weld/eval/images/eval_0037_r2.png",
     "data/weld/eval/images/eval_0038_r2.png",
-    "data/weld/eval/images/eval_0039_r2.png",
     "data/weld/eval/images/eval_0041_r2.png",
     "data/weld/eval/images/eval_0042_r2.png",
     "data/weld/eval/images/eval_0045_r2.png",
-    "data/weld/eval/images/eval_0047_r2.png",
-    "data/weld/eval/images/eval_0048_r2.png",
-    "data/weld/eval/images/eval_0049_r2.png",
-    "data/weld/eval/images/eval_0052_r2.png",
     "data/weld/eval/images/eval_0053_r2.png",
     "data/weld/eval/images/eval_0061_r2.png",
-    "data/weld/eval/images/eval_0062_r2.png",
-    "data/weld/eval/images/eval_0071_r2.png",
+    "data/weld/eval/images/eval_0070_r2.png",
     "data/weld/eval/images/eval_0072_r2.png",
-    "data/weld/eval/images/eval_0073_r2.png",
-    "data/weld/eval/images/eval_0077_r2.png",
-    "data/weld/eval/images/eval_0078_r2.png"
+    "data/weld/eval/images/eval_0074_r2.png"
   ],
   "outputs": [
     "outputs/challenge_seed/base/final_decisions.csv",
@@ -42,7 +33,7 @@
     "outputs/challenge_seed/base/run_args_review.json"
   ],
   "queue_sha256": {
-    "review_queue.csv": "bc9b7ebfcfc7e7de292c473ce6ef5fcda2002820508b8d13325183369cd0d249",
-    "first_decisions.csv": "4e01def48108a694d398195010854b0ee6eab2adc07df8db35d8b056707a8ced"
+    "review_queue.csv": "e4b25794905c5eb02778471711429247a2883eebaf6450145e8edc6ef58bc2a4",
+    "first_decisions.csv": "a982430e7141f911851c8c48467be7ed5a50592391194828746443c6b6bd28d7"
   }
 }

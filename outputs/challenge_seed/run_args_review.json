@@ -8,27 +8,21 @@
     "data/weld/peer_challenge/metadata.csv",
     "data/weld/labels/review_outcomes_peer_challenge.csv",
     "data/weld/peer_challenge/images/peer_challenge_0004_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0008_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0010_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0013_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0021_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0022_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0024_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0025_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0027_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0030_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0033_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0035_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0036_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0039_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0041_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0046_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0043_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0044_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0047_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0058_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0060_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0062_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0063_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0064_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0065_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0069_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0075_r2.png"
   ],
   "outputs": [
@@ -37,7 +31,7 @@
     "outputs/challenge_seed/run_args_review.json"
   ],
   "queue_sha256": {
-    "review_queue.csv": "a25f0833541b21d49895e6c46a527ccb261f13fa4e3548f69d38d227d7c8331c",
-    "first_decisions.csv": "24955fae5cefa12acc7156636b61da6f6ec69219d9a3ef950486c320ae2c3e3a"
+    "review_queue.csv": "79d64a0772bdc171855f7395748b250309319ddd04222c38d7084af068be210d",
+    "first_decisions.csv": "e8ffc4b22cdbf88e8c2787c1eca82e67c0724980f144e8f7476ad238a7641391"
   }
 }

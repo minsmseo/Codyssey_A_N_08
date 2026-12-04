@@ -17,13 +17,14 @@ weld_reconcile    AI / 검사자 / 어노테이션 불일치 수집 -> 기준 �
 ## 실행
 
 ```powershell
-python -m venv .venv; .venv\Scripts\pip install -r requirements.txt
+python -m venv .venv; .venv\Scripts\pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
 
 python -m weld_data.fetch    --config configs/weld_data.yaml
 python -m weld_data.generate --config configs/weld_data.yaml --splits train dev eval dry_run invalid --output data/weld
 python -m weld_data.validate --config configs/weld_data.yaml
 python -m weld_data.validate --config configs/weld_data.yaml --input data/weld/invalid_cases   # [Fail] 4줄
 
+python -m weld_inspection.train --config configs/train.yaml      # 검출 모델 미세조정 (CPU 약 14분)
 python -m weld_inspection --config configs/dev.yaml --input data/weld/dev --output outputs/dev
 python -m weld_review     --config configs/dev.yaml --output outputs/dev
 python -m weld_eval       --config configs/dev.yaml --output outputs/dev
@@ -64,15 +65,16 @@ python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconc
 | `weld_data/` | `fetch`, `generate`, `validate` |
 | `weld_inspection/`, `weld_review/`, `weld_eval/`, `weld_reconcile/` | 단계별 명령 |
 | `tools/` | dev 탐색과 임계값 탐색 스크립트 |
+| `models/` | 미세조정한 모델 파일과 `run_args_train.json` |
 | `data/weld/` | 생성한 구역 데이터 (커밋 포함), `data/raw/` 는 제외 |
 | `data/DATA_CARD.md`, `docs/REPORT.md` | 데이터 카드, 결과 보고서 |
 
 ## 현재 상태와 남은 일
 
-- 판정 설정은 v3 이다(값은 v1 과 같음). dev, eval 모두 게이트 5개를 통과한다. v2 로 개정했다가 eval 에서
-  결함 2건을 놓쳐 되돌린 경위는 `docs/REPORT.md` 8절에 있다.
+- 판정 설정은 v4 이고 탐지 방법은 미세조정한 검출 모델(`fasterrcnn_mobilenet`, `models/weld_frcnn.pt`)이다.
+  dev, eval 모두 게이트 5개를 통과한다(eval 총비용 119, 결함 최종 합격 0). `docs/REPORT.md` 9절.
+- 규칙 기반 탐지기(`rule_saliency`)의 설정은 `configs/thresholds_rule.yaml` 에 보존했다.
+- 모델이 후보를 내지 못한 결함은 자동 합격된다(dev 1건, seed 변형 3건). 놓침 0 이 보장되지 않는다.
 - 검사자 판정(`outputs/reconcile/inspector_labels.csv`)은 사람이 아니라 AI 보조 판정으로 채워져 있다.
-- 탐지 방법은 규칙 기반 영상 처리(`rule_saliency`)이다. 딥러닝 검출 모델 미세조정(보너스 5,
-  `weld_inspection.train`)은 아직 없다.
 
 데이터: Mendeley Data, DOI 10.17632/f7j76vz53p.1, CC BY 4.0 (`data/DATA_CARD.md`).

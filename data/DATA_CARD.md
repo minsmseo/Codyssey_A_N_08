@@ -61,12 +61,11 @@
 | dev | 20 (시험 폴더) | 78 | 36 | 42 | 조건마다 26 (결함 12, 정상 14) |
 | eval | 20 (시험 폴더) | 78 | 36 | 42 | 조건마다 26 (결함 12, 정상 14) |
 | dry_run | dev 촬영본에서 선택 | 8 | 4 | 4 | standard 4, low_light 2, glare 2 |
-| train | 18 (dev, eval 촬영본 제외) | 262 | 99 | 163 | standard 130, low_light 66, glare 66 |
+| train | 31 (dev, eval 촬영본 제외) | 549 | 249 | 300 | standard 274, low_light 137, glare 138 |
 | invalid | dev 촬영본 | 누락 이미지, 범위 밖 바운딩 박스, 알 수 없는 조건, 중복 `inspection_id` 각 1건 | | | |
 
 - seed 는 20260824. 시험 폴더 촬영본 47개를 seed 로 섞어 dev 20, eval 20 으로 나누고 남은 7개는 train 에 넣는다.
-- train 수량은 이 저장소를 만들 때 내려받은 학습 폴더 파일(일부)에서 나온 값이다. 학습 폴더를 다 받고
-  다시 생성하면 늘어나며(상한 결함 400, 정상 300), 그때 이 표와 `manifest.json` 을 갱신한다.
+- train 은 학습 폴더에서 파일 이름 순 1,000건을 받아 만든 값이다. 상한은 결함 400, 정상 300 이며 CPU 에서 약 14분에 학습이 끝나는 규모다.
 - train 은 조건을 standard 2 : low_light 1 : glare 1 로 합성하고 재검 짝은 만들지 않는다.
 - `low_light`, `glare` 구역은 같은 구역의 `standard` 이미지를 2차(재검) 이미지로 짝짓는다.
 - 모의 검토 결과(`review_outcomes_<split>.csv`)는 어노테이션에서 구한 값이다.
