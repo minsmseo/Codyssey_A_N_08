@@ -1,6 +1,6 @@
 {
-  "total_cost": 262,
+  "total_cost": 236,
   "missed_defects": 0,
-  "false_rejects": 6,
-  "reinspections": 43
+  "false_rejects": 4,
+  "reinspections": 44
 }

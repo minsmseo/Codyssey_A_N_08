@@ -6,6 +6,7 @@ dev_w0006,,,낮은 신뢰도;강한 반사
 dev_w0007,dev_p0007,data/weld/dev/images/dev_0007_r2.png,낮은 신뢰도
 dev_w0008,dev_p0008,data/weld/dev/images/dev_0008_r2.png,낮은 신뢰도
 dev_w0010,,,낮은 신뢰도
+dev_w0012,,,낮은 신뢰도
 dev_w0013,dev_p0013,data/weld/dev/images/dev_0013_r2.png,낮은 신뢰도
 dev_w0014,dev_p0014,data/weld/dev/images/dev_0014_r2.png,낮은 신뢰도
 dev_w0016,,,낮은 신뢰도
@@ -13,30 +14,30 @@ dev_w0017,dev_p0017,data/weld/dev/images/dev_0017_r2.png,낮은 신뢰도
 dev_w0018,dev_p0018,data/weld/dev/images/dev_0018_r2.png,낮은 신뢰도;강한 반사
 dev_w0023,,,낮은 신뢰도
 dev_w0024,dev_p0024,data/weld/dev/images/dev_0024_r2.png,낮은 신뢰도;강한 반사
-dev_w0025,dev_p0025,data/weld/dev/images/dev_0025_r2.png,낮은 신뢰도;강한 반사
-dev_w0026,,,낮은 신뢰도
+dev_w0025,dev_p0025,data/weld/dev/images/dev_0025_r2.png,강한 반사
 dev_w0030,dev_p0030,data/weld/dev/images/dev_0030_r2.png,낮은 신뢰도
-dev_w0032,dev_p0032,data/weld/dev/images/dev_0032_r2.png,낮은 신뢰도;강한 반사
+dev_w0032,dev_p0032,data/weld/dev/images/dev_0032_r2.png,강한 반사
 dev_w0033,dev_p0033,data/weld/dev/images/dev_0033_r2.png,낮은 신뢰도
+dev_w0034,dev_p0034,data/weld/dev/images/dev_0034_r2.png,낮은 신뢰도
 dev_w0035,dev_p0035,data/weld/dev/images/dev_0035_r2.png,저조도
 dev_w0036,dev_p0036,data/weld/dev/images/dev_0036_r2.png,낮은 신뢰도
+dev_w0038,dev_p0038,data/weld/dev/images/dev_0038_r2.png,낮은 신뢰도;저조도
 dev_w0039,dev_p0039,data/weld/dev/images/dev_0039_r2.png,낮은 신뢰도
-dev_w0040,dev_p0040,data/weld/dev/images/dev_0040_r2.png,낮은 신뢰도;강한 반사
-dev_w0041,dev_p0041,data/weld/dev/images/dev_0041_r2.png,낮은 신뢰도
+dev_w0040,dev_p0040,data/weld/dev/images/dev_0040_r2.png,강한 반사
 dev_w0044,dev_p0044,data/weld/dev/images/dev_0044_r2.png,낮은 신뢰도
-dev_w0045,,,낮은 신뢰도
-dev_w0049,dev_p0049,data/weld/dev/images/dev_0049_r2.png,낮은 신뢰도
+dev_w0047,dev_p0047,data/weld/dev/images/dev_0047_r2.png,낮은 신뢰도
 dev_w0051,,,낮은 신뢰도
-dev_w0053,dev_p0053,data/weld/dev/images/dev_0053_r2.png,낮은 신뢰도
-dev_w0054,,,낮은 신뢰도
+dev_w0057,dev_p0057,data/weld/dev/images/dev_0057_r2.png,낮은 신뢰도
 dev_w0060,,,낮은 신뢰도
 dev_w0062,,,낮은 신뢰도
 dev_w0063,dev_p0063,data/weld/dev/images/dev_0063_r2.png,낮은 신뢰도
 dev_w0065,,,낮은 신뢰도
 dev_w0067,,,낮은 신뢰도
+dev_w0068,dev_p0068,data/weld/dev/images/dev_0068_r2.png,낮은 신뢰도
 dev_w0069,dev_p0069,data/weld/dev/images/dev_0069_r2.png,낮은 신뢰도
 dev_w0070,dev_p0070,data/weld/dev/images/dev_0070_r2.png,낮은 신뢰도
 dev_w0071,dev_p0071,data/weld/dev/images/dev_0071_r2.png,낮은 신뢰도;강한 반사
+dev_w0072,dev_p0072,data/weld/dev/images/dev_0072_r2.png,낮은 신뢰도;강한 반사
 dev_w0073,dev_p0073,data/weld/dev/images/dev_0073_r2.png,낮은 신뢰도
 dev_w0074,,,낮은 신뢰도
 dev_w0075,dev_p0075,data/weld/dev/images/dev_0075_r2.png,낮은 신뢰도;강한 반사

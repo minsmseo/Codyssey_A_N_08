@@ -3,15 +3,15 @@
   "challenge_value": "missed_defect=120,false_reject=20,reinspection=6",
   "base_config_hash": "6a3486df54de1e522e12e51b363f876ffd49e2e117d9cf719f829708620b3eab",
   "challenge_config_hash": "66520341067669ca3cd600155d31c3853447ababecfcb49fd3de23a43d4ac97c",
-  "code_commit_before": "91734b7f386db88711739ae1960839d5d2e7453a",
-  "code_commit_after": "91734b7f386db88711739ae1960839d5d2e7453a",
+  "code_commit_before": "2d93838e754cf8b68be69e3c3455b3afaf3c25e8",
+  "code_commit_after": "2d93838e754cf8b68be69e3c3455b3afaf3c25e8",
   "code_changed": false,
   "inspection_labels_exposed": false,
   "base_gate_results": [
     {
       "name": "defect_detection",
-      "count": 29,
-      "value": 29,
+      "count": 27,
+      "value": 27,
       "threshold": 14,
       "passed": true
     },
@@ -24,22 +24,22 @@
     },
     {
       "name": "normal_final_reject",
-      "count": 8,
-      "value": 8,
+      "count": 6,
+      "value": 6,
       "threshold": 24,
       "passed": true
     },
     {
       "name": "reinspections",
-      "count": 42,
-      "value": 42,
+      "count": 44,
+      "value": 44,
       "threshold": 50,
       "passed": true
     },
     {
       "name": "total_cost",
-      "count": 50,
-      "value": 288,
+      "count": 52,
+      "value": 466,
       "threshold": 900,
       "passed": true
     }
@@ -47,8 +47,8 @@
   "challenge_gate_results": [
     {
       "name": "defect_detection",
-      "count": 29,
-      "value": 29,
+      "count": 27,
+      "value": 27,
       "threshold": 14,
       "passed": true
     },
@@ -61,22 +61,22 @@
     },
     {
       "name": "normal_final_reject",
-      "count": 8,
-      "value": 8,
+      "count": 6,
+      "value": 6,
       "threshold": 24,
       "passed": true
     },
     {
       "name": "reinspections",
-      "count": 42,
-      "value": 42,
+      "count": 44,
+      "value": 44,
       "threshold": 50,
       "passed": true
     },
     {
       "name": "total_cost",
-      "count": 50,
-      "value": 412,
+      "count": 52,
+      "value": 624,
       "threshold": 900,
       "passed": true
     }
@@ -86,7 +86,7 @@
     "defect_detection_by_condition": 0,
     "normal_final_reject": 0,
     "reinspections": 0,
-    "total_cost": 124
+    "total_cost": 158
   },
   "base_passed": true,
   "challenge_passed": true

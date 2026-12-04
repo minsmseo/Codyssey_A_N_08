@@ -1,6 +1,7 @@
 # 결과 보고서
 
-판정 설정 `configs/thresholds.yaml` version v1 기준. 숫자는 `outputs/dev`, `outputs/eval` 의 실행 결과다.
+1~7절은 판정 설정 `configs/thresholds.yaml` version v1 기준으로 처음 평가한 결과이고, 8절이 불일치 수집 뒤 v2 로 개정해 다시 잰 결과다.
+현재 저장소의 `configs/thresholds.yaml` 과 `outputs/` 는 v2 상태다.
 
 ## 1. 탐지 방법과 점수
 
@@ -89,10 +90,71 @@ eval
 - 공개 사진은 균일 조명의 고정 촬영이고 조건은 합성이다. 복잡한 현장을 검증한 결과로 일반화하지 않는다.
 - IoU 0.3 은 교육용 위치 일치 기준이며 산업 결함 허용 기준이 아니다.
 
-## 8. 남은 일
+## 8. 불일치 수집과 개정 (v1 -> v2)
 
-- 불일치 수집과 개정(요구사항 9, 10): 검사자 판정(`outputs/reconcile/inspector_labels.csv`)이 있어야 한다.
-  불일치 유형 체계와 기본 신뢰 출처는 `weld_reconcile/__main__.py` 의 `TYPES`, `DEFAULT_TRUST` 에 있고,
-  사례별 판단 이유는 `outputs/reconcile/trusted_source_decisions.csv` 의 `reason` 에 적는다.
-- 딥러닝 검출 모델(보너스 5): 미구현. `weld_inspection/detector.py` 의 `build_detector` 에 연결 자리만 있다.
+### 검사자 표본과 불일치
+
+- 표본: dev 1차 검사 구역 36개(재검 19, 자동 판정 17). 개정 뒤에도 같은 표본을 썼다.
+- **검사자 판정은 사람이 아니라 AI 보조(`claude_ai_visual_review`)가 1차 검사 이미지를 보고 내린 것이다.**
+  표본 일부는 탐지기를 설계할 때 어노테이션과 함께 본 적이 있어 완전한 블라인드가 아니다.
+  사람 검사자의 판정으로 바꾸려면 `inspector_labels.csv` 를 지우고 `--label` 로 다시 입력한다.
+
+| 불일치 유형 | 뜻 | v1 | v2 | 조치 기준 |
+| --- | --- | --- | --- | --- |
+| `ai_missed_defect` | AI 만 합격 | 0 | 0 | 임계값 조정 (`pass_threshold` 하향) |
+| `ai_false_reject` | AI 만 불합격 | 3 | 2 | 임계값 조정 (`fail_threshold` 상향) |
+| `ai_pending` | AI 가 검토 대기 | 0 | 0 | 검토 입력 보완 |
+| `inspector_missed_defect` | 검사자만 합격 | 3 | 3 | 판정 유지 (재검 이미지로 검사자 재확인) |
+| `inspector_over_reject` | 검사자만 불합격 | 2 | 2 | 라벨 정정 요청 또는 판정 유지 |
+| `annotation_possibly_missing` | 어노테이션만 합격 | 0 | 0 | 라벨 정정 요청 |
+| `annotation_not_visible` | 어노테이션만 불합격 | 0 | 0 | 촬영 품질 판정식 변경 |
+| 합계 | | 8 | 7 | |
+
+사례별 신뢰 출처와 판단 이유는 `outputs/reconcile/trusted_source_decisions.csv`, 근거 이미지는
+`outputs/reconcile/evidence/` 에 있다. 요약:
+
+- AI 만 불합격 3건(`dev_w0020`, `0056`, `0068`): 후보가 비드 가장자리의 밝기 경계에 몰렸다. 결함 형상이 아니라
+  구조적 경계이며 신뢰 출처는 어노테이션이다.
+- 검사자만 합격 3건(`dev_w0060`, `0072`, `0078`): 결함이 구역 모서리에 잘려 있거나 반사 타원 옆에 있어
+  1차 이미지만으로는 놓쳤다. AI 는 재검 또는 불합격으로 처리했다. 신뢰 출처는 어노테이션이다.
+- 검사자만 불합격 2건: `dev_w0004` 는 저조도에서 비드 무늬를 과하게 읽은 것으로 보고 어노테이션을 신뢰,
+  `dev_w0001` 은 반사 때문에 확정할 수 없어 `undecided` 로 두고 라벨 확인을 요청했다.
+
+### 개정 내용 (`outputs/reconcile/criteria_revisions.csv`)
+
+| 대상 | 변경 | 반영 |
+| --- | --- | --- |
+| threshold | `fail_threshold` 0.66 -> 0.70, `pass_threshold` 0.48 -> 0.52 | 반영 |
+| label | `dev_w0001` 라벨 정정 요청 (라벨 파일은 그대로) | 미반영 |
+| quality_rule | 촬영 품질 판정식 유지 | 미반영 |
+
+`fail_threshold` 만 올리면 dev 재검이 50건으로 상한 44 를 넘는다. 그래서 `pass_threshold` 도 함께 올렸다.
+
+### 재판정 결과 (`outputs/reconcile/rejudge_summary.json`)
+
+| 항목 | v1 | v2 |
+| --- | --- | --- |
+| 표본 불일치 | 8 | 7 |
+| dev 재검 수 | 43 | 44 (상한 44) |
+| dev 총비용 | 262 | 236 |
+| dev 결함 최종 합격 / 정상 최종 불합격 | 0 / 6 | 0 / 4 |
+| eval 총비용 | 288 | **466** |
+| eval 결함 최종 합격 / 정상 최종 불합격 / 재검 | 0 / 8 / 42 | **2** / 6 / 44 |
+| eval 게이트 | 5개 통과 | 5개 통과 |
+| eval 재현율 / 정밀도 / 오검출률 (전체) | 0.806 / 0.265 / 0.738 | 0.750 / 0.274 / 0.667 |
+
+**개정은 dev 에서는 나아졌지만 eval 에서는 나빠졌다.** `pass_threshold` 를 0.52 로 올리면서 eval 의 결함 2건이
+자동 합격으로 빠졌고, 놓침 비용(100 × 2)이 줄어든 오불합격 비용(15 × 2)보다 훨씬 크다. dev 78구역에서
+놓침 0 이었던 것은 표본이 작아서였고, v1 에서 여유를 두고 낮게 잡은 `pass_threshold` 가 그 여유였다.
+AI 만 불합격 사례는 임계값보다 탐지기 자체(비드 경계를 결함으로 읽음)의 문제라 임계값 조정으로 3건 중 1건만 풀렸다.
+
+변형 실행(v2): `seed:20260901` 총비용 474(결함 최종 합격 2), `cost:miss=120,reject=20,review=6` 총비용 624. 둘 다 게이트 통과.
+
+## 9. 남은 일
+
+- v2 를 유지할지 v1 으로 되돌릴지 결정한다. eval 결과를 보고 임계값을 다시 고르면 eval 이 더는 최종 평가가
+  아니게 되므로, 되돌린다면 "놓침을 재검보다 무겁게 본다"는 원래 원칙을 근거로 삼는다.
+- 검사자 판정을 사람이 다시 입력한다(위 표본과 같은 36구역).
+- AI 만 불합격 사례를 줄이려면 임계값이 아니라 탐지기를 바꿔야 한다. 딥러닝 검출 모델(보너스 5)은 미구현이며
+  `weld_inspection/detector.py` 의 `build_detector` 에 연결 자리만 있다.
 - 보너스 4: `data/prior/` 는 제공 견본이며 `outputs/prior_records/` 에 판정 결과가 있다.

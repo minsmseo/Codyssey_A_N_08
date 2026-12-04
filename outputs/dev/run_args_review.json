@@ -21,18 +21,21 @@
     "data/weld/dev/images/dev_0030_r2.png",
     "data/weld/dev/images/dev_0032_r2.png",
     "data/weld/dev/images/dev_0033_r2.png",
+    "data/weld/dev/images/dev_0034_r2.png",
     "data/weld/dev/images/dev_0035_r2.png",
     "data/weld/dev/images/dev_0036_r2.png",
+    "data/weld/dev/images/dev_0038_r2.png",
     "data/weld/dev/images/dev_0039_r2.png",
     "data/weld/dev/images/dev_0040_r2.png",
-    "data/weld/dev/images/dev_0041_r2.png",
     "data/weld/dev/images/dev_0044_r2.png",
-    "data/weld/dev/images/dev_0049_r2.png",
-    "data/weld/dev/images/dev_0053_r2.png",
+    "data/weld/dev/images/dev_0047_r2.png",
+    "data/weld/dev/images/dev_0057_r2.png",
     "data/weld/dev/images/dev_0063_r2.png",
+    "data/weld/dev/images/dev_0068_r2.png",
     "data/weld/dev/images/dev_0069_r2.png",
     "data/weld/dev/images/dev_0070_r2.png",
     "data/weld/dev/images/dev_0071_r2.png",
+    "data/weld/dev/images/dev_0072_r2.png",
     "data/weld/dev/images/dev_0073_r2.png",
     "data/weld/dev/images/dev_0075_r2.png",
     "data/weld/dev/images/dev_0077_r2.png"
@@ -43,7 +46,7 @@
     "outputs/dev/run_args_review.json"
   ],
   "queue_sha256": {
-    "review_queue.csv": "60a5104a27f9abef836dba4843f745d4933cb42471803672bffddfeda7d132c9",
-    "first_decisions.csv": "f8bd2b7cbe25c3873c916821e351b4a1583e976c83faa3a5d64f7fd5f792798e"
+    "review_queue.csv": "be2ce14a38408d8b5d2d5f6866ebc090a0098fad538ab1acdea4234695e3c61c",
+    "first_decisions.csv": "5b288ae8d7b9a630f79667d09007e55b940128a1040c4eaba8f7b400029c9aa5"
   }
 }

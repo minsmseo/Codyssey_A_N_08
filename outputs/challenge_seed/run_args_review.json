@@ -8,27 +8,32 @@
     "data/weld/peer_challenge/metadata.csv",
     "data/weld/labels/review_outcomes_peer_challenge.csv",
     "data/weld/peer_challenge/images/peer_challenge_0004_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0006_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0008_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0010_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0013_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0020_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0022_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0023_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0024_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0025_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0027_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0029_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0030_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0033_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0036_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0039_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0041_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0043_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0046_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0047_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0050_r2.png",
+    "data/weld/peer_challenge/images/peer_challenge_0057_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0058_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0060_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0062_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0063_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0064_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0065_r2.png",
-    "data/weld/peer_challenge/images/peer_challenge_0069_r2.png",
     "data/weld/peer_challenge/images/peer_challenge_0075_r2.png"
   ],
   "outputs": [
@@ -37,7 +42,7 @@
     "outputs/challenge_seed/run_args_review.json"
   ],
   "queue_sha256": {
-    "review_queue.csv": "a25f0833541b21d49895e6c46a527ccb261f13fa4e3548f69d38d227d7c8331c",
-    "first_decisions.csv": "24955fae5cefa12acc7156636b61da6f6ec69219d9a3ef950486c320ae2c3e3a"
+    "review_queue.csv": "5fb1dfa9487a0a1fb12cfd40b2febbcb4ea3eea1e4ad5ea4123d2f2d4d2ed94f",
+    "first_decisions.csv": "331dd6b4f992ca3fe38c58a199356de88af7b9f5226c49a86a54ee245a8ff8d8"
   }
 }

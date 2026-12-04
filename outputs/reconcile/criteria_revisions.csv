@@ -1,0 +1,4 @@
+version,changed_at,target_type,change,reason,inspector_feedback,feedback_applied,code_commit
+v2,2026-12-04T10:37:29.288785Z,threshold,fail_threshold 0.66 -> 0.70; pass_threshold 0.48 -> 0.52,AI 만 불합격 3건이 비드 가장자리 밝기 경계에서 나옴. fail 을 올리면 재검이 dev 상한 44 를 넘어 pass 도 함께 올림,정상 구역을 구조적 경계 때문에 자동 불합격시키는 사례가 많음 (dev_w0020 dev_w0056 dev_w0068),반영,2d93838e754cf8b68be69e3c3455b3afaf3c25e8
+v2,2026-12-04T10:37:29.496145Z,label,dev_w0001 라벨 정정 요청 (라벨 파일은 바꾸지 않음),검사자만 불합격. 반사 타원 때문에 1차 이미지로 확정 불가,왼쪽 아래 덩어리가 스패터로 보임. 원본 확인 필요,미반영,2d93838e754cf8b68be69e3c3455b3afaf3c25e8
+v2,2026-12-04T10:37:29.695092Z,quality_rule,촬영 품질 판정식 유지,검사자만 합격 3건은 모서리에 잘린 결함과 반사 옆 결함. AI 는 재검 또는 불합격으로 처리해 놓치지 않음,1차 이미지만으로는 사람도 놓침. 재검 이미지가 필요함,미반영,2d93838e754cf8b68be69e3c3455b3afaf3c25e8

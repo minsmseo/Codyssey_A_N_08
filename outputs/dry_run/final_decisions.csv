@@ -1,9 +1,9 @@
 weld_id,first_decision,final_decision,reviewer,changed_at,condition,max_confidence
-dry_run_w0001,재검,불합격,mock_annotation_review,2026-12-04T10:31:48.947557Z,standard,0.5674
-dry_run_w0002,재검,합격,mock_annotation_review,2026-12-04T10:31:48.974445Z,glare,0.5857
-dry_run_w0003,불합격,불합격,system,2026-12-04T10:31:48.974471Z,standard,0.7434
-dry_run_w0004,불합격,불합격,system,2026-12-04T10:31:48.974478Z,standard,0.7764
-dry_run_w0005,재검,합격,mock_annotation_review,2026-12-04T10:31:48.975581Z,low_light,0.4841
-dry_run_w0006,재검,불합격,mock_annotation_review,2026-12-04T10:31:48.976654Z,low_light,0.6169
-dry_run_w0007,재검,합격,mock_annotation_review,2026-12-04T10:31:48.976672Z,standard,0.4250
-dry_run_w0008,재검,불합격,mock_annotation_review,2026-12-04T10:31:48.977639Z,glare,0.5692
+dry_run_w0001,재검,불합격,mock_annotation_review,2026-12-04T10:37:06.663886Z,standard,0.5674
+dry_run_w0002,재검,합격,mock_annotation_review,2026-12-04T10:37:06.689291Z,glare,0.5857
+dry_run_w0003,불합격,불합격,system,2026-12-04T10:37:06.689316Z,standard,0.7434
+dry_run_w0004,불합격,불합격,system,2026-12-04T10:37:06.689323Z,standard,0.7764
+dry_run_w0005,자동 합격,합격,system,2026-12-04T10:37:06.689327Z,low_light,0.4841
+dry_run_w0006,재검,불합격,mock_annotation_review,2026-12-04T10:37:06.690370Z,low_light,0.6169
+dry_run_w0007,재검,합격,mock_annotation_review,2026-12-04T10:37:06.690386Z,standard,0.4250
+dry_run_w0008,재검,불합격,mock_annotation_review,2026-12-04T10:37:06.691361Z,glare,0.5692

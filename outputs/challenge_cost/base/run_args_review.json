@@ -12,7 +12,6 @@
     "data/weld/eval/images/eval_0009_r2.png",
     "data/weld/eval/images/eval_0010_r2.png",
     "data/weld/eval/images/eval_0011_r2.png",
-    "data/weld/eval/images/eval_0016_r2.png",
     "data/weld/eval/images/eval_0025_r2.png",
     "data/weld/eval/images/eval_0032_r2.png",
     "data/weld/eval/images/eval_0034_r2.png",
@@ -22,15 +21,16 @@
     "data/weld/eval/images/eval_0039_r2.png",
     "data/weld/eval/images/eval_0041_r2.png",
     "data/weld/eval/images/eval_0042_r2.png",
-    "data/weld/eval/images/eval_0045_r2.png",
     "data/weld/eval/images/eval_0047_r2.png",
     "data/weld/eval/images/eval_0048_r2.png",
     "data/weld/eval/images/eval_0049_r2.png",
     "data/weld/eval/images/eval_0052_r2.png",
     "data/weld/eval/images/eval_0053_r2.png",
+    "data/weld/eval/images/eval_0060_r2.png",
     "data/weld/eval/images/eval_0061_r2.png",
     "data/weld/eval/images/eval_0062_r2.png",
-    "data/weld/eval/images/eval_0071_r2.png",
+    "data/weld/eval/images/eval_0067_r2.png",
+    "data/weld/eval/images/eval_0070_r2.png",
     "data/weld/eval/images/eval_0072_r2.png",
     "data/weld/eval/images/eval_0073_r2.png",
     "data/weld/eval/images/eval_0077_r2.png",
@@ -42,7 +42,7 @@
     "outputs/challenge_cost/base/run_args_review.json"
   ],
   "queue_sha256": {
-    "review_queue.csv": "bc9b7ebfcfc7e7de292c473ce6ef5fcda2002820508b8d13325183369cd0d249",
-    "first_decisions.csv": "4e01def48108a694d398195010854b0ee6eab2adc07df8db35d8b056707a8ced"
+    "review_queue.csv": "6cd22309fd416f83e448261e306a161e1fb71461c00c3dfcd460a522ec3c21be",
+    "first_decisions.csv": "11141a56a71a5774645e6bfa4d20ad72f27c310da1de75d141323d2da71e6ec6"
   }
 }

@@ -2,24 +2,24 @@
   "by_condition": {
     "standard": {
       "recall": 0.75,
-      "precision": 0.2033898305084746,
-      "image_false_alarm_rate": 0.7857142857142857
+      "precision": 0.23404255319148937,
+      "image_false_alarm_rate": 0.7142857142857143
     },
     "low_light": {
       "recall": 0.6666666666666666,
-      "precision": 0.23076923076923078,
-      "image_false_alarm_rate": 0.7142857142857143
+      "precision": 0.2641509433962264,
+      "image_false_alarm_rate": 0.6428571428571429
     },
     "glare": {
       "recall": 0.75,
-      "precision": 0.28846153846153844,
-      "image_false_alarm_rate": 0.7142857142857143
+      "precision": 0.35,
+      "image_false_alarm_rate": 0.5714285714285714
     }
   },
   "overall": {
     "recall": 0.7222222222222222,
-    "precision": 0.23863636363636365,
-    "image_false_alarm_rate": 0.7380952380952381
+    "precision": 0.2785714285714286,
+    "image_false_alarm_rate": 0.6428571428571429
   },
   "gates": [
     {
@@ -38,22 +38,22 @@
     },
     {
       "name": "normal_final_reject",
-      "count": 9,
-      "value": 9,
+      "count": 6,
+      "value": 6,
       "threshold": 24,
       "passed": true
     },
     {
       "name": "reinspections",
-      "count": 42,
-      "value": 42,
+      "count": 46,
+      "value": 46,
       "threshold": 50,
       "passed": true
     },
     {
       "name": "total_cost",
-      "count": 53,
-      "value": 503,
+      "count": 54,
+      "value": 474,
       "threshold": 900,
       "passed": true
     }
@@ -62,50 +62,50 @@
   "counts": {
     "overall": {
       "recall": 0.7222222222222222,
-      "precision": 0.23863636363636365,
-      "image_false_alarm_rate": 0.7380952380952381,
+      "precision": 0.2785714285714286,
+      "image_false_alarm_rate": 0.6428571428571429,
       "defect_zones": 36,
       "detected_defect_zones": 26,
       "normal_zones": 42,
-      "counted_candidates": 176,
-      "matched_candidates": 42,
-      "false_alarm_zones": 31
+      "counted_candidates": 140,
+      "matched_candidates": 39,
+      "false_alarm_zones": 27
     },
     "by_condition": {
       "standard": {
         "recall": 0.75,
-        "precision": 0.2033898305084746,
-        "image_false_alarm_rate": 0.7857142857142857,
+        "precision": 0.23404255319148937,
+        "image_false_alarm_rate": 0.7142857142857143,
         "defect_zones": 12,
         "detected_defect_zones": 9,
         "normal_zones": 14,
-        "counted_candidates": 59,
-        "matched_candidates": 12,
-        "false_alarm_zones": 11
+        "counted_candidates": 47,
+        "matched_candidates": 11,
+        "false_alarm_zones": 10
       },
       "low_light": {
         "recall": 0.6666666666666666,
-        "precision": 0.23076923076923078,
-        "image_false_alarm_rate": 0.7142857142857143,
+        "precision": 0.2641509433962264,
+        "image_false_alarm_rate": 0.6428571428571429,
         "defect_zones": 12,
         "detected_defect_zones": 8,
         "normal_zones": 14,
-        "counted_candidates": 65,
-        "matched_candidates": 15,
-        "false_alarm_zones": 10
+        "counted_candidates": 53,
+        "matched_candidates": 14,
+        "false_alarm_zones": 9
       },
       "glare": {
         "recall": 0.75,
-        "precision": 0.28846153846153844,
-        "image_false_alarm_rate": 0.7142857142857143,
+        "precision": 0.35,
+        "image_false_alarm_rate": 0.5714285714285714,
         "defect_zones": 12,
         "detected_defect_zones": 9,
         "normal_zones": 14,
-        "counted_candidates": 52,
-        "matched_candidates": 15,
-        "false_alarm_zones": 10
+        "counted_candidates": 40,
+        "matched_candidates": 14,
+        "false_alarm_zones": 8
       }
     }
   },
-  "computed_at": "2026-12-04T10:31:54.843634Z"
+  "computed_at": "2026-12-04T10:37:11.486222Z"
 }

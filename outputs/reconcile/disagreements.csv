@@ -1,0 +1,9 @@
+weld_id,ai_final,inspector_label,annotation_label,disagreement_type,evidence_image,trusted_source
+dev_w0001,합격,불합격,합격,inspector_over_reject,outputs/reconcile/evidence/dev_w0001.png,undecided
+dev_w0004,합격,불합격,합격,inspector_over_reject,outputs/reconcile/evidence/dev_w0004.png,annotation
+dev_w0020,불합격,합격,합격,ai_false_reject,outputs/reconcile/evidence/dev_w0020.png,annotation
+dev_w0056,불합격,합격,합격,ai_false_reject,outputs/reconcile/evidence/dev_w0056.png,annotation
+dev_w0060,불합격,합격,불합격,inspector_missed_defect,outputs/reconcile/evidence/dev_w0060.png,annotation
+dev_w0068,불합격,합격,합격,ai_false_reject,outputs/reconcile/evidence/dev_w0068.png,annotation
+dev_w0072,불합격,합격,불합격,inspector_missed_defect,outputs/reconcile/evidence/dev_w0072.png,annotation
+dev_w0078,불합격,합격,불합격,inspector_missed_defect,outputs/reconcile/evidence/dev_w0078.png,annotation

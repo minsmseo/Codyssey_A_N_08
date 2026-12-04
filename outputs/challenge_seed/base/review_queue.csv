@@ -6,13 +6,13 @@ eval_w0008,eval_p0008,data/weld/eval/images/eval_0008_r2.png,낮은 신뢰도
 eval_w0009,eval_p0009,data/weld/eval/images/eval_0009_r2.png,낮은 신뢰도
 eval_w0010,eval_p0010,data/weld/eval/images/eval_0010_r2.png,낮은 신뢰도
 eval_w0011,eval_p0011,data/weld/eval/images/eval_0011_r2.png,낮은 신뢰도
-eval_w0016,eval_p0016,data/weld/eval/images/eval_0016_r2.png,낮은 신뢰도
+eval_w0014,,,낮은 신뢰도
 eval_w0018,,,낮은 신뢰도
 eval_w0020,,,낮은 신뢰도;강한 반사
 eval_w0021,,,낮은 신뢰도
 eval_w0025,eval_p0025,data/weld/eval/images/eval_0025_r2.png,낮은 신뢰도
+eval_w0029,,,낮은 신뢰도
 eval_w0030,,,강한 반사
-eval_w0031,,,낮은 신뢰도
 eval_w0032,eval_p0032,data/weld/eval/images/eval_0032_r2.png,낮은 신뢰도
 eval_w0034,eval_p0034,data/weld/eval/images/eval_0034_r2.png,낮은 신뢰도;강한 반사
 eval_w0035,eval_p0035,data/weld/eval/images/eval_0035_r2.png,낮은 신뢰도
@@ -22,7 +22,6 @@ eval_w0039,eval_p0039,data/weld/eval/images/eval_0039_r2.png,낮은 신뢰도
 eval_w0041,eval_p0041,data/weld/eval/images/eval_0041_r2.png,낮은 신뢰도;강한 반사
 eval_w0042,eval_p0042,data/weld/eval/images/eval_0042_r2.png,낮은 신뢰도
 eval_w0044,,,낮은 신뢰도
-eval_w0045,eval_p0045,data/weld/eval/images/eval_0045_r2.png,낮은 신뢰도
 eval_w0046,,,낮은 신뢰도
 eval_w0047,eval_p0047,data/weld/eval/images/eval_0047_r2.png,낮은 신뢰도;강한 반사
 eval_w0048,eval_p0048,data/weld/eval/images/eval_0048_r2.png,낮은 신뢰도
@@ -30,13 +29,16 @@ eval_w0049,eval_p0049,data/weld/eval/images/eval_0049_r2.png,낮은 신뢰도
 eval_w0050,,,낮은 신뢰도
 eval_w0052,eval_p0052,data/weld/eval/images/eval_0052_r2.png,낮은 신뢰도
 eval_w0053,eval_p0053,data/weld/eval/images/eval_0053_r2.png,낮은 신뢰도
-eval_w0058,,,낮은 신뢰도;강한 반사
+eval_w0058,,,강한 반사
 eval_w0059,,,낮은 신뢰도
+eval_w0060,eval_p0060,data/weld/eval/images/eval_0060_r2.png,낮은 신뢰도
 eval_w0061,eval_p0061,data/weld/eval/images/eval_0061_r2.png,낮은 신뢰도
 eval_w0062,eval_p0062,data/weld/eval/images/eval_0062_r2.png,낮은 신뢰도
 eval_w0065,,,낮은 신뢰도
+eval_w0066,,,낮은 신뢰도
+eval_w0067,eval_p0067,data/weld/eval/images/eval_0067_r2.png,낮은 신뢰도
 eval_w0068,,,낮은 신뢰도;강한 반사
-eval_w0071,eval_p0071,data/weld/eval/images/eval_0071_r2.png,낮은 신뢰도
+eval_w0070,eval_p0070,data/weld/eval/images/eval_0070_r2.png,낮은 신뢰도
 eval_w0072,eval_p0072,data/weld/eval/images/eval_0072_r2.png,낮은 신뢰도;강한 반사
 eval_w0073,eval_p0073,data/weld/eval/images/eval_0073_r2.png,낮은 신뢰도;강한 반사
 eval_w0077,eval_p0077,data/weld/eval/images/eval_0077_r2.png,낮은 신뢰도

@@ -2,58 +2,58 @@
   "by_condition": {
     "standard": {
       "recall": 0.8333333333333334,
-      "precision": 0.35555555555555557,
-      "image_false_alarm_rate": 0.6428571428571429
+      "precision": 0.3783783783783784,
+      "image_false_alarm_rate": 0.42857142857142855
     },
     "low_light": {
       "recall": 0.9166666666666666,
-      "precision": 0.20987654320987653,
-      "image_false_alarm_rate": 0.8571428571428571
+      "precision": 0.26666666666666666,
+      "image_false_alarm_rate": 0.7142857142857143
     },
     "glare": {
-      "recall": 0.5,
-      "precision": 0.17647058823529413,
-      "image_false_alarm_rate": 0.7857142857142857
+      "recall": 0.3333333333333333,
+      "precision": 0.15789473684210525,
+      "image_false_alarm_rate": 0.6428571428571429
     }
   },
   "overall": {
-    "recall": 0.75,
-    "precision": 0.23728813559322035,
-    "image_false_alarm_rate": 0.7619047619047619
+    "recall": 0.6944444444444444,
+    "precision": 0.26666666666666666,
+    "image_false_alarm_rate": 0.5952380952380952
   },
   "gates": [
     {
       "name": "defect_detection",
-      "count": 27,
-      "value": 27,
+      "count": 25,
+      "value": 25,
       "threshold": 16,
       "passed": true
     },
     {
       "name": "defect_detection_by_condition",
-      "count": 6,
-      "value": 6,
+      "count": 4,
+      "value": 4,
       "threshold": 3,
       "passed": true
     },
     {
       "name": "normal_final_reject",
-      "count": 6,
-      "value": 6,
+      "count": 4,
+      "value": 4,
       "threshold": 18,
       "passed": true
     },
     {
       "name": "reinspections",
-      "count": 43,
-      "value": 43,
+      "count": 44,
+      "value": 44,
       "threshold": 44,
       "passed": true
     },
     {
       "name": "total_cost",
-      "count": 49,
-      "value": 262,
+      "count": 48,
+      "value": 236,
       "threshold": 840,
       "passed": true
     }
@@ -61,51 +61,51 @@
   "passed": true,
   "counts": {
     "overall": {
-      "recall": 0.75,
-      "precision": 0.23728813559322035,
-      "image_false_alarm_rate": 0.7619047619047619,
+      "recall": 0.6944444444444444,
+      "precision": 0.26666666666666666,
+      "image_false_alarm_rate": 0.5952380952380952,
       "defect_zones": 36,
-      "detected_defect_zones": 27,
+      "detected_defect_zones": 25,
       "normal_zones": 42,
-      "counted_candidates": 177,
-      "matched_candidates": 42,
-      "false_alarm_zones": 32
+      "counted_candidates": 135,
+      "matched_candidates": 36,
+      "false_alarm_zones": 25
     },
     "by_condition": {
       "standard": {
         "recall": 0.8333333333333334,
-        "precision": 0.35555555555555557,
-        "image_false_alarm_rate": 0.6428571428571429,
+        "precision": 0.3783783783783784,
+        "image_false_alarm_rate": 0.42857142857142855,
         "defect_zones": 12,
         "detected_defect_zones": 10,
         "normal_zones": 14,
-        "counted_candidates": 45,
-        "matched_candidates": 16,
-        "false_alarm_zones": 9
+        "counted_candidates": 37,
+        "matched_candidates": 14,
+        "false_alarm_zones": 6
       },
       "low_light": {
         "recall": 0.9166666666666666,
-        "precision": 0.20987654320987653,
-        "image_false_alarm_rate": 0.8571428571428571,
+        "precision": 0.26666666666666666,
+        "image_false_alarm_rate": 0.7142857142857143,
         "defect_zones": 12,
         "detected_defect_zones": 11,
         "normal_zones": 14,
-        "counted_candidates": 81,
-        "matched_candidates": 17,
-        "false_alarm_zones": 12
+        "counted_candidates": 60,
+        "matched_candidates": 16,
+        "false_alarm_zones": 10
       },
       "glare": {
-        "recall": 0.5,
-        "precision": 0.17647058823529413,
-        "image_false_alarm_rate": 0.7857142857142857,
+        "recall": 0.3333333333333333,
+        "precision": 0.15789473684210525,
+        "image_false_alarm_rate": 0.6428571428571429,
         "defect_zones": 12,
-        "detected_defect_zones": 6,
+        "detected_defect_zones": 4,
         "normal_zones": 14,
-        "counted_candidates": 51,
-        "matched_candidates": 9,
-        "false_alarm_zones": 11
+        "counted_candidates": 38,
+        "matched_candidates": 6,
+        "false_alarm_zones": 9
       }
     }
   },
-  "computed_at": "2026-12-04T10:31:46.867676Z"
+  "computed_at": "2026-12-04T10:37:04.669345Z"
 }
