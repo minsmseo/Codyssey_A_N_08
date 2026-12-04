@@ -1,0 +1,9 @@
+weld_id,tile_file,tile_hash,x0,y0,kind,condition,low_light_q,glare_cx,glare_cy,glare_rx,glare_ry
+dry_run_w0001,IMG_20240516_142935_jpg.rf.1c0e57384ffe22c22eb021c28e65eb53.jpg,1c0e57384ffe22c22eb021c28e65eb53,192,128,defect,standard,,,,,
+dry_run_w0002,20230612_101501_jpg.rf.df98165ff150736a0227703114ece3f5.jpg,df98165ff150736a0227703114ece3f5,64,64,normal,glare,,121,145,45,15
+dry_run_w0003,20230612_111128_jpg.rf.f024c821aa54cc8ee9210774d11c9ec8.jpg,f024c821aa54cc8ee9210774d11c9ec8,160,192,normal,standard,,,,,
+dry_run_w0004,20230612_102741_jpg.rf.405394a51d891b152b9857a1a163fa4a.jpg,405394a51d891b152b9857a1a163fa4a,224,96,defect,standard,,,,,
+dry_run_w0005,IMG_20240516_142758_jpg.rf.45deddc51f6123a726f7a8a676e7175f.jpg,45deddc51f6123a726f7a8a676e7175f,32,64,normal,low_light,153,,,,
+dry_run_w0006,20230612_101510_jpg.rf.bd012d4441ab6e68e9e58a0a4def7afd.jpg,bd012d4441ab6e68e9e58a0a4def7afd,224,192,defect,low_light,171,,,,
+dry_run_w0007,20230612_101510_jpg.rf.fd1bb0550f4f7336099608484085e000.jpg,fd1bb0550f4f7336099608484085e000,64,384,normal,standard,,,,,
+dry_run_w0008,IMG_20240516_142855_jpg.rf.ab1fe60a03ce6f2c2d37375b37d02120.jpg,ab1fe60a03ce6f2c2d37375b37d02120,320,32,defect,glare,,141,115,26,18

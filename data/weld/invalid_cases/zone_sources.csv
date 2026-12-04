@@ -1,0 +1,5 @@
+weld_id,tile_file,tile_hash,x0,y0,kind,condition,low_light_q,glare_cx,glare_cy,glare_rx,glare_ry
+invalid_w0001,IMG_20240516_142855_jpg.rf.ab1fe60a03ce6f2c2d37375b37d02120.jpg,ab1fe60a03ce6f2c2d37375b37d02120,128,192,defect,standard,,,,,
+invalid_w0002,20230612_102741_jpg.rf.405394a51d891b152b9857a1a163fa4a.jpg,405394a51d891b152b9857a1a163fa4a,128,32,defect,standard,,,,,
+invalid_w0003,20230612_110805_jpg.rf.2a6b5625886d32c27bc132eeea197d1c.jpg,2a6b5625886d32c27bc132eeea197d1c,96,96,normal,standard,,,,,
+invalid_w0004,20230612_102741_jpg.rf.e3a028f45a8856c2402a4ea6758f1a9c.jpg,e3a028f45a8856c2402a4ea6758f1a9c,96,128,normal,standard,,,,,

@@ -1,0 +1,246 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "data/weld/dry_run/images/dry_run_0001_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0001",
+      "inspection_id": "dry_run_0001_r1"
+    },
+    {
+      "id": 2,
+      "file_name": "data/weld/dry_run/images/dry_run_0002_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0002",
+      "inspection_id": "dry_run_0002_r1"
+    },
+    {
+      "id": 3,
+      "file_name": "data/weld/dry_run/images/dry_run_0002_r2.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0002",
+      "inspection_id": "dry_run_0002_r2"
+    },
+    {
+      "id": 4,
+      "file_name": "data/weld/dry_run/images/dry_run_0003_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0003",
+      "inspection_id": "dry_run_0003_r1"
+    },
+    {
+      "id": 5,
+      "file_name": "data/weld/dry_run/images/dry_run_0004_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0004",
+      "inspection_id": "dry_run_0004_r1"
+    },
+    {
+      "id": 6,
+      "file_name": "data/weld/dry_run/images/dry_run_0005_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0005",
+      "inspection_id": "dry_run_0005_r1"
+    },
+    {
+      "id": 7,
+      "file_name": "data/weld/dry_run/images/dry_run_0005_r2.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0005",
+      "inspection_id": "dry_run_0005_r2"
+    },
+    {
+      "id": 8,
+      "file_name": "data/weld/dry_run/images/dry_run_0006_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0006",
+      "inspection_id": "dry_run_0006_r1"
+    },
+    {
+      "id": 9,
+      "file_name": "data/weld/dry_run/images/dry_run_0006_r2.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0006",
+      "inspection_id": "dry_run_0006_r2"
+    },
+    {
+      "id": 10,
+      "file_name": "data/weld/dry_run/images/dry_run_0007_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0007",
+      "inspection_id": "dry_run_0007_r1"
+    },
+    {
+      "id": 11,
+      "file_name": "data/weld/dry_run/images/dry_run_0008_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0008",
+      "inspection_id": "dry_run_0008_r1"
+    },
+    {
+      "id": 12,
+      "file_name": "data/weld/dry_run/images/dry_run_0008_r2.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "dry_run_w0008",
+      "inspection_id": "dry_run_0008_r2"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        0,
+        18,
+        206,
+        100
+      ],
+      "area": 20600,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 5,
+      "category_id": 2,
+      "bbox": [
+        104,
+        49,
+        59,
+        62
+      ],
+      "area": 3658,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 8,
+      "category_id": 2,
+      "bbox": [
+        125,
+        0,
+        115,
+        57
+      ],
+      "area": 6555,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 8,
+      "category_id": 3,
+      "bbox": [
+        5,
+        71,
+        197,
+        122
+      ],
+      "area": 24034,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 9,
+      "category_id": 2,
+      "bbox": [
+        125,
+        0,
+        115,
+        57
+      ],
+      "area": 6555,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 9,
+      "category_id": 3,
+      "bbox": [
+        5,
+        71,
+        197,
+        122
+      ],
+      "area": 24034,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        134,
+        0,
+        122,
+        158
+      ],
+      "area": 19276,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        0,
+        191,
+        32,
+        50
+      ],
+      "area": 1600,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 12,
+      "category_id": 1,
+      "bbox": [
+        134,
+        0,
+        122,
+        158
+      ],
+      "area": 19276,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 12,
+      "category_id": 1,
+      "bbox": [
+        0,
+        191,
+        32,
+        50
+      ],
+      "area": 1600,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "slag_inclusion"
+    },
+    {
+      "id": 2,
+      "name": "spatter"
+    },
+    {
+      "id": 3,
+      "name": "undercut"
+    }
+  ]
+}

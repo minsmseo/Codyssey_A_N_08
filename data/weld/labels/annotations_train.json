@@ -1,0 +1,3546 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "data/weld/train/images/train_0001_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0001",
+      "inspection_id": "train_0001_r1"
+    },
+    {
+      "id": 2,
+      "file_name": "data/weld/train/images/train_0002_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0002",
+      "inspection_id": "train_0002_r1"
+    },
+    {
+      "id": 3,
+      "file_name": "data/weld/train/images/train_0003_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0003",
+      "inspection_id": "train_0003_r1"
+    },
+    {
+      "id": 4,
+      "file_name": "data/weld/train/images/train_0004_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0004",
+      "inspection_id": "train_0004_r1"
+    },
+    {
+      "id": 5,
+      "file_name": "data/weld/train/images/train_0005_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0005",
+      "inspection_id": "train_0005_r1"
+    },
+    {
+      "id": 6,
+      "file_name": "data/weld/train/images/train_0006_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0006",
+      "inspection_id": "train_0006_r1"
+    },
+    {
+      "id": 7,
+      "file_name": "data/weld/train/images/train_0007_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0007",
+      "inspection_id": "train_0007_r1"
+    },
+    {
+      "id": 8,
+      "file_name": "data/weld/train/images/train_0008_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0008",
+      "inspection_id": "train_0008_r1"
+    },
+    {
+      "id": 9,
+      "file_name": "data/weld/train/images/train_0009_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0009",
+      "inspection_id": "train_0009_r1"
+    },
+    {
+      "id": 10,
+      "file_name": "data/weld/train/images/train_0010_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0010",
+      "inspection_id": "train_0010_r1"
+    },
+    {
+      "id": 11,
+      "file_name": "data/weld/train/images/train_0011_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0011",
+      "inspection_id": "train_0011_r1"
+    },
+    {
+      "id": 12,
+      "file_name": "data/weld/train/images/train_0012_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0012",
+      "inspection_id": "train_0012_r1"
+    },
+    {
+      "id": 13,
+      "file_name": "data/weld/train/images/train_0013_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0013",
+      "inspection_id": "train_0013_r1"
+    },
+    {
+      "id": 14,
+      "file_name": "data/weld/train/images/train_0014_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0014",
+      "inspection_id": "train_0014_r1"
+    },
+    {
+      "id": 15,
+      "file_name": "data/weld/train/images/train_0015_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0015",
+      "inspection_id": "train_0015_r1"
+    },
+    {
+      "id": 16,
+      "file_name": "data/weld/train/images/train_0016_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0016",
+      "inspection_id": "train_0016_r1"
+    },
+    {
+      "id": 17,
+      "file_name": "data/weld/train/images/train_0017_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0017",
+      "inspection_id": "train_0017_r1"
+    },
+    {
+      "id": 18,
+      "file_name": "data/weld/train/images/train_0018_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0018",
+      "inspection_id": "train_0018_r1"
+    },
+    {
+      "id": 19,
+      "file_name": "data/weld/train/images/train_0019_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0019",
+      "inspection_id": "train_0019_r1"
+    },
+    {
+      "id": 20,
+      "file_name": "data/weld/train/images/train_0020_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0020",
+      "inspection_id": "train_0020_r1"
+    },
+    {
+      "id": 21,
+      "file_name": "data/weld/train/images/train_0021_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0021",
+      "inspection_id": "train_0021_r1"
+    },
+    {
+      "id": 22,
+      "file_name": "data/weld/train/images/train_0022_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0022",
+      "inspection_id": "train_0022_r1"
+    },
+    {
+      "id": 23,
+      "file_name": "data/weld/train/images/train_0023_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0023",
+      "inspection_id": "train_0023_r1"
+    },
+    {
+      "id": 24,
+      "file_name": "data/weld/train/images/train_0024_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0024",
+      "inspection_id": "train_0024_r1"
+    },
+    {
+      "id": 25,
+      "file_name": "data/weld/train/images/train_0025_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0025",
+      "inspection_id": "train_0025_r1"
+    },
+    {
+      "id": 26,
+      "file_name": "data/weld/train/images/train_0026_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0026",
+      "inspection_id": "train_0026_r1"
+    },
+    {
+      "id": 27,
+      "file_name": "data/weld/train/images/train_0027_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0027",
+      "inspection_id": "train_0027_r1"
+    },
+    {
+      "id": 28,
+      "file_name": "data/weld/train/images/train_0028_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0028",
+      "inspection_id": "train_0028_r1"
+    },
+    {
+      "id": 29,
+      "file_name": "data/weld/train/images/train_0029_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0029",
+      "inspection_id": "train_0029_r1"
+    },
+    {
+      "id": 30,
+      "file_name": "data/weld/train/images/train_0030_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0030",
+      "inspection_id": "train_0030_r1"
+    },
+    {
+      "id": 31,
+      "file_name": "data/weld/train/images/train_0031_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0031",
+      "inspection_id": "train_0031_r1"
+    },
+    {
+      "id": 32,
+      "file_name": "data/weld/train/images/train_0032_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0032",
+      "inspection_id": "train_0032_r1"
+    },
+    {
+      "id": 33,
+      "file_name": "data/weld/train/images/train_0033_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0033",
+      "inspection_id": "train_0033_r1"
+    },
+    {
+      "id": 34,
+      "file_name": "data/weld/train/images/train_0034_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0034",
+      "inspection_id": "train_0034_r1"
+    },
+    {
+      "id": 35,
+      "file_name": "data/weld/train/images/train_0035_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0035",
+      "inspection_id": "train_0035_r1"
+    },
+    {
+      "id": 36,
+      "file_name": "data/weld/train/images/train_0036_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0036",
+      "inspection_id": "train_0036_r1"
+    },
+    {
+      "id": 37,
+      "file_name": "data/weld/train/images/train_0037_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0037",
+      "inspection_id": "train_0037_r1"
+    },
+    {
+      "id": 38,
+      "file_name": "data/weld/train/images/train_0038_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0038",
+      "inspection_id": "train_0038_r1"
+    },
+    {
+      "id": 39,
+      "file_name": "data/weld/train/images/train_0039_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0039",
+      "inspection_id": "train_0039_r1"
+    },
+    {
+      "id": 40,
+      "file_name": "data/weld/train/images/train_0040_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0040",
+      "inspection_id": "train_0040_r1"
+    },
+    {
+      "id": 41,
+      "file_name": "data/weld/train/images/train_0041_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0041",
+      "inspection_id": "train_0041_r1"
+    },
+    {
+      "id": 42,
+      "file_name": "data/weld/train/images/train_0042_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0042",
+      "inspection_id": "train_0042_r1"
+    },
+    {
+      "id": 43,
+      "file_name": "data/weld/train/images/train_0043_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0043",
+      "inspection_id": "train_0043_r1"
+    },
+    {
+      "id": 44,
+      "file_name": "data/weld/train/images/train_0044_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0044",
+      "inspection_id": "train_0044_r1"
+    },
+    {
+      "id": 45,
+      "file_name": "data/weld/train/images/train_0045_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0045",
+      "inspection_id": "train_0045_r1"
+    },
+    {
+      "id": 46,
+      "file_name": "data/weld/train/images/train_0046_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0046",
+      "inspection_id": "train_0046_r1"
+    },
+    {
+      "id": 47,
+      "file_name": "data/weld/train/images/train_0047_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0047",
+      "inspection_id": "train_0047_r1"
+    },
+    {
+      "id": 48,
+      "file_name": "data/weld/train/images/train_0048_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0048",
+      "inspection_id": "train_0048_r1"
+    },
+    {
+      "id": 49,
+      "file_name": "data/weld/train/images/train_0049_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0049",
+      "inspection_id": "train_0049_r1"
+    },
+    {
+      "id": 50,
+      "file_name": "data/weld/train/images/train_0050_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0050",
+      "inspection_id": "train_0050_r1"
+    },
+    {
+      "id": 51,
+      "file_name": "data/weld/train/images/train_0051_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0051",
+      "inspection_id": "train_0051_r1"
+    },
+    {
+      "id": 52,
+      "file_name": "data/weld/train/images/train_0052_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0052",
+      "inspection_id": "train_0052_r1"
+    },
+    {
+      "id": 53,
+      "file_name": "data/weld/train/images/train_0053_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0053",
+      "inspection_id": "train_0053_r1"
+    },
+    {
+      "id": 54,
+      "file_name": "data/weld/train/images/train_0054_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0054",
+      "inspection_id": "train_0054_r1"
+    },
+    {
+      "id": 55,
+      "file_name": "data/weld/train/images/train_0055_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0055",
+      "inspection_id": "train_0055_r1"
+    },
+    {
+      "id": 56,
+      "file_name": "data/weld/train/images/train_0056_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0056",
+      "inspection_id": "train_0056_r1"
+    },
+    {
+      "id": 57,
+      "file_name": "data/weld/train/images/train_0057_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0057",
+      "inspection_id": "train_0057_r1"
+    },
+    {
+      "id": 58,
+      "file_name": "data/weld/train/images/train_0058_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0058",
+      "inspection_id": "train_0058_r1"
+    },
+    {
+      "id": 59,
+      "file_name": "data/weld/train/images/train_0059_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0059",
+      "inspection_id": "train_0059_r1"
+    },
+    {
+      "id": 60,
+      "file_name": "data/weld/train/images/train_0060_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0060",
+      "inspection_id": "train_0060_r1"
+    },
+    {
+      "id": 61,
+      "file_name": "data/weld/train/images/train_0061_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0061",
+      "inspection_id": "train_0061_r1"
+    },
+    {
+      "id": 62,
+      "file_name": "data/weld/train/images/train_0062_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0062",
+      "inspection_id": "train_0062_r1"
+    },
+    {
+      "id": 63,
+      "file_name": "data/weld/train/images/train_0063_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0063",
+      "inspection_id": "train_0063_r1"
+    },
+    {
+      "id": 64,
+      "file_name": "data/weld/train/images/train_0064_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0064",
+      "inspection_id": "train_0064_r1"
+    },
+    {
+      "id": 65,
+      "file_name": "data/weld/train/images/train_0065_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0065",
+      "inspection_id": "train_0065_r1"
+    },
+    {
+      "id": 66,
+      "file_name": "data/weld/train/images/train_0066_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0066",
+      "inspection_id": "train_0066_r1"
+    },
+    {
+      "id": 67,
+      "file_name": "data/weld/train/images/train_0067_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0067",
+      "inspection_id": "train_0067_r1"
+    },
+    {
+      "id": 68,
+      "file_name": "data/weld/train/images/train_0068_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0068",
+      "inspection_id": "train_0068_r1"
+    },
+    {
+      "id": 69,
+      "file_name": "data/weld/train/images/train_0069_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0069",
+      "inspection_id": "train_0069_r1"
+    },
+    {
+      "id": 70,
+      "file_name": "data/weld/train/images/train_0070_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0070",
+      "inspection_id": "train_0070_r1"
+    },
+    {
+      "id": 71,
+      "file_name": "data/weld/train/images/train_0071_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0071",
+      "inspection_id": "train_0071_r1"
+    },
+    {
+      "id": 72,
+      "file_name": "data/weld/train/images/train_0072_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0072",
+      "inspection_id": "train_0072_r1"
+    },
+    {
+      "id": 73,
+      "file_name": "data/weld/train/images/train_0073_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0073",
+      "inspection_id": "train_0073_r1"
+    },
+    {
+      "id": 74,
+      "file_name": "data/weld/train/images/train_0074_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0074",
+      "inspection_id": "train_0074_r1"
+    },
+    {
+      "id": 75,
+      "file_name": "data/weld/train/images/train_0075_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0075",
+      "inspection_id": "train_0075_r1"
+    },
+    {
+      "id": 76,
+      "file_name": "data/weld/train/images/train_0076_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0076",
+      "inspection_id": "train_0076_r1"
+    },
+    {
+      "id": 77,
+      "file_name": "data/weld/train/images/train_0077_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0077",
+      "inspection_id": "train_0077_r1"
+    },
+    {
+      "id": 78,
+      "file_name": "data/weld/train/images/train_0078_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0078",
+      "inspection_id": "train_0078_r1"
+    },
+    {
+      "id": 79,
+      "file_name": "data/weld/train/images/train_0079_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0079",
+      "inspection_id": "train_0079_r1"
+    },
+    {
+      "id": 80,
+      "file_name": "data/weld/train/images/train_0080_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0080",
+      "inspection_id": "train_0080_r1"
+    },
+    {
+      "id": 81,
+      "file_name": "data/weld/train/images/train_0081_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0081",
+      "inspection_id": "train_0081_r1"
+    },
+    {
+      "id": 82,
+      "file_name": "data/weld/train/images/train_0082_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0082",
+      "inspection_id": "train_0082_r1"
+    },
+    {
+      "id": 83,
+      "file_name": "data/weld/train/images/train_0083_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0083",
+      "inspection_id": "train_0083_r1"
+    },
+    {
+      "id": 84,
+      "file_name": "data/weld/train/images/train_0084_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0084",
+      "inspection_id": "train_0084_r1"
+    },
+    {
+      "id": 85,
+      "file_name": "data/weld/train/images/train_0085_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0085",
+      "inspection_id": "train_0085_r1"
+    },
+    {
+      "id": 86,
+      "file_name": "data/weld/train/images/train_0086_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0086",
+      "inspection_id": "train_0086_r1"
+    },
+    {
+      "id": 87,
+      "file_name": "data/weld/train/images/train_0087_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0087",
+      "inspection_id": "train_0087_r1"
+    },
+    {
+      "id": 88,
+      "file_name": "data/weld/train/images/train_0088_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0088",
+      "inspection_id": "train_0088_r1"
+    },
+    {
+      "id": 89,
+      "file_name": "data/weld/train/images/train_0089_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0089",
+      "inspection_id": "train_0089_r1"
+    },
+    {
+      "id": 90,
+      "file_name": "data/weld/train/images/train_0090_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0090",
+      "inspection_id": "train_0090_r1"
+    },
+    {
+      "id": 91,
+      "file_name": "data/weld/train/images/train_0091_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0091",
+      "inspection_id": "train_0091_r1"
+    },
+    {
+      "id": 92,
+      "file_name": "data/weld/train/images/train_0092_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0092",
+      "inspection_id": "train_0092_r1"
+    },
+    {
+      "id": 93,
+      "file_name": "data/weld/train/images/train_0093_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0093",
+      "inspection_id": "train_0093_r1"
+    },
+    {
+      "id": 94,
+      "file_name": "data/weld/train/images/train_0094_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0094",
+      "inspection_id": "train_0094_r1"
+    },
+    {
+      "id": 95,
+      "file_name": "data/weld/train/images/train_0095_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0095",
+      "inspection_id": "train_0095_r1"
+    },
+    {
+      "id": 96,
+      "file_name": "data/weld/train/images/train_0096_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0096",
+      "inspection_id": "train_0096_r1"
+    },
+    {
+      "id": 97,
+      "file_name": "data/weld/train/images/train_0097_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0097",
+      "inspection_id": "train_0097_r1"
+    },
+    {
+      "id": 98,
+      "file_name": "data/weld/train/images/train_0098_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0098",
+      "inspection_id": "train_0098_r1"
+    },
+    {
+      "id": 99,
+      "file_name": "data/weld/train/images/train_0099_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0099",
+      "inspection_id": "train_0099_r1"
+    },
+    {
+      "id": 100,
+      "file_name": "data/weld/train/images/train_0100_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0100",
+      "inspection_id": "train_0100_r1"
+    },
+    {
+      "id": 101,
+      "file_name": "data/weld/train/images/train_0101_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0101",
+      "inspection_id": "train_0101_r1"
+    },
+    {
+      "id": 102,
+      "file_name": "data/weld/train/images/train_0102_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0102",
+      "inspection_id": "train_0102_r1"
+    },
+    {
+      "id": 103,
+      "file_name": "data/weld/train/images/train_0103_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0103",
+      "inspection_id": "train_0103_r1"
+    },
+    {
+      "id": 104,
+      "file_name": "data/weld/train/images/train_0104_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0104",
+      "inspection_id": "train_0104_r1"
+    },
+    {
+      "id": 105,
+      "file_name": "data/weld/train/images/train_0105_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0105",
+      "inspection_id": "train_0105_r1"
+    },
+    {
+      "id": 106,
+      "file_name": "data/weld/train/images/train_0106_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0106",
+      "inspection_id": "train_0106_r1"
+    },
+    {
+      "id": 107,
+      "file_name": "data/weld/train/images/train_0107_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0107",
+      "inspection_id": "train_0107_r1"
+    },
+    {
+      "id": 108,
+      "file_name": "data/weld/train/images/train_0108_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0108",
+      "inspection_id": "train_0108_r1"
+    },
+    {
+      "id": 109,
+      "file_name": "data/weld/train/images/train_0109_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0109",
+      "inspection_id": "train_0109_r1"
+    },
+    {
+      "id": 110,
+      "file_name": "data/weld/train/images/train_0110_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0110",
+      "inspection_id": "train_0110_r1"
+    },
+    {
+      "id": 111,
+      "file_name": "data/weld/train/images/train_0111_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0111",
+      "inspection_id": "train_0111_r1"
+    },
+    {
+      "id": 112,
+      "file_name": "data/weld/train/images/train_0112_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0112",
+      "inspection_id": "train_0112_r1"
+    },
+    {
+      "id": 113,
+      "file_name": "data/weld/train/images/train_0113_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0113",
+      "inspection_id": "train_0113_r1"
+    },
+    {
+      "id": 114,
+      "file_name": "data/weld/train/images/train_0114_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0114",
+      "inspection_id": "train_0114_r1"
+    },
+    {
+      "id": 115,
+      "file_name": "data/weld/train/images/train_0115_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0115",
+      "inspection_id": "train_0115_r1"
+    },
+    {
+      "id": 116,
+      "file_name": "data/weld/train/images/train_0116_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0116",
+      "inspection_id": "train_0116_r1"
+    },
+    {
+      "id": 117,
+      "file_name": "data/weld/train/images/train_0117_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0117",
+      "inspection_id": "train_0117_r1"
+    },
+    {
+      "id": 118,
+      "file_name": "data/weld/train/images/train_0118_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0118",
+      "inspection_id": "train_0118_r1"
+    },
+    {
+      "id": 119,
+      "file_name": "data/weld/train/images/train_0119_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0119",
+      "inspection_id": "train_0119_r1"
+    },
+    {
+      "id": 120,
+      "file_name": "data/weld/train/images/train_0120_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0120",
+      "inspection_id": "train_0120_r1"
+    },
+    {
+      "id": 121,
+      "file_name": "data/weld/train/images/train_0121_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0121",
+      "inspection_id": "train_0121_r1"
+    },
+    {
+      "id": 122,
+      "file_name": "data/weld/train/images/train_0122_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0122",
+      "inspection_id": "train_0122_r1"
+    },
+    {
+      "id": 123,
+      "file_name": "data/weld/train/images/train_0123_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0123",
+      "inspection_id": "train_0123_r1"
+    },
+    {
+      "id": 124,
+      "file_name": "data/weld/train/images/train_0124_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0124",
+      "inspection_id": "train_0124_r1"
+    },
+    {
+      "id": 125,
+      "file_name": "data/weld/train/images/train_0125_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0125",
+      "inspection_id": "train_0125_r1"
+    },
+    {
+      "id": 126,
+      "file_name": "data/weld/train/images/train_0126_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0126",
+      "inspection_id": "train_0126_r1"
+    },
+    {
+      "id": 127,
+      "file_name": "data/weld/train/images/train_0127_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0127",
+      "inspection_id": "train_0127_r1"
+    },
+    {
+      "id": 128,
+      "file_name": "data/weld/train/images/train_0128_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0128",
+      "inspection_id": "train_0128_r1"
+    },
+    {
+      "id": 129,
+      "file_name": "data/weld/train/images/train_0129_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0129",
+      "inspection_id": "train_0129_r1"
+    },
+    {
+      "id": 130,
+      "file_name": "data/weld/train/images/train_0130_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0130",
+      "inspection_id": "train_0130_r1"
+    },
+    {
+      "id": 131,
+      "file_name": "data/weld/train/images/train_0131_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0131",
+      "inspection_id": "train_0131_r1"
+    },
+    {
+      "id": 132,
+      "file_name": "data/weld/train/images/train_0132_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0132",
+      "inspection_id": "train_0132_r1"
+    },
+    {
+      "id": 133,
+      "file_name": "data/weld/train/images/train_0133_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0133",
+      "inspection_id": "train_0133_r1"
+    },
+    {
+      "id": 134,
+      "file_name": "data/weld/train/images/train_0134_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0134",
+      "inspection_id": "train_0134_r1"
+    },
+    {
+      "id": 135,
+      "file_name": "data/weld/train/images/train_0135_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0135",
+      "inspection_id": "train_0135_r1"
+    },
+    {
+      "id": 136,
+      "file_name": "data/weld/train/images/train_0136_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0136",
+      "inspection_id": "train_0136_r1"
+    },
+    {
+      "id": 137,
+      "file_name": "data/weld/train/images/train_0137_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0137",
+      "inspection_id": "train_0137_r1"
+    },
+    {
+      "id": 138,
+      "file_name": "data/weld/train/images/train_0138_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0138",
+      "inspection_id": "train_0138_r1"
+    },
+    {
+      "id": 139,
+      "file_name": "data/weld/train/images/train_0139_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0139",
+      "inspection_id": "train_0139_r1"
+    },
+    {
+      "id": 140,
+      "file_name": "data/weld/train/images/train_0140_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0140",
+      "inspection_id": "train_0140_r1"
+    },
+    {
+      "id": 141,
+      "file_name": "data/weld/train/images/train_0141_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0141",
+      "inspection_id": "train_0141_r1"
+    },
+    {
+      "id": 142,
+      "file_name": "data/weld/train/images/train_0142_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0142",
+      "inspection_id": "train_0142_r1"
+    },
+    {
+      "id": 143,
+      "file_name": "data/weld/train/images/train_0143_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0143",
+      "inspection_id": "train_0143_r1"
+    },
+    {
+      "id": 144,
+      "file_name": "data/weld/train/images/train_0144_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0144",
+      "inspection_id": "train_0144_r1"
+    },
+    {
+      "id": 145,
+      "file_name": "data/weld/train/images/train_0145_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0145",
+      "inspection_id": "train_0145_r1"
+    },
+    {
+      "id": 146,
+      "file_name": "data/weld/train/images/train_0146_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0146",
+      "inspection_id": "train_0146_r1"
+    },
+    {
+      "id": 147,
+      "file_name": "data/weld/train/images/train_0147_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0147",
+      "inspection_id": "train_0147_r1"
+    },
+    {
+      "id": 148,
+      "file_name": "data/weld/train/images/train_0148_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0148",
+      "inspection_id": "train_0148_r1"
+    },
+    {
+      "id": 149,
+      "file_name": "data/weld/train/images/train_0149_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0149",
+      "inspection_id": "train_0149_r1"
+    },
+    {
+      "id": 150,
+      "file_name": "data/weld/train/images/train_0150_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0150",
+      "inspection_id": "train_0150_r1"
+    },
+    {
+      "id": 151,
+      "file_name": "data/weld/train/images/train_0151_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0151",
+      "inspection_id": "train_0151_r1"
+    },
+    {
+      "id": 152,
+      "file_name": "data/weld/train/images/train_0152_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0152",
+      "inspection_id": "train_0152_r1"
+    },
+    {
+      "id": 153,
+      "file_name": "data/weld/train/images/train_0153_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0153",
+      "inspection_id": "train_0153_r1"
+    },
+    {
+      "id": 154,
+      "file_name": "data/weld/train/images/train_0154_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0154",
+      "inspection_id": "train_0154_r1"
+    },
+    {
+      "id": 155,
+      "file_name": "data/weld/train/images/train_0155_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0155",
+      "inspection_id": "train_0155_r1"
+    },
+    {
+      "id": 156,
+      "file_name": "data/weld/train/images/train_0156_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0156",
+      "inspection_id": "train_0156_r1"
+    },
+    {
+      "id": 157,
+      "file_name": "data/weld/train/images/train_0157_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0157",
+      "inspection_id": "train_0157_r1"
+    },
+    {
+      "id": 158,
+      "file_name": "data/weld/train/images/train_0158_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0158",
+      "inspection_id": "train_0158_r1"
+    },
+    {
+      "id": 159,
+      "file_name": "data/weld/train/images/train_0159_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0159",
+      "inspection_id": "train_0159_r1"
+    },
+    {
+      "id": 160,
+      "file_name": "data/weld/train/images/train_0160_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0160",
+      "inspection_id": "train_0160_r1"
+    },
+    {
+      "id": 161,
+      "file_name": "data/weld/train/images/train_0161_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0161",
+      "inspection_id": "train_0161_r1"
+    },
+    {
+      "id": 162,
+      "file_name": "data/weld/train/images/train_0162_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0162",
+      "inspection_id": "train_0162_r1"
+    },
+    {
+      "id": 163,
+      "file_name": "data/weld/train/images/train_0163_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0163",
+      "inspection_id": "train_0163_r1"
+    },
+    {
+      "id": 164,
+      "file_name": "data/weld/train/images/train_0164_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0164",
+      "inspection_id": "train_0164_r1"
+    },
+    {
+      "id": 165,
+      "file_name": "data/weld/train/images/train_0165_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0165",
+      "inspection_id": "train_0165_r1"
+    },
+    {
+      "id": 166,
+      "file_name": "data/weld/train/images/train_0166_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0166",
+      "inspection_id": "train_0166_r1"
+    },
+    {
+      "id": 167,
+      "file_name": "data/weld/train/images/train_0167_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0167",
+      "inspection_id": "train_0167_r1"
+    },
+    {
+      "id": 168,
+      "file_name": "data/weld/train/images/train_0168_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0168",
+      "inspection_id": "train_0168_r1"
+    },
+    {
+      "id": 169,
+      "file_name": "data/weld/train/images/train_0169_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0169",
+      "inspection_id": "train_0169_r1"
+    },
+    {
+      "id": 170,
+      "file_name": "data/weld/train/images/train_0170_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0170",
+      "inspection_id": "train_0170_r1"
+    },
+    {
+      "id": 171,
+      "file_name": "data/weld/train/images/train_0171_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0171",
+      "inspection_id": "train_0171_r1"
+    },
+    {
+      "id": 172,
+      "file_name": "data/weld/train/images/train_0172_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0172",
+      "inspection_id": "train_0172_r1"
+    },
+    {
+      "id": 173,
+      "file_name": "data/weld/train/images/train_0173_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0173",
+      "inspection_id": "train_0173_r1"
+    },
+    {
+      "id": 174,
+      "file_name": "data/weld/train/images/train_0174_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0174",
+      "inspection_id": "train_0174_r1"
+    },
+    {
+      "id": 175,
+      "file_name": "data/weld/train/images/train_0175_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0175",
+      "inspection_id": "train_0175_r1"
+    },
+    {
+      "id": 176,
+      "file_name": "data/weld/train/images/train_0176_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0176",
+      "inspection_id": "train_0176_r1"
+    },
+    {
+      "id": 177,
+      "file_name": "data/weld/train/images/train_0177_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0177",
+      "inspection_id": "train_0177_r1"
+    },
+    {
+      "id": 178,
+      "file_name": "data/weld/train/images/train_0178_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0178",
+      "inspection_id": "train_0178_r1"
+    },
+    {
+      "id": 179,
+      "file_name": "data/weld/train/images/train_0179_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0179",
+      "inspection_id": "train_0179_r1"
+    },
+    {
+      "id": 180,
+      "file_name": "data/weld/train/images/train_0180_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0180",
+      "inspection_id": "train_0180_r1"
+    },
+    {
+      "id": 181,
+      "file_name": "data/weld/train/images/train_0181_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0181",
+      "inspection_id": "train_0181_r1"
+    },
+    {
+      "id": 182,
+      "file_name": "data/weld/train/images/train_0182_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0182",
+      "inspection_id": "train_0182_r1"
+    },
+    {
+      "id": 183,
+      "file_name": "data/weld/train/images/train_0183_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0183",
+      "inspection_id": "train_0183_r1"
+    },
+    {
+      "id": 184,
+      "file_name": "data/weld/train/images/train_0184_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0184",
+      "inspection_id": "train_0184_r1"
+    },
+    {
+      "id": 185,
+      "file_name": "data/weld/train/images/train_0185_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0185",
+      "inspection_id": "train_0185_r1"
+    },
+    {
+      "id": 186,
+      "file_name": "data/weld/train/images/train_0186_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0186",
+      "inspection_id": "train_0186_r1"
+    },
+    {
+      "id": 187,
+      "file_name": "data/weld/train/images/train_0187_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0187",
+      "inspection_id": "train_0187_r1"
+    },
+    {
+      "id": 188,
+      "file_name": "data/weld/train/images/train_0188_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0188",
+      "inspection_id": "train_0188_r1"
+    },
+    {
+      "id": 189,
+      "file_name": "data/weld/train/images/train_0189_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0189",
+      "inspection_id": "train_0189_r1"
+    },
+    {
+      "id": 190,
+      "file_name": "data/weld/train/images/train_0190_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0190",
+      "inspection_id": "train_0190_r1"
+    },
+    {
+      "id": 191,
+      "file_name": "data/weld/train/images/train_0191_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0191",
+      "inspection_id": "train_0191_r1"
+    },
+    {
+      "id": 192,
+      "file_name": "data/weld/train/images/train_0192_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0192",
+      "inspection_id": "train_0192_r1"
+    },
+    {
+      "id": 193,
+      "file_name": "data/weld/train/images/train_0193_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0193",
+      "inspection_id": "train_0193_r1"
+    },
+    {
+      "id": 194,
+      "file_name": "data/weld/train/images/train_0194_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0194",
+      "inspection_id": "train_0194_r1"
+    },
+    {
+      "id": 195,
+      "file_name": "data/weld/train/images/train_0195_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0195",
+      "inspection_id": "train_0195_r1"
+    },
+    {
+      "id": 196,
+      "file_name": "data/weld/train/images/train_0196_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0196",
+      "inspection_id": "train_0196_r1"
+    },
+    {
+      "id": 197,
+      "file_name": "data/weld/train/images/train_0197_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0197",
+      "inspection_id": "train_0197_r1"
+    },
+    {
+      "id": 198,
+      "file_name": "data/weld/train/images/train_0198_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0198",
+      "inspection_id": "train_0198_r1"
+    },
+    {
+      "id": 199,
+      "file_name": "data/weld/train/images/train_0199_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0199",
+      "inspection_id": "train_0199_r1"
+    },
+    {
+      "id": 200,
+      "file_name": "data/weld/train/images/train_0200_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0200",
+      "inspection_id": "train_0200_r1"
+    },
+    {
+      "id": 201,
+      "file_name": "data/weld/train/images/train_0201_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0201",
+      "inspection_id": "train_0201_r1"
+    },
+    {
+      "id": 202,
+      "file_name": "data/weld/train/images/train_0202_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0202",
+      "inspection_id": "train_0202_r1"
+    },
+    {
+      "id": 203,
+      "file_name": "data/weld/train/images/train_0203_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0203",
+      "inspection_id": "train_0203_r1"
+    },
+    {
+      "id": 204,
+      "file_name": "data/weld/train/images/train_0204_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0204",
+      "inspection_id": "train_0204_r1"
+    },
+    {
+      "id": 205,
+      "file_name": "data/weld/train/images/train_0205_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0205",
+      "inspection_id": "train_0205_r1"
+    },
+    {
+      "id": 206,
+      "file_name": "data/weld/train/images/train_0206_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0206",
+      "inspection_id": "train_0206_r1"
+    },
+    {
+      "id": 207,
+      "file_name": "data/weld/train/images/train_0207_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0207",
+      "inspection_id": "train_0207_r1"
+    },
+    {
+      "id": 208,
+      "file_name": "data/weld/train/images/train_0208_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0208",
+      "inspection_id": "train_0208_r1"
+    },
+    {
+      "id": 209,
+      "file_name": "data/weld/train/images/train_0209_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0209",
+      "inspection_id": "train_0209_r1"
+    },
+    {
+      "id": 210,
+      "file_name": "data/weld/train/images/train_0210_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0210",
+      "inspection_id": "train_0210_r1"
+    },
+    {
+      "id": 211,
+      "file_name": "data/weld/train/images/train_0211_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0211",
+      "inspection_id": "train_0211_r1"
+    },
+    {
+      "id": 212,
+      "file_name": "data/weld/train/images/train_0212_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0212",
+      "inspection_id": "train_0212_r1"
+    },
+    {
+      "id": 213,
+      "file_name": "data/weld/train/images/train_0213_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0213",
+      "inspection_id": "train_0213_r1"
+    },
+    {
+      "id": 214,
+      "file_name": "data/weld/train/images/train_0214_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0214",
+      "inspection_id": "train_0214_r1"
+    },
+    {
+      "id": 215,
+      "file_name": "data/weld/train/images/train_0215_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0215",
+      "inspection_id": "train_0215_r1"
+    },
+    {
+      "id": 216,
+      "file_name": "data/weld/train/images/train_0216_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0216",
+      "inspection_id": "train_0216_r1"
+    },
+    {
+      "id": 217,
+      "file_name": "data/weld/train/images/train_0217_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0217",
+      "inspection_id": "train_0217_r1"
+    },
+    {
+      "id": 218,
+      "file_name": "data/weld/train/images/train_0218_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0218",
+      "inspection_id": "train_0218_r1"
+    },
+    {
+      "id": 219,
+      "file_name": "data/weld/train/images/train_0219_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0219",
+      "inspection_id": "train_0219_r1"
+    },
+    {
+      "id": 220,
+      "file_name": "data/weld/train/images/train_0220_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0220",
+      "inspection_id": "train_0220_r1"
+    },
+    {
+      "id": 221,
+      "file_name": "data/weld/train/images/train_0221_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0221",
+      "inspection_id": "train_0221_r1"
+    },
+    {
+      "id": 222,
+      "file_name": "data/weld/train/images/train_0222_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0222",
+      "inspection_id": "train_0222_r1"
+    },
+    {
+      "id": 223,
+      "file_name": "data/weld/train/images/train_0223_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0223",
+      "inspection_id": "train_0223_r1"
+    },
+    {
+      "id": 224,
+      "file_name": "data/weld/train/images/train_0224_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0224",
+      "inspection_id": "train_0224_r1"
+    },
+    {
+      "id": 225,
+      "file_name": "data/weld/train/images/train_0225_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0225",
+      "inspection_id": "train_0225_r1"
+    },
+    {
+      "id": 226,
+      "file_name": "data/weld/train/images/train_0226_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0226",
+      "inspection_id": "train_0226_r1"
+    },
+    {
+      "id": 227,
+      "file_name": "data/weld/train/images/train_0227_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0227",
+      "inspection_id": "train_0227_r1"
+    },
+    {
+      "id": 228,
+      "file_name": "data/weld/train/images/train_0228_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0228",
+      "inspection_id": "train_0228_r1"
+    },
+    {
+      "id": 229,
+      "file_name": "data/weld/train/images/train_0229_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0229",
+      "inspection_id": "train_0229_r1"
+    },
+    {
+      "id": 230,
+      "file_name": "data/weld/train/images/train_0230_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0230",
+      "inspection_id": "train_0230_r1"
+    },
+    {
+      "id": 231,
+      "file_name": "data/weld/train/images/train_0231_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0231",
+      "inspection_id": "train_0231_r1"
+    },
+    {
+      "id": 232,
+      "file_name": "data/weld/train/images/train_0232_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0232",
+      "inspection_id": "train_0232_r1"
+    },
+    {
+      "id": 233,
+      "file_name": "data/weld/train/images/train_0233_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0233",
+      "inspection_id": "train_0233_r1"
+    },
+    {
+      "id": 234,
+      "file_name": "data/weld/train/images/train_0234_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0234",
+      "inspection_id": "train_0234_r1"
+    },
+    {
+      "id": 235,
+      "file_name": "data/weld/train/images/train_0235_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0235",
+      "inspection_id": "train_0235_r1"
+    },
+    {
+      "id": 236,
+      "file_name": "data/weld/train/images/train_0236_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0236",
+      "inspection_id": "train_0236_r1"
+    },
+    {
+      "id": 237,
+      "file_name": "data/weld/train/images/train_0237_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0237",
+      "inspection_id": "train_0237_r1"
+    },
+    {
+      "id": 238,
+      "file_name": "data/weld/train/images/train_0238_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0238",
+      "inspection_id": "train_0238_r1"
+    },
+    {
+      "id": 239,
+      "file_name": "data/weld/train/images/train_0239_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0239",
+      "inspection_id": "train_0239_r1"
+    },
+    {
+      "id": 240,
+      "file_name": "data/weld/train/images/train_0240_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0240",
+      "inspection_id": "train_0240_r1"
+    },
+    {
+      "id": 241,
+      "file_name": "data/weld/train/images/train_0241_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0241",
+      "inspection_id": "train_0241_r1"
+    },
+    {
+      "id": 242,
+      "file_name": "data/weld/train/images/train_0242_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0242",
+      "inspection_id": "train_0242_r1"
+    },
+    {
+      "id": 243,
+      "file_name": "data/weld/train/images/train_0243_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0243",
+      "inspection_id": "train_0243_r1"
+    },
+    {
+      "id": 244,
+      "file_name": "data/weld/train/images/train_0244_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0244",
+      "inspection_id": "train_0244_r1"
+    },
+    {
+      "id": 245,
+      "file_name": "data/weld/train/images/train_0245_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0245",
+      "inspection_id": "train_0245_r1"
+    },
+    {
+      "id": 246,
+      "file_name": "data/weld/train/images/train_0246_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0246",
+      "inspection_id": "train_0246_r1"
+    },
+    {
+      "id": 247,
+      "file_name": "data/weld/train/images/train_0247_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0247",
+      "inspection_id": "train_0247_r1"
+    },
+    {
+      "id": 248,
+      "file_name": "data/weld/train/images/train_0248_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0248",
+      "inspection_id": "train_0248_r1"
+    },
+    {
+      "id": 249,
+      "file_name": "data/weld/train/images/train_0249_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0249",
+      "inspection_id": "train_0249_r1"
+    },
+    {
+      "id": 250,
+      "file_name": "data/weld/train/images/train_0250_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0250",
+      "inspection_id": "train_0250_r1"
+    },
+    {
+      "id": 251,
+      "file_name": "data/weld/train/images/train_0251_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0251",
+      "inspection_id": "train_0251_r1"
+    },
+    {
+      "id": 252,
+      "file_name": "data/weld/train/images/train_0252_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0252",
+      "inspection_id": "train_0252_r1"
+    },
+    {
+      "id": 253,
+      "file_name": "data/weld/train/images/train_0253_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0253",
+      "inspection_id": "train_0253_r1"
+    },
+    {
+      "id": 254,
+      "file_name": "data/weld/train/images/train_0254_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0254",
+      "inspection_id": "train_0254_r1"
+    },
+    {
+      "id": 255,
+      "file_name": "data/weld/train/images/train_0255_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0255",
+      "inspection_id": "train_0255_r1"
+    },
+    {
+      "id": 256,
+      "file_name": "data/weld/train/images/train_0256_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0256",
+      "inspection_id": "train_0256_r1"
+    },
+    {
+      "id": 257,
+      "file_name": "data/weld/train/images/train_0257_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0257",
+      "inspection_id": "train_0257_r1"
+    },
+    {
+      "id": 258,
+      "file_name": "data/weld/train/images/train_0258_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0258",
+      "inspection_id": "train_0258_r1"
+    },
+    {
+      "id": 259,
+      "file_name": "data/weld/train/images/train_0259_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0259",
+      "inspection_id": "train_0259_r1"
+    },
+    {
+      "id": 260,
+      "file_name": "data/weld/train/images/train_0260_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0260",
+      "inspection_id": "train_0260_r1"
+    },
+    {
+      "id": 261,
+      "file_name": "data/weld/train/images/train_0261_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0261",
+      "inspection_id": "train_0261_r1"
+    },
+    {
+      "id": 262,
+      "file_name": "data/weld/train/images/train_0262_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "train_w0262",
+      "inspection_id": "train_0262_r1"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        183,
+        156,
+        73,
+        100
+      ],
+      "area": 7300,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 3,
+      "category_id": 2,
+      "bbox": [
+        126,
+        0,
+        87,
+        72
+      ],
+      "area": 6264,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 4,
+      "category_id": 2,
+      "bbox": [
+        8,
+        178,
+        150,
+        78
+      ],
+      "area": 11700,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 9,
+      "category_id": 2,
+      "bbox": [
+        76,
+        0,
+        180,
+        75
+      ],
+      "area": 13500,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 11,
+      "category_id": 2,
+      "bbox": [
+        0,
+        0,
+        135,
+        65
+      ],
+      "area": 8775,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 11,
+      "category_id": 2,
+      "bbox": [
+        109,
+        115,
+        94,
+        119
+      ],
+      "area": 11186,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 11,
+      "category_id": 2,
+      "bbox": [
+        222,
+        140,
+        34,
+        50
+      ],
+      "area": 1700,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 14,
+      "category_id": 2,
+      "bbox": [
+        0,
+        77,
+        94,
+        179
+      ],
+      "area": 16826,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 16,
+      "category_id": 2,
+      "bbox": [
+        78,
+        0,
+        144,
+        137
+      ],
+      "area": 19728,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 17,
+      "category_id": 2,
+      "bbox": [
+        54,
+        78,
+        75,
+        63
+      ],
+      "area": 4725,
+      "iscrowd": 0
+    },
+    {
+      "id": 11,
+      "image_id": 17,
+      "category_id": 2,
+      "bbox": [
+        0,
+        172,
+        48,
+        50
+      ],
+      "area": 2400,
+      "iscrowd": 0
+    },
+    {
+      "id": 12,
+      "image_id": 20,
+      "category_id": 2,
+      "bbox": [
+        55,
+        60,
+        91,
+        118
+      ],
+      "area": 10738,
+      "iscrowd": 0
+    },
+    {
+      "id": 13,
+      "image_id": 21,
+      "category_id": 2,
+      "bbox": [
+        200,
+        125,
+        56,
+        106
+      ],
+      "area": 5936,
+      "iscrowd": 0
+    },
+    {
+      "id": 14,
+      "image_id": 24,
+      "category_id": 1,
+      "bbox": [
+        33,
+        233,
+        156,
+        23
+      ],
+      "area": 3588,
+      "iscrowd": 0
+    },
+    {
+      "id": 15,
+      "image_id": 25,
+      "category_id": 2,
+      "bbox": [
+        68,
+        197,
+        181,
+        59
+      ],
+      "area": 10679,
+      "iscrowd": 0
+    },
+    {
+      "id": 16,
+      "image_id": 27,
+      "category_id": 2,
+      "bbox": [
+        0,
+        83,
+        67,
+        81
+      ],
+      "area": 5427,
+      "iscrowd": 0
+    },
+    {
+      "id": 17,
+      "image_id": 35,
+      "category_id": 2,
+      "bbox": [
+        0,
+        0,
+        155,
+        162
+      ],
+      "area": 25110,
+      "iscrowd": 0
+    },
+    {
+      "id": 18,
+      "image_id": 36,
+      "category_id": 1,
+      "bbox": [
+        104,
+        158,
+        152,
+        98
+      ],
+      "area": 14896,
+      "iscrowd": 0
+    },
+    {
+      "id": 19,
+      "image_id": 36,
+      "category_id": 1,
+      "bbox": [
+        116,
+        20,
+        140,
+        81
+      ],
+      "area": 11340,
+      "iscrowd": 0
+    },
+    {
+      "id": 20,
+      "image_id": 43,
+      "category_id": 3,
+      "bbox": [
+        160,
+        190,
+        96,
+        66
+      ],
+      "area": 6336,
+      "iscrowd": 0
+    },
+    {
+      "id": 21,
+      "image_id": 44,
+      "category_id": 3,
+      "bbox": [
+        0,
+        114,
+        181,
+        51
+      ],
+      "area": 9231,
+      "iscrowd": 0
+    },
+    {
+      "id": 22,
+      "image_id": 48,
+      "category_id": 1,
+      "bbox": [
+        78,
+        0,
+        168,
+        71
+      ],
+      "area": 11928,
+      "iscrowd": 0
+    },
+    {
+      "id": 23,
+      "image_id": 50,
+      "category_id": 2,
+      "bbox": [
+        0,
+        0,
+        142,
+        189
+      ],
+      "area": 26838,
+      "iscrowd": 0
+    },
+    {
+      "id": 24,
+      "image_id": 52,
+      "category_id": 2,
+      "bbox": [
+        117,
+        37,
+        118,
+        98
+      ],
+      "area": 11564,
+      "iscrowd": 0
+    },
+    {
+      "id": 25,
+      "image_id": 53,
+      "category_id": 2,
+      "bbox": [
+        136,
+        115,
+        100,
+        81
+      ],
+      "area": 8100,
+      "iscrowd": 0
+    },
+    {
+      "id": 26,
+      "image_id": 54,
+      "category_id": 2,
+      "bbox": [
+        164,
+        28,
+        92,
+        106
+      ],
+      "area": 9752,
+      "iscrowd": 0
+    },
+    {
+      "id": 27,
+      "image_id": 60,
+      "category_id": 2,
+      "bbox": [
+        204,
+        217,
+        52,
+        39
+      ],
+      "area": 2028,
+      "iscrowd": 0
+    },
+    {
+      "id": 28,
+      "image_id": 62,
+      "category_id": 2,
+      "bbox": [
+        44,
+        135,
+        188,
+        100
+      ],
+      "area": 18800,
+      "iscrowd": 0
+    },
+    {
+      "id": 29,
+      "image_id": 64,
+      "category_id": 2,
+      "bbox": [
+        53,
+        197,
+        118,
+        59
+      ],
+      "area": 6962,
+      "iscrowd": 0
+    },
+    {
+      "id": 30,
+      "image_id": 67,
+      "category_id": 2,
+      "bbox": [
+        135,
+        0,
+        80,
+        18
+      ],
+      "area": 1440,
+      "iscrowd": 0
+    },
+    {
+      "id": 31,
+      "image_id": 71,
+      "category_id": 2,
+      "bbox": [
+        0,
+        0,
+        59,
+        98
+      ],
+      "area": 5782,
+      "iscrowd": 0
+    },
+    {
+      "id": 32,
+      "image_id": 73,
+      "category_id": 3,
+      "bbox": [
+        0,
+        89,
+        103,
+        69
+      ],
+      "area": 7107,
+      "iscrowd": 0
+    },
+    {
+      "id": 33,
+      "image_id": 74,
+      "category_id": 2,
+      "bbox": [
+        6,
+        0,
+        58,
+        10
+      ],
+      "area": 580,
+      "iscrowd": 0
+    },
+    {
+      "id": 34,
+      "image_id": 79,
+      "category_id": 3,
+      "bbox": [
+        0,
+        135,
+        256,
+        84
+      ],
+      "area": 21504,
+      "iscrowd": 0
+    },
+    {
+      "id": 35,
+      "image_id": 82,
+      "category_id": 3,
+      "bbox": [
+        0,
+        99,
+        201,
+        104
+      ],
+      "area": 20904,
+      "iscrowd": 0
+    },
+    {
+      "id": 36,
+      "image_id": 84,
+      "category_id": 2,
+      "bbox": [
+        0,
+        116,
+        35,
+        81
+      ],
+      "area": 2835,
+      "iscrowd": 0
+    },
+    {
+      "id": 37,
+      "image_id": 85,
+      "category_id": 3,
+      "bbox": [
+        17,
+        97,
+        239,
+        88
+      ],
+      "area": 21032,
+      "iscrowd": 0
+    },
+    {
+      "id": 38,
+      "image_id": 86,
+      "category_id": 2,
+      "bbox": [
+        13,
+        22,
+        106,
+        88
+      ],
+      "area": 9328,
+      "iscrowd": 0
+    },
+    {
+      "id": 39,
+      "image_id": 88,
+      "category_id": 2,
+      "bbox": [
+        0,
+        93,
+        64,
+        106
+      ],
+      "area": 6784,
+      "iscrowd": 0
+    },
+    {
+      "id": 40,
+      "image_id": 90,
+      "category_id": 2,
+      "bbox": [
+        109,
+        0,
+        135,
+        69
+      ],
+      "area": 9315,
+      "iscrowd": 0
+    },
+    {
+      "id": 41,
+      "image_id": 92,
+      "category_id": 2,
+      "bbox": [
+        68,
+        68,
+        188,
+        188
+      ],
+      "area": 35344,
+      "iscrowd": 0
+    },
+    {
+      "id": 42,
+      "image_id": 95,
+      "category_id": 2,
+      "bbox": [
+        136,
+        82,
+        120,
+        106
+      ],
+      "area": 12720,
+      "iscrowd": 0
+    },
+    {
+      "id": 43,
+      "image_id": 97,
+      "category_id": 2,
+      "bbox": [
+        0,
+        0,
+        77,
+        35
+      ],
+      "area": 2695,
+      "iscrowd": 0
+    },
+    {
+      "id": 44,
+      "image_id": 99,
+      "category_id": 2,
+      "bbox": [
+        186,
+        65,
+        70,
+        88
+      ],
+      "area": 6160,
+      "iscrowd": 0
+    },
+    {
+      "id": 45,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        0,
+        7,
+        96,
+        94
+      ],
+      "area": 9024,
+      "iscrowd": 0
+    },
+    {
+      "id": 46,
+      "image_id": 109,
+      "category_id": 2,
+      "bbox": [
+        0,
+        125,
+        134,
+        131
+      ],
+      "area": 17554,
+      "iscrowd": 0
+    },
+    {
+      "id": 47,
+      "image_id": 110,
+      "category_id": 3,
+      "bbox": [
+        57,
+        146,
+        199,
+        51
+      ],
+      "area": 10149,
+      "iscrowd": 0
+    },
+    {
+      "id": 48,
+      "image_id": 112,
+      "category_id": 1,
+      "bbox": [
+        0,
+        59,
+        173,
+        113
+      ],
+      "area": 19549,
+      "iscrowd": 0
+    },
+    {
+      "id": 49,
+      "image_id": 115,
+      "category_id": 2,
+      "bbox": [
+        0,
+        140,
+        88,
+        81
+      ],
+      "area": 7128,
+      "iscrowd": 0
+    },
+    {
+      "id": 50,
+      "image_id": 116,
+      "category_id": 2,
+      "bbox": [
+        56,
+        0,
+        125,
+        72
+      ],
+      "area": 9000,
+      "iscrowd": 0
+    },
+    {
+      "id": 51,
+      "image_id": 117,
+      "category_id": 2,
+      "bbox": [
+        216,
+        70,
+        40,
+        56
+      ],
+      "area": 2240,
+      "iscrowd": 0
+    },
+    {
+      "id": 52,
+      "image_id": 118,
+      "category_id": 3,
+      "bbox": [
+        0,
+        52,
+        256,
+        103
+      ],
+      "area": 26368,
+      "iscrowd": 0
+    },
+    {
+      "id": 53,
+      "image_id": 120,
+      "category_id": 2,
+      "bbox": [
+        201,
+        77,
+        55,
+        75
+      ],
+      "area": 4125,
+      "iscrowd": 0
+    },
+    {
+      "id": 54,
+      "image_id": 121,
+      "category_id": 2,
+      "bbox": [
+        0,
+        128,
+        40,
+        59
+      ],
+      "area": 2360,
+      "iscrowd": 0
+    },
+    {
+      "id": 55,
+      "image_id": 133,
+      "category_id": 2,
+      "bbox": [
+        0,
+        191,
+        45,
+        63
+      ],
+      "area": 2835,
+      "iscrowd": 0
+    },
+    {
+      "id": 56,
+      "image_id": 135,
+      "category_id": 2,
+      "bbox": [
+        120,
+        140,
+        88,
+        75
+      ],
+      "area": 6600,
+      "iscrowd": 0
+    },
+    {
+      "id": 57,
+      "image_id": 136,
+      "category_id": 3,
+      "bbox": [
+        220,
+        57,
+        36,
+        57
+      ],
+      "area": 2052,
+      "iscrowd": 0
+    },
+    {
+      "id": 58,
+      "image_id": 136,
+      "category_id": 3,
+      "bbox": [
+        0,
+        35,
+        179,
+        96
+      ],
+      "area": 17184,
+      "iscrowd": 0
+    },
+    {
+      "id": 59,
+      "image_id": 137,
+      "category_id": 2,
+      "bbox": [
+        0,
+        4,
+        124,
+        144
+      ],
+      "area": 17856,
+      "iscrowd": 0
+    },
+    {
+      "id": 60,
+      "image_id": 139,
+      "category_id": 2,
+      "bbox": [
+        109,
+        0,
+        147,
+        116
+      ],
+      "area": 17052,
+      "iscrowd": 0
+    },
+    {
+      "id": 61,
+      "image_id": 143,
+      "category_id": 2,
+      "bbox": [
+        48,
+        8,
+        106,
+        69
+      ],
+      "area": 7314,
+      "iscrowd": 0
+    },
+    {
+      "id": 62,
+      "image_id": 144,
+      "category_id": 2,
+      "bbox": [
+        13,
+        0,
+        69,
+        49
+      ],
+      "area": 3381,
+      "iscrowd": 0
+    },
+    {
+      "id": 63,
+      "image_id": 146,
+      "category_id": 2,
+      "bbox": [
+        105,
+        0,
+        151,
+        82
+      ],
+      "area": 12382,
+      "iscrowd": 0
+    },
+    {
+      "id": 64,
+      "image_id": 152,
+      "category_id": 2,
+      "bbox": [
+        144,
+        93,
+        112,
+        163
+      ],
+      "area": 18256,
+      "iscrowd": 0
+    },
+    {
+      "id": 65,
+      "image_id": 159,
+      "category_id": 2,
+      "bbox": [
+        0,
+        47,
+        80,
+        100
+      ],
+      "area": 8000,
+      "iscrowd": 0
+    },
+    {
+      "id": 66,
+      "image_id": 160,
+      "category_id": 2,
+      "bbox": [
+        13,
+        0,
+        94,
+        106
+      ],
+      "area": 9964,
+      "iscrowd": 0
+    },
+    {
+      "id": 67,
+      "image_id": 160,
+      "category_id": 2,
+      "bbox": [
+        126,
+        12,
+        50,
+        50
+      ],
+      "area": 2500,
+      "iscrowd": 0
+    },
+    {
+      "id": 68,
+      "image_id": 161,
+      "category_id": 2,
+      "bbox": [
+        38,
+        137,
+        218,
+        119
+      ],
+      "area": 25942,
+      "iscrowd": 0
+    },
+    {
+      "id": 69,
+      "image_id": 163,
+      "category_id": 3,
+      "bbox": [
+        0,
+        43,
+        251,
+        91
+      ],
+      "area": 22841,
+      "iscrowd": 0
+    },
+    {
+      "id": 70,
+      "image_id": 164,
+      "category_id": 2,
+      "bbox": [
+        0,
+        94,
+        17,
+        19
+      ],
+      "area": 323,
+      "iscrowd": 0
+    },
+    {
+      "id": 71,
+      "image_id": 168,
+      "category_id": 2,
+      "bbox": [
+        153,
+        50,
+        103,
+        93
+      ],
+      "area": 9579,
+      "iscrowd": 0
+    },
+    {
+      "id": 72,
+      "image_id": 169,
+      "category_id": 3,
+      "bbox": [
+        42,
+        153,
+        214,
+        85
+      ],
+      "area": 18190,
+      "iscrowd": 0
+    },
+    {
+      "id": 73,
+      "image_id": 170,
+      "category_id": 2,
+      "bbox": [
+        76,
+        203,
+        135,
+        53
+      ],
+      "area": 7155,
+      "iscrowd": 0
+    },
+    {
+      "id": 74,
+      "image_id": 171,
+      "category_id": 2,
+      "bbox": [
+        0,
+        111,
+        142,
+        69
+      ],
+      "area": 9798,
+      "iscrowd": 0
+    },
+    {
+      "id": 75,
+      "image_id": 172,
+      "category_id": 2,
+      "bbox": [
+        0,
+        135,
+        209,
+        121
+      ],
+      "area": 25289,
+      "iscrowd": 0
+    },
+    {
+      "id": 76,
+      "image_id": 174,
+      "category_id": 3,
+      "bbox": [
+        47,
+        179,
+        209,
+        77
+      ],
+      "area": 16093,
+      "iscrowd": 0
+    },
+    {
+      "id": 77,
+      "image_id": 175,
+      "category_id": 2,
+      "bbox": [
+        0,
+        49,
+        203,
+        129
+      ],
+      "area": 26187,
+      "iscrowd": 0
+    },
+    {
+      "id": 78,
+      "image_id": 176,
+      "category_id": 1,
+      "bbox": [
+        183,
+        8,
+        73,
+        61
+      ],
+      "area": 4453,
+      "iscrowd": 0
+    },
+    {
+      "id": 79,
+      "image_id": 180,
+      "category_id": 2,
+      "bbox": [
+        25,
+        107,
+        94,
+        106
+      ],
+      "area": 9964,
+      "iscrowd": 0
+    },
+    {
+      "id": 80,
+      "image_id": 182,
+      "category_id": 2,
+      "bbox": [
+        154,
+        162,
+        75,
+        94
+      ],
+      "area": 7050,
+      "iscrowd": 0
+    },
+    {
+      "id": 81,
+      "image_id": 184,
+      "category_id": 1,
+      "bbox": [
+        0,
+        39,
+        195,
+        169
+      ],
+      "area": 32955,
+      "iscrowd": 0
+    },
+    {
+      "id": 82,
+      "image_id": 189,
+      "category_id": 1,
+      "bbox": [
+        75,
+        95,
+        130,
+        91
+      ],
+      "area": 11830,
+      "iscrowd": 0
+    },
+    {
+      "id": 83,
+      "image_id": 193,
+      "category_id": 1,
+      "bbox": [
+        0,
+        0,
+        77,
+        90
+      ],
+      "area": 6930,
+      "iscrowd": 0
+    },
+    {
+      "id": 84,
+      "image_id": 193,
+      "category_id": 1,
+      "bbox": [
+        156,
+        5,
+        95,
+        64
+      ],
+      "area": 6080,
+      "iscrowd": 0
+    },
+    {
+      "id": 85,
+      "image_id": 198,
+      "category_id": 2,
+      "bbox": [
+        55,
+        82,
+        125,
+        125
+      ],
+      "area": 15625,
+      "iscrowd": 0
+    },
+    {
+      "id": 86,
+      "image_id": 203,
+      "category_id": 2,
+      "bbox": [
+        231,
+        0,
+        25,
+        140
+      ],
+      "area": 3500,
+      "iscrowd": 0
+    },
+    {
+      "id": 87,
+      "image_id": 203,
+      "category_id": 2,
+      "bbox": [
+        151,
+        106,
+        105,
+        122
+      ],
+      "area": 12810,
+      "iscrowd": 0
+    },
+    {
+      "id": 88,
+      "image_id": 204,
+      "category_id": 2,
+      "bbox": [
+        186,
+        0,
+        70,
+        76
+      ],
+      "area": 5320,
+      "iscrowd": 0
+    },
+    {
+      "id": 89,
+      "image_id": 205,
+      "category_id": 2,
+      "bbox": [
+        97,
+        104,
+        138,
+        138
+      ],
+      "area": 19044,
+      "iscrowd": 0
+    },
+    {
+      "id": 90,
+      "image_id": 209,
+      "category_id": 1,
+      "bbox": [
+        0,
+        191,
+        77,
+        65
+      ],
+      "area": 5005,
+      "iscrowd": 0
+    },
+    {
+      "id": 91,
+      "image_id": 209,
+      "category_id": 1,
+      "bbox": [
+        156,
+        197,
+        95,
+        59
+      ],
+      "area": 5605,
+      "iscrowd": 0
+    },
+    {
+      "id": 92,
+      "image_id": 212,
+      "category_id": 2,
+      "bbox": [
+        142,
+        109,
+        114,
+        147
+      ],
+      "area": 16758,
+      "iscrowd": 0
+    },
+    {
+      "id": 93,
+      "image_id": 217,
+      "category_id": 1,
+      "bbox": [
+        216,
+        35,
+        40,
+        61
+      ],
+      "area": 2440,
+      "iscrowd": 0
+    },
+    {
+      "id": 94,
+      "image_id": 217,
+      "category_id": 1,
+      "bbox": [
+        0,
+        0,
+        235,
+        140
+      ],
+      "area": 32900,
+      "iscrowd": 0
+    },
+    {
+      "id": 95,
+      "image_id": 222,
+      "category_id": 2,
+      "bbox": [
+        8,
+        0,
+        150,
+        92
+      ],
+      "area": 13800,
+      "iscrowd": 0
+    },
+    {
+      "id": 96,
+      "image_id": 224,
+      "category_id": 2,
+      "bbox": [
+        0,
+        148,
+        171,
+        94
+      ],
+      "area": 16074,
+      "iscrowd": 0
+    },
+    {
+      "id": 97,
+      "image_id": 228,
+      "category_id": 1,
+      "bbox": [
+        52,
+        0,
+        204,
+        108
+      ],
+      "area": 22032,
+      "iscrowd": 0
+    },
+    {
+      "id": 98,
+      "image_id": 231,
+      "category_id": 2,
+      "bbox": [
+        0,
+        124,
+        187,
+        132
+      ],
+      "area": 24684,
+      "iscrowd": 0
+    },
+    {
+      "id": 99,
+      "image_id": 236,
+      "category_id": 2,
+      "bbox": [
+        45,
+        146,
+        69,
+        63
+      ],
+      "area": 4347,
+      "iscrowd": 0
+    },
+    {
+      "id": 100,
+      "image_id": 239,
+      "category_id": 3,
+      "bbox": [
+        0,
+        57,
+        235,
+        85
+      ],
+      "area": 19975,
+      "iscrowd": 0
+    },
+    {
+      "id": 101,
+      "image_id": 240,
+      "category_id": 3,
+      "bbox": [
+        0,
+        153,
+        223,
+        99
+      ],
+      "area": 22077,
+      "iscrowd": 0
+    },
+    {
+      "id": 102,
+      "image_id": 241,
+      "category_id": 2,
+      "bbox": [
+        106,
+        174,
+        125,
+        82
+      ],
+      "area": 10250,
+      "iscrowd": 0
+    },
+    {
+      "id": 103,
+      "image_id": 242,
+      "category_id": 2,
+      "bbox": [
+        0,
+        197,
+        66,
+        59
+      ],
+      "area": 3894,
+      "iscrowd": 0
+    },
+    {
+      "id": 104,
+      "image_id": 247,
+      "category_id": 2,
+      "bbox": [
+        204,
+        0,
+        52,
+        54
+      ],
+      "area": 2808,
+      "iscrowd": 0
+    },
+    {
+      "id": 105,
+      "image_id": 249,
+      "category_id": 2,
+      "bbox": [
+        118,
+        7,
+        138,
+        236
+      ],
+      "area": 32568,
+      "iscrowd": 0
+    },
+    {
+      "id": 106,
+      "image_id": 253,
+      "category_id": 2,
+      "bbox": [
+        179,
+        138,
+        77,
+        81
+      ],
+      "area": 6237,
+      "iscrowd": 0
+    },
+    {
+      "id": 107,
+      "image_id": 254,
+      "category_id": 2,
+      "bbox": [
+        0,
+        0,
+        113,
+        78
+      ],
+      "area": 8814,
+      "iscrowd": 0
+    },
+    {
+      "id": 108,
+      "image_id": 254,
+      "category_id": 3,
+      "bbox": [
+        9,
+        163,
+        247,
+        93
+      ],
+      "area": 22971,
+      "iscrowd": 0
+    },
+    {
+      "id": 109,
+      "image_id": 255,
+      "category_id": 1,
+      "bbox": [
+        0,
+        199,
+        96,
+        57
+      ],
+      "area": 5472,
+      "iscrowd": 0
+    },
+    {
+      "id": 110,
+      "image_id": 257,
+      "category_id": 2,
+      "bbox": [
+        184,
+        147,
+        72,
+        81
+      ],
+      "area": 5832,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "slag_inclusion"
+    },
+    {
+      "id": 2,
+      "name": "spatter"
+    },
+    {
+      "id": 3,
+      "name": "undercut"
+    }
+  ]
+}

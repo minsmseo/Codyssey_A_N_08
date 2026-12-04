@@ -1,0 +1,10 @@
+# 불일치 수집과 개정 재판정 설정
+dev_config: configs/dev.yaml
+eval_config: configs/eval.yaml
+sample:
+  size: 36          # dev 1차 검사 구역에서 뽑는 검사자 표본 (30개 이상)
+  seed: 20260824
+  min_review: 12    # 재검 구역 최소 수 (나머지는 자동 판정 구역)
+paths:
+  inspector_labels: outputs/reconcile/inspector_labels.csv
+  eval_metrics: outputs/eval/eval_metrics.json

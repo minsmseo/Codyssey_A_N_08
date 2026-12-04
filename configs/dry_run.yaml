@@ -1,0 +1,19 @@
+# dry_run 분할의 검사 / 검토 / 평가 설정
+split: dry_run
+thresholds: configs/thresholds.yaml      # 판정 설정 파일 (임계값, 촬영 품질 판정식)
+data_config: configs/weld_data.yaml
+reviewer: mock_annotation_review
+paths:
+  input: data/weld/dry_run
+  metadata: data/weld/dry_run/metadata.csv
+  detections: outputs/dry_run/detections.jsonl
+  first_decisions: outputs/dry_run/first_decisions.csv
+  review_queue: outputs/dry_run/review_queue.csv
+  final_decisions: outputs/dry_run/final_decisions.csv
+  annotations: data/weld/labels/annotations_dry_run.json
+  review_outcomes: data/weld/labels/review_outcomes_dry_run.csv
+costs:                                   # weld_spec.md 6절 상대 비용
+  missed_defect: 100
+  false_reject: 15
+  reinspection: 4
+baseline_threshold: 0.5

@@ -1,0 +1,25 @@
+# dev 분할의 검사 / 검토 / 평가 설정
+split: dev
+thresholds: configs/thresholds.yaml      # 판정 설정 파일 (임계값, 촬영 품질 판정식)
+data_config: configs/weld_data.yaml
+reviewer: mock_annotation_review
+paths:
+  input: data/weld/dev
+  metadata: data/weld/dev/metadata.csv
+  detections: outputs/dev/detections.jsonl
+  first_decisions: outputs/dev/first_decisions.csv
+  review_queue: outputs/dev/review_queue.csv
+  final_decisions: outputs/dev/final_decisions.csv
+  annotations: data/weld/labels/annotations_dev.json
+  review_outcomes: data/weld/labels/review_outcomes_dev.csv
+costs:                                   # weld_spec.md 6절 상대 비용
+  missed_defect: 100
+  false_reject: 15
+  reinspection: 4
+baseline_threshold: 0.5
+gates:
+  defect_detection: {min: 16}
+  defect_detection_by_condition: {min: 3}
+  normal_final_reject: {max: 18}
+  reinspections: {max: 44}
+  total_cost: {max: 840}

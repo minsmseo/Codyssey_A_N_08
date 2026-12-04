@@ -1,0 +1,9 @@
+weld_id,final_label,review_note
+dry_run_w0001,slag_inclusion,annotation_based_mock_review
+dry_run_w0002,normal,annotation_based_mock_review
+dry_run_w0003,normal,annotation_based_mock_review
+dry_run_w0004,spatter,annotation_based_mock_review
+dry_run_w0005,normal,annotation_based_mock_review
+dry_run_w0006,undercut,annotation_based_mock_review
+dry_run_w0007,normal,annotation_based_mock_review
+dry_run_w0008,slag_inclusion,annotation_based_mock_review

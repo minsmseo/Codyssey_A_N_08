@@ -1,0 +1,62 @@
+# 데이터 준비 설정 (fetch / generate / validate 공용)
+rule_version: "1.0.0"
+seed: 20260824
+
+dataset:
+  name: "Annotated Image Dataset for Shielded Metal Arc Welding (SMAW) Surface Defect Detection"
+  id: f7j76vz53p
+  version: 1
+  doi: "10.17632/f7j76vz53p.1"
+  licence: "CC BY 4.0"
+  api_base: "https://data.mendeley.com/public-api"
+
+fetch:
+  raw_dir: data/raw
+  folders:            # val/ 은 학습 폴더와 변형본이 겹쳐 받지 않는다
+    - test
+    - train/train_fold_1
+  max_files_per_folder: 1000   # 폴더마다 파일 이름 순 1,000건 (공개 목록과 같은 범위)
+  workers: 2
+
+sources:
+  eval_dev: data/raw/test                  # 증강 없는 시험 폴더 -> dev / eval
+  train: data/raw/train/train_fold_1       # 학습 폴더 -> train
+
+output: data/weld
+categories: [slag_inclusion, spatter, undercut]
+
+zones:                    # 구역 자르기 규칙
+  size: 256
+  stride: 32              # 조각 안에서 창을 옮기는 간격(픽셀)
+  anchor_visible: 0.6     # 상자 넓이의 60% 이상이 구역 안에 있어야 결함 구역으로 인정
+  min_label_visible: 0.25 # 이보다 적게 남은 상자는 라벨에서 뺌
+  min_label_side: 8       # 잘린 뒤 한 변이 8픽셀 미만이면 라벨에서 뺌
+  normal_margin: 8        # 정상 구역은 모든 결함 상자에서 8픽셀 이상 떨어짐
+  normal_min_std: 12.0    # 배경만 보이는 평평한 창 제외
+  normal_min_gradient: 6.0
+  max_per_tile: 3         # 한 조각에서 결함/정상 각각 최대 구역 수
+  max_window_iou: 0.2     # 같은 조각 안 구역끼리 겹침 상한
+
+conditions:               # weld_spec.md 3-3
+  low_light: {q: [140, 191]}
+  glare: {cx: [96, 160], cy: [104, 152], rx: [24, 48], ry: [8, 20]}
+
+splits:
+  dev:
+    photos: 20
+    defect: 36
+    normal: 42
+    per_condition: {defect: 12, normal: 14}
+  eval:
+    photos: 20
+    defect: 36
+    normal: 42
+    per_condition: {defect: 12, normal: 14}
+  dry_run:
+    defect: 4
+    normal: 4
+    ratio: {standard: 2, low_light: 1, glare: 1}
+  train:
+    max_defect: 400
+    max_normal: 300
+    condition_ratio: {standard: 2, low_light: 1, glare: 1}

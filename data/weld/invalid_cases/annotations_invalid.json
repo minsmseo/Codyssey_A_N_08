@@ -1,0 +1,78 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "data/weld/invalid_cases/images/invalid_0001_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "invalid_w0001",
+      "inspection_id": "invalid_0001_r1"
+    },
+    {
+      "id": 2,
+      "file_name": "data/weld/invalid_cases/images/invalid_0002_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "invalid_w0002",
+      "inspection_id": "invalid_0002_r1"
+    },
+    {
+      "id": 3,
+      "file_name": "data/weld/invalid_cases/images/invalid_0003_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "invalid_w0003",
+      "inspection_id": "invalid_0003_r1"
+    },
+    {
+      "id": 4,
+      "file_name": "data/weld/invalid_cases/images/invalid_0004_r1.png",
+      "width": 256,
+      "height": 256,
+      "weld_id": "invalid_w0004",
+      "inspection_id": "invalid_0004_r1"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        236,
+        236,
+        60,
+        60
+      ],
+      "area": 4100,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        200,
+        113,
+        56,
+        62
+      ],
+      "area": 3472,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "slag_inclusion"
+    },
+    {
+      "id": 2,
+      "name": "spatter"
+    },
+    {
+      "id": 3,
+      "name": "undercut"
+    }
+  ]
+}
