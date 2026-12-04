@@ -175,9 +175,11 @@ def compute(ctx: Ctx, draw: bool = True) -> tuple[list[dict], dict]:
                      "annotation_label": ann, "disagreement_type": kind, "evidence_image": ev,
                      "trusted_source": trusted})
     # template for the per-case reasons the human fills in
-    write_csv(dpath, DECISION_COLS,
-              [{"weld_id": r["weld_id"], "trusted_source": r["trusted_source"],
-                "reason": decided.get(r["weld_id"], {}).get("reason", "")} for r in rows])
+    current = {r["weld_id"]: {"weld_id": r["weld_id"], "trusted_source": r["trusted_source"],
+                              "reason": decided.get(r["weld_id"], {}).get("reason", "")} for r in rows}
+    # cases that stopped disagreeing after a revision keep their recorded reason
+    merged = {**{k: v for k, v in decided.items() if k not in current}, **current}
+    write_csv(dpath, DECISION_COLS, [merged[k] for k in sorted(merged)])
     return rows, snapshot(ctx, rows)
 
 

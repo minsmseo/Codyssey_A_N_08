@@ -1,7 +1,7 @@
 weld_id,ai_final,inspector_label,annotation_label,disagreement_type,evidence_image,trusted_source
 dev_w0001,합격,불합격,합격,inspector_over_reject,outputs/reconcile/evidence/dev_w0001.png,undecided
-dev_w0004,불합격,불합격,합격,annotation_possibly_missing,outputs/reconcile/evidence/dev_w0004.png,annotation
+dev_w0004,불합격,불합격,합격,annotation_possibly_missing,outputs/reconcile/evidence/dev_w0004.png,undecided
 dev_w0060,합격,합격,불합격,annotation_not_visible,outputs/reconcile/evidence/dev_w0060.png,annotation
-dev_w0065,불합격,합격,합격,ai_false_reject,outputs/reconcile/evidence/dev_w0065.png,annotation
+dev_w0065,불합격,합격,합격,ai_false_reject,outputs/reconcile/evidence/dev_w0065.png,undecided
 dev_w0072,불합격,합격,불합격,inspector_missed_defect,outputs/reconcile/evidence/dev_w0072.png,annotation
 dev_w0078,불합격,합격,불합격,inspector_missed_defect,outputs/reconcile/evidence/dev_w0078.png,annotation
