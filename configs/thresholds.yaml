@@ -1,18 +1,20 @@
 # 판정 설정 파일 - dev 로 정하고, 불일치 사례가 쌓이면 개정한다 (criteria_revisions.csv)
-version: v3
+version: v4
 
 # 3단계 판정: conf >= fail -> 불합격 / pass <= conf < fail -> 재검 / conf < pass -> 자동 합격
-pass_threshold: 0.48
-fail_threshold: 0.66
+pass_threshold: 0.04
+fail_threshold: 0.60
 
 # 촬영 품질 판정식 (나쁘면 자동 합격시키지 않고 재검으로 보냄)
 quality:
   low_light:
-    mean_below: 75.0                  # 구역 평균 밝기(0~255)가 이 값 미만
+    mean_below: 90.0                  # 구역 평균 밝기(0~255)가 이 값 미만
   glare:
     saturated_fraction_above: 0.05    # 값 250 이상 픽셀 비율이 이 값 초과
 
-method: rule_saliency
+method: fasterrcnn_mobilenet      # rule_saliency 로 바꾸면 규칙 기반 탐지기 (configs/thresholds_rule.yaml 참고)
+model_path: models/weld_frcnn.pt
+model_min_score: 0.02             # 모델 후보의 최소 점수
 detector:
   window_sizes: [[64, 64], [96, 96], [128, 128], [160, 128], [128, 160], [96, 64], [64, 96]]
   stride: 8

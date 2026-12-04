@@ -19,9 +19,10 @@ from weld_inspection.quality import quality_stats
 ap = argparse.ArgumentParser()
 ap.add_argument("--split", default="dev")
 ap.add_argument("--top", type=int, default=12)
+ap.add_argument("--thresholds", default=None, help="다른 판정 설정 파일로 탐색")
 a = ap.parse_args()
 cfg = load_yaml(REPO_ROOT / f"configs/{a.split}.yaml")
-th = load_yaml(REPO_ROOT / cfg["thresholds"])
+th = load_yaml(a.thresholds or REPO_ROOT / cfg["thresholds"])
 meta = read_csv(REPO_ROOT / cfg["paths"]["metadata"])
 truth = load_truth(read_json(REPO_ROOT / cfg["paths"]["annotations"]), meta)
 det = build_detector(th)
@@ -53,8 +54,8 @@ def simulate(p, f, mean_below, sat_above):
     return cost, gates, overall
 
 
-grid_p = [round(0.30 + 0.02 * i, 2) for i in range(26)]
-grid_f = [round(0.40 + 0.02 * i, 2) for i in range(29)]
+grid_p = [round(0.02 + 0.02 * i, 2) for i in range(40)]
+grid_f = [round(0.04 + 0.02 * i, 2) for i in range(48)]
 res = []
 for p, f, mb, sa in itertools.product(grid_p, grid_f, [0, 70, 80, 90, 100], [0.01, 0.02, 0.03, 0.05, 0.1, 1.0]):
     if f < p:
@@ -72,12 +73,3 @@ cur = simulate(th["pass_threshold"], th["fail_threshold"], th["quality"]["low_li
                th["quality"]["glare"]["saturated_fraction_above"])
 print("current thresholds.yaml:", {k: v for k, v in cur[0].items() if not k.startswith("_")},
       [(g["name"], g["value"], g["passed"]) for g in cur[1]])
-
-# neighbourhood table around the current setting (used when revising the criteria)
-print("pass  fail  cost missed false_rej reinsp gates_ok")
-mb, sa = th["quality"]["low_light"]["mean_below"], th["quality"]["glare"]["saturated_fraction_above"]
-for p in (0.46, 0.48, 0.50, 0.52):
-    for f in (0.66, 0.68, 0.70, 0.72, 0.74):
-        c, g, _ = simulate(p, f, mb, sa)
-        print(f"{p:.2f}  {f:.2f}  {c['total_cost']:4d} {c['missed_defects']:6d} {c['false_rejects']:9d} "
-              f"{c['reinspections']:6d} {all(x['passed'] for x in g)}")

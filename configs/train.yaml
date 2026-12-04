@@ -1,0 +1,15 @@
+# 검출 모델 미세조정 (보너스 5). train 분할만 읽는다.
+data:
+  metadata: data/weld/train/metadata.csv
+  annotations: data/weld/labels/annotations_train.json
+model:
+  arch: fasterrcnn_mobilenet            # torchvision fasterrcnn_mobilenet_v3_large_fpn, COCO 사전학습 가중치에서 시작
+  min_size: 320
+train:
+  seed: 20260824
+  epochs: 16
+  batch_size: 4
+  lr: 0.003
+  warmup_steps: 100
+output:
+  model: models/weld_frcnn.pt

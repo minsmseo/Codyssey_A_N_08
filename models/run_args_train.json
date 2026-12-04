@@ -1,0 +1,35 @@
+{
+  "command": "python -m weld_inspection.train --config configs/train.yaml",
+  "config": "configs/train.yaml",
+  "inputs": [
+    "configs/train.yaml",
+    "data/weld/train/metadata.csv",
+    "data/weld/labels/annotations_train.json"
+  ],
+  "outputs": [
+    "models/weld_frcnn.pt",
+    "models/run_args_train.json"
+  ],
+  "zones": 549,
+  "defect_zones": 249,
+  "epochs": 16,
+  "loss_history": [
+    1.1835,
+    1.0809,
+    1.0603,
+    1.0363,
+    0.9312,
+    1.0057,
+    0.9764,
+    0.9581,
+    0.8897,
+    0.8629,
+    0.8085,
+    0.6141,
+    0.5525,
+    0.5648,
+    0.5223,
+    0.509
+  ],
+  "torch": "2.15.0+cpu"
+}

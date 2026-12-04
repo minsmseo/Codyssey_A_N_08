@@ -109,6 +109,13 @@ def build_detector(th: dict, log=None):
     if method == "rule_saliency":
         return RuleSaliencyDetector(th["detector"])
     if method == "fasterrcnn_mobilenet":
-        # bonus 5 hook: weld_inspection/train.py and model.py are not built yet
-        raise SystemExit("[Fail] 학습 모델 탐지기는 아직 구현 전 (docs/REPORT.md 의 남은 일 참고)")
+        from weld_common import REPO_ROOT
+        from weld_inspection.model import TorchDetector
+        path = REPO_ROOT / th["model_path"]
+        if not path.exists():
+            raise SystemExit(f"[Fail] 모델 파일이 없음: {th['model_path']} "
+                             f"(python -m weld_inspection.train --config configs/train.yaml)")
+        if log is not None:
+            log.read(path)
+        return TorchDetector(path, th)
     raise SystemExit(f"[Fail] unknown detection method: {method}")

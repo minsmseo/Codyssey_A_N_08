@@ -6,7 +6,8 @@ from weld_eval.metrics import iou, load_truth
 from weld_inspection.detector import build_detector, load_gray
 from weld_inspection.quality import quality_stats
 
-th = load_yaml(REPO_ROOT / "configs/thresholds.yaml")
+th = load_yaml(sys.argv[sys.argv.index("--thresholds") + 1] if "--thresholds" in sys.argv
+               else REPO_ROOT / "configs/thresholds.yaml")
 meta = read_csv(REPO_ROOT / "data/weld/dev/metadata.csv")
 truth = load_truth(read_json(REPO_ROOT / "data/weld/labels/annotations_dev.json"), meta)
 det = build_detector(th)

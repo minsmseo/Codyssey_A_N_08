@@ -1,3 +1,6 @@
 numpy==2.5.5
 pillow==13.0.0
 pyyaml==6.0.4
+# 검출 모델(보너스 5). CPU 빌드: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+torchvision==0.29.2
