@@ -72,3 +72,12 @@ cur = simulate(th["pass_threshold"], th["fail_threshold"], th["quality"]["low_li
                th["quality"]["glare"]["saturated_fraction_above"])
 print("current thresholds.yaml:", {k: v for k, v in cur[0].items() if not k.startswith("_")},
       [(g["name"], g["value"], g["passed"]) for g in cur[1]])
+
+# neighbourhood table around the current setting (used when revising the criteria)
+print("pass  fail  cost missed false_rej reinsp gates_ok")
+mb, sa = th["quality"]["low_light"]["mean_below"], th["quality"]["glare"]["saturated_fraction_above"]
+for p in (0.46, 0.48, 0.50, 0.52):
+    for f in (0.66, 0.68, 0.70, 0.72, 0.74):
+        c, g, _ = simulate(p, f, mb, sa)
+        print(f"{p:.2f}  {f:.2f}  {c['total_cost']:4d} {c['missed_defects']:6d} {c['false_rejects']:9d} "
+              f"{c['reinspections']:6d} {all(x['passed'] for x in g)}")
