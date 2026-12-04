@@ -1,0 +1,18 @@
+{
+  "command": "python -m weld_eval --config configs/dry_run.yaml --output outputs/dry_run",
+  "config": "configs/dry_run.yaml",
+  "inputs": [
+    "configs/dry_run.yaml",
+    "configs/thresholds.yaml",
+    "outputs/dry_run/final_decisions.csv",
+    "outputs/dry_run/detections.jsonl",
+    "data/weld/dry_run/metadata.csv",
+    "data/weld/labels/annotations_dry_run.json"
+  ],
+  "outputs": [
+    "outputs/dry_run/eval_run.json",
+    "outputs/dry_run/cost_summary.json",
+    "outputs/dry_run/baseline_cost_summary.json",
+    "outputs/dry_run/run_args_eval.json"
+  ]
+}

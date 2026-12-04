@@ -1,0 +1,15 @@
+weld_id,seq,decision,actor,changed_at
+dry_run_w0001,1,재검,system,2026-12-04T10:31:48.947533Z
+dry_run_w0001,2,불합격,mock_annotation_review,2026-12-04T10:31:48.947557Z
+dry_run_w0002,1,재검,system,2026-12-04T10:31:48.947564Z
+dry_run_w0002,2,합격,mock_annotation_review,2026-12-04T10:31:48.974445Z
+dry_run_w0003,1,불합격,system,2026-12-04T10:31:48.974471Z
+dry_run_w0004,1,불합격,system,2026-12-04T10:31:48.974478Z
+dry_run_w0005,1,재검,system,2026-12-04T10:31:48.974483Z
+dry_run_w0005,2,합격,mock_annotation_review,2026-12-04T10:31:48.975581Z
+dry_run_w0006,1,재검,system,2026-12-04T10:31:48.975593Z
+dry_run_w0006,2,불합격,mock_annotation_review,2026-12-04T10:31:48.976654Z
+dry_run_w0007,1,재검,system,2026-12-04T10:31:48.976666Z
+dry_run_w0007,2,합격,mock_annotation_review,2026-12-04T10:31:48.976672Z
+dry_run_w0008,1,재검,system,2026-12-04T10:31:48.976676Z
+dry_run_w0008,2,불합격,mock_annotation_review,2026-12-04T10:31:48.977639Z

@@ -1,0 +1,23 @@
+{
+  "command": "python -m weld_inspection --config configs/dry_run.yaml --input data/weld/dry_run --output outputs/dry_run",
+  "config": "configs/dry_run.yaml",
+  "inputs": [
+    "configs/thresholds.yaml",
+    "configs/dry_run.yaml",
+    "data/weld/dry_run/metadata.csv",
+    "data/weld/dry_run/images/dry_run_0001_r1.png",
+    "data/weld/dry_run/images/dry_run_0002_r1.png",
+    "data/weld/dry_run/images/dry_run_0003_r1.png",
+    "data/weld/dry_run/images/dry_run_0004_r1.png",
+    "data/weld/dry_run/images/dry_run_0005_r1.png",
+    "data/weld/dry_run/images/dry_run_0006_r1.png",
+    "data/weld/dry_run/images/dry_run_0007_r1.png",
+    "data/weld/dry_run/images/dry_run_0008_r1.png"
+  ],
+  "outputs": [
+    "outputs/dry_run/detections.jsonl",
+    "outputs/dry_run/first_decisions.csv",
+    "outputs/dry_run/review_queue.csv",
+    "outputs/dry_run/run_args_inspection.json"
+  ]
+}

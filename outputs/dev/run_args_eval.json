@@ -1,0 +1,19 @@
+{
+  "command": "python -m weld_eval --config configs/dev.yaml --output outputs/dev",
+  "config": "configs/dev.yaml",
+  "inputs": [
+    "configs/dev.yaml",
+    "configs/thresholds.yaml",
+    "outputs/dev/final_decisions.csv",
+    "outputs/dev/detections.jsonl",
+    "data/weld/dev/metadata.csv",
+    "data/weld/labels/annotations_dev.json"
+  ],
+  "outputs": [
+    "outputs/dev/eval_run.json",
+    "outputs/dev/cost_summary.json",
+    "outputs/dev/baseline_cost_summary.json",
+    "outputs/dev/eval_metrics.json",
+    "outputs/dev/run_args_eval.json"
+  ]
+}

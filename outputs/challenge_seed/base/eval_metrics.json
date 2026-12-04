@@ -1,0 +1,111 @@
+{
+  "by_condition": {
+    "standard": {
+      "recall": 0.6666666666666666,
+      "precision": 0.25925925925925924,
+      "image_false_alarm_rate": 0.7857142857142857
+    },
+    "low_light": {
+      "recall": 0.9166666666666666,
+      "precision": 0.25333333333333335,
+      "image_false_alarm_rate": 0.6428571428571429
+    },
+    "glare": {
+      "recall": 0.8333333333333334,
+      "precision": 0.2857142857142857,
+      "image_false_alarm_rate": 0.7857142857142857
+    }
+  },
+  "overall": {
+    "recall": 0.8055555555555556,
+    "precision": 0.2648648648648649,
+    "image_false_alarm_rate": 0.7380952380952381
+  },
+  "gates": [
+    {
+      "name": "defect_detection",
+      "count": 29,
+      "value": 29,
+      "threshold": 14,
+      "passed": true
+    },
+    {
+      "name": "defect_detection_by_condition",
+      "count": 8,
+      "value": 8,
+      "threshold": 2,
+      "passed": true
+    },
+    {
+      "name": "normal_final_reject",
+      "count": 8,
+      "value": 8,
+      "threshold": 24,
+      "passed": true
+    },
+    {
+      "name": "reinspections",
+      "count": 42,
+      "value": 42,
+      "threshold": 50,
+      "passed": true
+    },
+    {
+      "name": "total_cost",
+      "count": 50,
+      "value": 288,
+      "threshold": 900,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "counts": {
+    "overall": {
+      "recall": 0.8055555555555556,
+      "precision": 0.2648648648648649,
+      "image_false_alarm_rate": 0.7380952380952381,
+      "defect_zones": 36,
+      "detected_defect_zones": 29,
+      "normal_zones": 42,
+      "counted_candidates": 185,
+      "matched_candidates": 49,
+      "false_alarm_zones": 31
+    },
+    "by_condition": {
+      "standard": {
+        "recall": 0.6666666666666666,
+        "precision": 0.25925925925925924,
+        "image_false_alarm_rate": 0.7857142857142857,
+        "defect_zones": 12,
+        "detected_defect_zones": 8,
+        "normal_zones": 14,
+        "counted_candidates": 54,
+        "matched_candidates": 14,
+        "false_alarm_zones": 11
+      },
+      "low_light": {
+        "recall": 0.9166666666666666,
+        "precision": 0.25333333333333335,
+        "image_false_alarm_rate": 0.6428571428571429,
+        "defect_zones": 12,
+        "detected_defect_zones": 11,
+        "normal_zones": 14,
+        "counted_candidates": 75,
+        "matched_candidates": 19,
+        "false_alarm_zones": 9
+      },
+      "glare": {
+        "recall": 0.8333333333333334,
+        "precision": 0.2857142857142857,
+        "image_false_alarm_rate": 0.7857142857142857,
+        "defect_zones": 12,
+        "detected_defect_zones": 10,
+        "normal_zones": 14,
+        "counted_candidates": 56,
+        "matched_candidates": 16,
+        "false_alarm_zones": 11
+      }
+    }
+  },
+  "computed_at": "2026-12-04T10:31:52.223995Z"
+}
