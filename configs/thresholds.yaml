@@ -1,9 +1,9 @@
 # 판정 설정 파일 - dev 로 정하고, 불일치 사례가 쌓이면 개정한다 (criteria_revisions.csv)
-version: v2
+version: v3
 
 # 3단계 판정: conf >= fail -> 불합격 / pass <= conf < fail -> 재검 / conf < pass -> 자동 합격
-pass_threshold: 0.52
-fail_threshold: 0.70
+pass_threshold: 0.48
+fail_threshold: 0.66
 
 # 촬영 품질 판정식 (나쁘면 자동 합격시키지 않고 재검으로 보냄)
 quality:
