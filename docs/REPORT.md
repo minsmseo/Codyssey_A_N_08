@@ -224,7 +224,7 @@ eval 의 다른 결함 최종 합격 1건은 eval_w0016(glare, 상자 63×50, �
 | --- | --- | --- | --- | --- | --- |
 | dev_w0020 `data/weld/dev/images/dev_0020_r1.png` | low_light | 64×96, 0.67 | 0.86 | 불합격 | 구역 왼쪽 위 경계에 걸린 밝고 거친 띠 |
 | dev_w0015 `data/weld/dev/images/dev_0015_r1.png` | low_light | 96×96, 1.00 | 0.84 | 불합격 | 구역 모서리에서 잘린 밝은 면. 둘레 띠가 한쪽만 남아 대비가 크게 계산됨 |
-| dev_w0021 `data/weld/dev/images/dev_0021_r1.png` | glare | 96×64, 1.50 | 0.76 | 불합격 | 작고 밝은 점 여러 개(어노테이션에 없는 스패터일 가능성, 9절) |
+| dev_w0021 `data/weld/dev/images/dev_0021_r1.png` | glare | 96×64, 1.50 | 0.76 | 불합격 | 어노테이션에는 없지만 슬래그가 보임. 오검출이 아니라 어노테이션 누락으로 봄(9절) |
 | eval_w0022 `data/weld/eval/images/eval_0022_r1.png` | glare | 64×96, 0.67 | 0.81 | 불합격 | 미확인 (제출자가 `docs/figures/false_alarm_eval_w0022.png` 를 보고 적는다) |
 | eval_w0026 `data/weld/eval/images/eval_0026_r1.png` | standard | 64×64, 1.00 | 0.80 | 불합격 | 미확인 (`docs/figures/false_alarm_eval_w0026.png`) |
 | eval_w0057 `data/weld/eval/images/eval_0057_r1.png` | low_light | 64×64, 1.00 | 0.78 | 불합격 | 미확인 (`docs/figures/false_alarm_eval_w0057.png`) |
@@ -432,9 +432,13 @@ $ python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reco
 | 구역 | AI 최종 | 어노테이션 | 유형 | `trusted_source` | 이유 (`outputs/reconcile/trusted_source_decisions.csv`) |
 | --- | --- | --- | --- | --- | --- |
 | dev_w0015 | 불합격 | 합격 | `false_reject_dark` | annotation | 후보 0.84 는 왼쪽 위 모서리의 밝은 면이다. 구역 경계에서 잘린 넓은 면이고 덩어리나 홈 모양이 아니다 |
-| dev_w0020 | 불합격 | 합격 | `false_reject_dark` | undecided | 왼쪽 위에 밝고 거친 띠가 있다. 비드 가장자리인지 남은 슬래그인지 이 구역 사진만으로는 가를 수 없다 |
-| dev_w0021 | 불합격 | 합격 | `false_reject_dark` | undecided | 오른쪽 위에 작고 밝은 점이 여러 개 보여 스패터일 수 있다. 어노테이션 누락 가능성이 있어 라벨 확인이 필요하다 |
-| dev_w0068 | 불합격 | 합격 | `false_reject_dark` | annotation | 후보 0.68 은 어두운 모재와 밝은 비드의 경계선에 걸쳐 있다. 경계의 밝기 차이일 뿐 독립된 결함 형태가 없다 |
+| dev_w0020 | 불합격 | 합격 | `false_reject_dark` | annotation | 왼쪽 위의 밝은 띠에 슬래그로 볼 덩어리가 없다. 결함으로 보지 않는다 |
+| dev_w0021 | 불합격 | 합격 | `false_reject_dark` | ai | 방울 형태가 없어 스패터는 아니지만 슬래그가 심하게 보인다. 어노테이션 누락으로 본다 |
+| dev_w0068 | 불합격 | 합격 | `false_reject_dark` | ai | 슬래그가 심하게 보인다. 어노테이션 누락으로 본다 |
+
+네 건 가운데 두 건(dev_w0021, dev_w0068)은 사진에서 슬래그가 보여 AI 의 불합격이 맞다고 봤다. 조치는 라벨 정정 요청이고
+설정은 바꾸지 않는다. 어노테이션이 맞다고 본 오불합격은 두 건(dev_w0015, dev_w0020)이다. 후보 상자에 적힌 유형 이름은
+창 모양과 밝기로 붙인 것이라 실제 유형과 다를 수 있다(dev_w0021 의 `spatter`).
 
 유형 대표 근거 이미지(빨강 = AI 후보와 신뢰도, 초록 = 어노테이션 상자. 정상 구역이라 초록 상자가 없다):
 
@@ -511,7 +515,7 @@ v2,2026-12-06T08:01:09.648702Z,임계값 조정,fail_threshold 0.66 -> 0.69,dev 
 | dev 총비용 | 224 | 225 |
 | eval 게이트 5개 | 통과 (27, 8, 6, 43, 462) | 통과 (27, 8, 4, 47, 448) |
 
-**결론: v2 는 채택하지 않는다.** 불일치는 1건 줄었지만 dev 재검이 상한을 1건 넘고 dev 총비용도 1 늘었다. eval 재측정
+**결론: v2 는 채택하지 않는다.** v2 가 재검으로 돌리려던 dev_w0068 은 9.2 에서 AI 의 불합격이 맞다고 본 사례라 개정의 근거도 약해졌다. 불일치는 1건 줄었지만 dev 재검이 상한을 1건 넘고 dev 총비용도 1 늘었다. eval 재측정
 총비용은 462 에서 448 로 줄었으나 이 값은 미션 통과 판정에 쓰지 않으며, eval 결과를 보고 설정을 고르지도 않는다.
 `configs/thresholds.yaml`, `configs/eval.yaml`, `outputs/eval/` 은 최초 평가 때의 값 그대로다.
 

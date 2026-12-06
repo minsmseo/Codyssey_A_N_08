@@ -1,5 +1,5 @@
 weld_id,disagreement_type,trusted_source,reason
 dev_w0015,false_reject_dark,annotation,후보 0.84 는 왼쪽 위 모서리의 밝은 면이다. 구역 경계에서 잘린 넓은 면이고 덩어리나 홈 모양이 아니어서 결함으로 보지 않는다
-dev_w0020,false_reject_dark,undecided,왼쪽 위에 밝고 거친 띠가 있다. 비드 가장자리인지 남은 슬래그인지 이 구역 사진만으로는 가를 수 없다
-dev_w0021,false_reject_dark,undecided,오른쪽 위에 작고 밝은 점이 여러 개 보여 스패터일 수 있다. 어노테이션 누락 가능성이 있어 라벨 확인이 필요하다
-dev_w0068,false_reject_dark,annotation,후보 0.68 은 어두운 모재와 밝은 비드의 경계선에 걸쳐 있다. 경계의 밝기 차이일 뿐 독립된 결함 형태가 없다
+dev_w0020,false_reject_dark,annotation,왼쪽 위의 밝은 띠에 슬래그로 볼 덩어리가 없다. 결함으로 보지 않는다
+dev_w0021,false_reject_dark,ai,방울 형태가 없어 스패터는 아니지만 슬래그가 심하게 보인다. 어노테이션 누락으로 본다
+dev_w0068,false_reject_dark,ai,슬래그가 심하게 보인다. 어노테이션 누락으로 본다
