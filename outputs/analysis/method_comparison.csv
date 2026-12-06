@@ -1,0 +1,5 @@
+run,method,recall,precision,false_alarm,recall_standard,recall_low_light,recall_glare,auto_pass,auto_reject,reinspect,total_cost,missed_defects,false_rejects,reinspections
+dev,rule_saliency,0.694,0.267,0.595,0.833,0.917,0.333,15,22,41,224,0,4,41
+eval,rule_saliency,0.75,0.274,0.667,0.667,0.833,0.75,14,21,43,462,2,6,43
+model dev,fasterrcnn_mobilenet,0.917,0.444,0.643,0.833,1.0,0.917,13,22,43,172,0,0,43
+model eval,fasterrcnn_mobilenet,0.944,0.494,0.452,0.917,0.917,1.0,22,16,40,175,0,1,40

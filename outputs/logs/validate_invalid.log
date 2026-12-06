@@ -1,0 +1,10 @@
+[Fail] 이미지 읽힘: 5장 중 1장 읽지 못함 - data/weld/invalid_cases/images/invalid_0003_r1.png (누락 이미지)
+[Fail] 바운딩 박스 범위: 범위 밖 바운딩 박스 1개 - data/weld/invalid_cases/images/invalid_0001_r1.png bbox=[236, 236, 60, 60]
+[Pass] 변형 복제본 합침: 합친 뒤 조각 4개
+[Pass] 촬영본 겹침: 분할 사이 겹치는 촬영본 0개
+[Pass] 정상 구역 겹침: 결함 바운딩 박스와 겹치는 정상 구역 0개
+[Fail] 조건 값: 세 가지 이외의 값 1개 - 알 수 없는 조건 ['fog']
+[Fail] inspection_id 고유성: 중복 1개 - 중복 inspection_id ['invalid_0004_r1']
+[Pass] split=invalid_cases round1=5 defect=2 normal=3 standard=4 standard_defect=1 low_light=0 low_light_defect=0 glare=0 glare_defect=0
+validate: FAIL (4 failed) exit_code=1
+exit code: 1

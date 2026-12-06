@@ -47,10 +47,10 @@ if __name__ == "__main__":
     print(df.groupby("condition")[["mean", "saturated_fraction"]].describe().round(3).T.to_string())
     d = df[df.defect]
     print("\n== 결함 구역: 평균 밝기 구간별 위치 일치 후보가 있는 비율 (후보 5개 안, IoU 0.3) ==")
-    d1 = d.assign(bin=pd.cut(d["mean"], [0, 60, 70, 80, 90, 100, 120, 256]))
+    d1 = d.assign(bin=pd.cut(d["mean"], [0, 70, 80, 90, 100, 120, 256]))
     print(d1.groupby("bin", observed=True)["located"].agg(["count", "sum", "mean"]).round(2).to_string())
     print("\n== 결함 구역: 포화 픽셀 비율 구간별 위치 일치 후보가 있는 비율 ==")
-    d2 = d.assign(bin=pd.cut(d["saturated_fraction"], [-1, 0.005, 0.01, 0.02, 0.03, 0.05, 1]))
+    d2 = d.assign(bin=pd.cut(d["saturated_fraction"], [-1, 0.01, 0.02, 0.04, 0.1, 1]))
     print(d2.groupby("bin", observed=True)["located"].agg(["count", "sum", "mean"]).round(2).to_string())
     print("\n== 조건별 최대 신뢰도 (결함 / 정상) ==")
     print(df.groupby(["condition", "defect"])["max_confidence"].describe().round(3).to_string())

@@ -1,0 +1,14 @@
+$ python -m weld_inspection --config configs/eval_model.yaml --input data/weld/eval --output outputs/model_eval
+[Pass] inspection: 78건 자동 합격=22 불합격=16 재검=40 -> outputs\model_eval
+exit code: 0
+$ python -m weld_review --config configs/eval_model.yaml --output outputs/model_eval
+[Pass] review: 재검 40건 -> 합격=41 불합격=37 검토 대기=0 -> outputs\model_eval
+exit code: 0
+$ python -m weld_eval --config configs/eval_model.yaml --output outputs/model_eval
+[Pass] gate defect_detection: value=34 threshold=14
+[Pass] gate defect_detection_by_condition: value=11 threshold=2
+[Pass] gate normal_final_reject: value=1 threshold=24
+[Pass] gate reinspections: value=40 threshold=50
+[Pass] gate total_cost: value=175 threshold=900
+[Pass] eval eval: total_cost=175 missed=0 false_rejects=1 reinspections=40 (baseline@0.5: 2115) -> outputs\model_eval
+exit code: 0

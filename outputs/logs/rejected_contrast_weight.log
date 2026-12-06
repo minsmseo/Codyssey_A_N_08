@@ -1,0 +1,10 @@
+== detector.contrast_weight 0.15 (현재 0.3)
+feasible settings: 6472
+cost= 262 pass=0.42 fail=0.56 mean_below=95 sat_above=1.0 missed=0 false_rejects=6 reinspections=43 detected=26 worst_cond=6
+cost= 266 pass=0.40 fail=0.56 mean_below=90 sat_above=0.05 missed=0 false_rejects=6 reinspections=44 detected=27 worst_cond=7
+selected: pass=0.40 fail=0.56 mean_below=90 sat_above=0.05 cost=266 reinspections=44
+== detector.contrast_weight 0.0 (현재 0.3)
+feasible settings: 7163
+cost= 266 pass=0.26 fail=0.54 mean_below=0 sat_above=1.0 missed=0 false_rejects=6 reinspections=44 detected=25 worst_cond=7
+cost= 277 pass=0.26 fail=0.52 mean_below=0 sat_above=1.0 missed=0 false_rejects=7 reinspections=43 detected=25 worst_cond=7
+selected: pass=0.26 fail=0.48 mean_below=90 sat_above=0.05 cost=281 reinspections=44

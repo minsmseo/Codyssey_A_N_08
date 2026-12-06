@@ -1,0 +1,9 @@
+run,condition,recall,precision,image_false_alarm_rate
+model dev,standard,0.8333,0.4783,0.5
+model dev,low_light,1.0,0.3816,0.8571
+model dev,glare,0.9167,0.4923,0.5714
+model dev,overall,0.9167,0.4439,0.6429
+model eval,standard,0.9167,0.4231,0.3571
+model eval,low_light,0.9167,0.5246,0.5
+model eval,glare,1.0,0.5254,0.5
+model eval,overall,0.9444,0.4942,0.4524

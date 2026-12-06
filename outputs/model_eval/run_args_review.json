@@ -1,0 +1,48 @@
+{
+  "command": "python -m weld_review --config configs/eval_model.yaml --output outputs/model_eval",
+  "config": "configs/eval_model.yaml",
+  "inputs": [
+    "configs/eval_model.yaml",
+    "outputs/model_eval/review_queue.csv",
+    "outputs/model_eval/first_decisions.csv",
+    "data/weld/eval/metadata.csv",
+    "data/weld/labels/review_outcomes_eval.csv",
+    "data/weld/eval/images/eval_0007_r2.png",
+    "data/weld/eval/images/eval_0008_r2.png",
+    "data/weld/eval/images/eval_0016_r2.png",
+    "data/weld/eval/images/eval_0019_r2.png",
+    "data/weld/eval/images/eval_0022_r2.png",
+    "data/weld/eval/images/eval_0023_r2.png",
+    "data/weld/eval/images/eval_0025_r2.png",
+    "data/weld/eval/images/eval_0035_r2.png",
+    "data/weld/eval/images/eval_0037_r2.png",
+    "data/weld/eval/images/eval_0038_r2.png",
+    "data/weld/eval/images/eval_0039_r2.png",
+    "data/weld/eval/images/eval_0041_r2.png",
+    "data/weld/eval/images/eval_0043_r2.png",
+    "data/weld/eval/images/eval_0045_r2.png",
+    "data/weld/eval/images/eval_0047_r2.png",
+    "data/weld/eval/images/eval_0049_r2.png",
+    "data/weld/eval/images/eval_0051_r2.png",
+    "data/weld/eval/images/eval_0052_r2.png",
+    "data/weld/eval/images/eval_0056_r2.png",
+    "data/weld/eval/images/eval_0057_r2.png",
+    "data/weld/eval/images/eval_0060_r2.png",
+    "data/weld/eval/images/eval_0061_r2.png",
+    "data/weld/eval/images/eval_0063_r2.png",
+    "data/weld/eval/images/eval_0070_r2.png",
+    "data/weld/eval/images/eval_0073_r2.png",
+    "data/weld/eval/images/eval_0074_r2.png",
+    "data/weld/eval/images/eval_0077_r2.png",
+    "data/weld/eval/images/eval_0078_r2.png"
+  ],
+  "outputs": [
+    "outputs/model_eval/final_decisions.csv",
+    "outputs/model_eval/decision_history.csv",
+    "outputs/model_eval/run_args_review.json"
+  ],
+  "queue_sha256": {
+    "review_queue.csv": "305acf603dde63789bca8c955ee2d69e6d759988f46b4e4e7ec5d083ec7aebba",
+    "first_decisions.csv": "b72bd74c18cc71aba2bd11320afa4a43e4fe4595afaef49622338720a3a9c1f7"
+  }
+}

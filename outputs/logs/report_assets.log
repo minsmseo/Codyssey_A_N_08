@@ -52,10 +52,18 @@ split    weld_id condition  mean_brightness  saturated_fraction  max_confidence 
 
 == 결함 누락 비용 민감도 (dev) ==
  miss_cost  pass_threshold  fail_threshold  reinspections  reinspection_rate  missed_defects  false_rejects  total_cost
-        50            0.52            0.66             41              0.526               0              4         224
+         5            0.62            0.66             28              0.359               5              4         197
+        10            0.62            0.66             28              0.359               5              4         222
+        20            0.52            0.66             41              0.526               0              4         224
+        40            0.52            0.66             41              0.526               0              4         224
         80            0.52            0.66             41              0.526               0              4         224
        100            0.52            0.66             41              0.526               0              4         224
-       120            0.52            0.66             41              0.526               0              4         224
        140            0.52            0.66             41              0.526               0              4         224
        200            0.52            0.66             41              0.526               0              4         224
-       400            0.52            0.66             41              0.526               0              4         224
+
+== 규칙 기반과 모델 비교 ==
+       run               method  recall  precision  false_alarm  recall_standard  recall_low_light  recall_glare  auto_pass  auto_reject  reinspect  total_cost  missed_defects  false_rejects  reinspections
+       dev        rule_saliency   0.694      0.267        0.595            0.833             0.917         0.333         15           22         41         224               0              4             41
+      eval        rule_saliency   0.750      0.274        0.667            0.667             0.833         0.750         14           21         43         462               2              6             43
+ model dev fasterrcnn_mobilenet   0.917      0.444        0.643            0.833             1.000         0.917         13           22         43         172               0              0             43
+model eval fasterrcnn_mobilenet   0.944      0.494        0.452            0.917             0.917         1.000         22           16         40         175               0              1             40
