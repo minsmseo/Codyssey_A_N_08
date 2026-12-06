@@ -3,7 +3,10 @@
 용접 표면 사진을 256×256 구역으로 잘라 결함 후보를 찾고, 합격 기준을 하나로 두지 않고
 **자동 합격 / 불합격 / 재검** 세 갈래로 판정한다. 결함을 합격시키는 비용(100)이 재검 비용(4)보다
 훨씬 무거우므로 판단이 서지 않는 구역과 촬영 품질이 나쁜 구역은 합격시키지 않고 사람에게 보낸다.
-사람의 재검 결과와 AI 판정이 어긋난 사례는 모아서 판정 설정 파일(`configs/thresholds.yaml`)을 개정한다.
+AI 최종 판정과 어노테이션이 어긋난 사례는 모아서 판정 설정 파일을 개정하고 다시 판정한다.
+
+- 개인 진행이다. 모듈별 담당자, 검사자 육안 판정(`inspector_labels.csv`), 검사자 의견은 생략했다.
+- 결과와 판단 근거는 `docs/REPORT.md`, 데이터 출처와 가공은 `data/DATA_CARD.md` 에 있다.
 
 ```text
 data/raw (원본)  ->  weld_data.generate  ->  data/weld/<split>  (256x256 구역, 조건 합성)
@@ -11,70 +14,109 @@ data/raw (원본)  ->  weld_data.generate  ->  data/weld/<split>  (256x256 구�
 weld_inspection   촬영 품질 확인 -> 후보 검출 -> 1차 판정 (자동 합격 / 불합격 / 재검)
 weld_review       재검 큐를 검토 결과로 확정 (검토 입력이 없으면 검토 대기)
 weld_eval         재현율 / 정밀도 / 오검출률, 비용, 게이트 5개, 변형 실행
-weld_reconcile    AI / 검사자 / 어노테이션 불일치 수집 -> 기준 개정 -> 재판정
+weld_reconcile    AI 최종 판정과 어노테이션 불일치 수집 -> 기준 개정 -> 재판정
 ```
 
-## 실행
+## 환경
+
+Python 3.11 이상(작성 환경은 3.13.14, Windows 11, CPU). 라이브러리 버전은 `requirements.txt` 에 고정했고
+`data/weld/manifest.json` 에도 기록된다.
 
 ```powershell
-python -m venv .venv; .venv\Scripts\pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+python -m venv .venv
+```
 
+```powershell
+.venv\Scripts\pip install opencv-python-headless==4.14.0.94 numpy==2.5.5 pandas==3.1.2 matplotlib==3.11.2 pyyaml==6.0.4
+```
+
+```powershell
+.venv\Scripts\pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+```
+
+마지막 줄은 보너스 5(검출 모델)에만 필요하다. 아래 명령은 모두 저장소 최상위에서 `.venv` 의 python 으로 실행한다.
+
+## 실행 순서
+
+```powershell
 python -m weld_data.fetch    --config configs/weld_data.yaml
 python -m weld_data.generate --config configs/weld_data.yaml --splits train dev eval dry_run invalid --output data/weld
-python -m weld_data.validate --config configs/weld_data.yaml
-python -m weld_data.validate --config configs/weld_data.yaml --input data/weld/invalid_cases   # [Fail] 4줄
+python -m weld_data.validate --config configs/weld_data.yaml --log v.log
+python -m weld_data.validate --config configs/weld_data.yaml --input data/weld/invalid_cases
 
-python -m weld_inspection.train --config configs/train.yaml      # 검출 모델 미세조정 (CPU 약 14분)
 python -m weld_inspection --config configs/dev.yaml --input data/weld/dev --output outputs/dev
 python -m weld_review     --config configs/dev.yaml --output outputs/dev
 python -m weld_eval       --config configs/dev.yaml --output outputs/dev
-# eval, dry_run 도 같은 세 명령 (dev 자리에 분할 이름)
+
+python -m weld_inspection --config configs/eval.yaml --input data/weld/eval --output outputs/eval
+python -m weld_review     --config configs/eval.yaml --output outputs/eval
+python -m weld_eval       --config configs/eval.yaml --output outputs/eval
+
+python -m weld_inspection --config configs/dry_run.yaml --input data/weld/dry_run --output outputs/dry_run
+python -m weld_review     --config configs/dry_run.yaml --output outputs/dry_run
+python -m weld_eval       --config configs/dry_run.yaml --output outputs/dry_run
 
 python -m weld_eval --config configs/eval.yaml --output outputs/challenge_seed --challenge seed:20260901
 python -m weld_eval --config configs/eval.yaml --output outputs/challenge_cost --challenge cost:miss=120,reject=20,review=6
-python -m weld_inspection --config configs/dev.yaml --records data/prior/inspection_records.jsonl --output outputs/prior_records
+
+python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile
 ```
 
-불일치와 개정:
+- `fetch` 는 시험 폴더와 `train/train_fold_1` 만 `data/raw/` 에 받는다. 파일마다 SHA-256 을 확인하고, 실패한 파일은
+  목록을 다시 받아(내려받기 주소가 5분쯤 뒤 만료됨) 재시도하며 끊긴 파일은 HTTP Range 로 이어 받는다.
+- `validate` 는 8개 항목을 `[Pass]` / `[Fail]` 줄로 출력하고 모두 통과하면 종료 코드 0 이다. `--log v.log` 로
+  같은 출력과 종료 코드를 `v.log` 에 저장한다. `invalid_cases` 를 주면 `[Fail]` 4줄과 종료 코드 1 이 나온다.
+- 검사 명령은 1차 이미지와 `metadata.csv`, 설정 파일만 읽는다(`run_args_inspection.json` 의 `inputs`).
+- 검토 결과를 직접 주려면 `python -m weld_review ... --outcomes 파일.csv`, 검토 입력 없이 실행하려면
+  `--no-outcomes`(재검 구역은 `검토 대기`로 남음).
+- eval 은 최종 평가에만 쓴다. `outputs/eval/` 은 처음 평가한 결과이며 다시 덮어쓰지 않는다.
+
+보너스:
 
 ```powershell
-python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile --make-sample
-python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile --label --inspector 이름
-python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile
-# thresholds.yaml 개정 -> dev, eval 재실행 ->
-python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile --record-revision --version v2 --target-type threshold --change "..." --reason "..." --inspector-feedback "..." --feedback-applied 반영
-python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile --rejudge
+python -m weld_inspection --config configs/dev.yaml --records data/prior/inspection_records.jsonl --output outputs/prior_records
+python -m weld_inspection.train --config configs/train.yaml
+python -m weld_inspection --config configs/dev_model.yaml --input data/weld/dev --output outputs/model_dev
+python -m weld_review     --config configs/dev_model.yaml --output outputs/model_dev
+python -m weld_eval       --config configs/dev_model.yaml --output outputs/model_dev
 ```
 
-## 판정 규칙 (`weld_inspection/decide.py`)
+`eval_model.yaml` 도 같은 세 명령이다(`outputs/model_eval`). 탐색과 그림은 아래 스크립트가 만든다(Git Bash 기준,
+PowerShell 에서는 `$env:PYTHONPATH="."` 를 먼저 설정).
+
+```text
+PYTHONPATH=. python tools/explore_dev.py        # dev 품질 지표와 탐지 성공률 표
+PYTHONPATH=. python tools/tune_thresholds.py    # dev 에서 임계값 고르기
+PYTHONPATH=. python tools/report_assets.py --model   # docs/figures, outputs/analysis
+```
+
+## 판정 규칙 (`weld_inspection/decide.py`, 값은 `configs/thresholds.yaml`)
 
 | 조건 | 1차 판정 |
 | --- | --- |
-| 최대 신뢰도 ≥ `fail_threshold` | 불합격 |
-| 촬영 품질 플래그(`low_light`, `glare`)가 있음 | 재검 (저조도 / 강한 반사) |
-| `pass_threshold` ≤ 최대 신뢰도 < `fail_threshold` | 재검 (낮은 신뢰도) |
-| 최대 신뢰도 < `pass_threshold` 이고 품질 정상 | 자동 합격 |
-
-임계값은 `tools/tune_thresholds.py` 로 dev 에서만 정한다. eval 은 최종 평가에만 쓴다.
+| 촬영 품질 플래그(`low_light`, `glare`)가 있음 | 재검 (신뢰도와 관계없음) |
+| 품질 정상, 최대 신뢰도 ≥ `fail_threshold` | 불합격 |
+| 품질 정상, `pass_threshold` ≤ 최대 신뢰도 < `fail_threshold` | 재검 (낮은 신뢰도) |
+| 품질 정상, 최대 신뢰도 < `pass_threshold` | 자동 합격 |
 
 ## 폴더
 
 | 위치 | 내용 |
 | --- | --- |
-| `configs/` | 데이터, 분할별 실행, 판정 설정(`thresholds.yaml`), 불일치 설정 |
 | `weld_data/` | `fetch`, `generate`, `validate` |
 | `weld_inspection/`, `weld_review/`, `weld_eval/`, `weld_reconcile/` | 단계별 명령 |
-| `tools/` | dev 탐색과 임계값 탐색 스크립트 |
+| `weld_common/` | 공용 입출력(이미지, CSV, JSON), 실행 기록 |
+| `configs/` | 데이터(`weld_data.yaml`), 분할별 실행(`dev`, `eval`, `dry_run`), 판정 설정(`thresholds.yaml` 원본, `thresholds_v2.yaml` 개정본), 불일치(`reconcile.yaml`), 보너스 5(`train.yaml`, `thresholds_model.yaml`, `dev_model.yaml`, `eval_model.yaml`) |
+| `data/weld/` | 생성한 구역 데이터(커밋 포함). `data/raw/` 는 제외 |
+| `data/DATA_CARD.md`, `docs/REPORT.md`, `docs/figures/` | 데이터 카드, 결과 보고서, 그림 |
+| `outputs/` | 명령별 산출물과 `run_args_*.json`, `eval_run.json`. `outputs/logs/` 는 명령의 원문 출력 |
+| `outputs/history/eval_first_1d6542d/` | 판정 규칙을 고치기 전의 첫 eval 결과(기록용, `docs/REPORT.md` 8절) |
 | `models/` | 미세조정한 모델 파일과 `run_args_train.json` |
-| `data/weld/` | 생성한 구역 데이터 (커밋 포함), `data/raw/` 는 제외 |
-| `data/DATA_CARD.md`, `docs/REPORT.md` | 데이터 카드, 결과 보고서 |
+| `notebooks/weld_results.ipynb` | 결과를 표와 그림으로 살펴보는 노트북 |
+| `tools/` | dev 탐색, 임계값 탐색, 보고서용 표와 그림 |
+| `v.log` | `weld_data.validate` 출력과 종료 코드 |
 
-## 현재 상태와 남은 일
+## 데이터 출처
 
-- 판정 설정은 v4 이고 탐지 방법은 미세조정한 검출 모델(`fasterrcnn_mobilenet`, `models/weld_frcnn.pt`)이다.
-  dev, eval 모두 게이트 5개를 통과한다(eval 총비용 119, 결함 최종 합격 0). `docs/REPORT.md` 9절.
-- 규칙 기반 탐지기(`rule_saliency`)의 설정은 `configs/thresholds_rule.yaml` 에 보존했다.
-- 모델이 후보를 내지 못한 결함은 자동 합격된다(dev 1건, seed 변형 3건). 놓침 0 이 보장되지 않는다.
-- 검사자 판정(`outputs/reconcile/inspector_labels.csv`)은 사람이 아니라 AI 보조 판정으로 채워져 있다.
-
-데이터: Mendeley Data, DOI 10.17632/f7j76vz53p.1, CC BY 4.0 (`data/DATA_CARD.md`).
+Mendeley Data, "Annotated Image Dataset for Shielded Metal Arc Welding (SMAW) Surface Defect Detection",
+DOI 10.17632/f7j76vz53p.1, CC BY 4.0. 가공 내용과 한계는 `data/DATA_CARD.md`.

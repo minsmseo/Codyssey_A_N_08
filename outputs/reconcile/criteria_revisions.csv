@@ -1,0 +1,2 @@
+version,changed_at,target_type,change,reason,inspector_feedback,feedback_applied,code_commit
+v2,2026-12-06T08:01:09.648702Z,임계값 조정,fail_threshold 0.66 -> 0.69,dev 불일치 4건이 모두 정상 구역 자동 불합격(false_reject_dark)이고 그중 dev_w0068 은 신뢰도 0.6845 로 불합격 기준 바로 위였다. 기준 근처의 자동 불합격을 재검으로 돌리려는 개정이다,,,48ba0c4709cc43ab07667a04bc0a9b70155b626b

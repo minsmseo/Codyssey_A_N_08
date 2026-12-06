@@ -1,0 +1,19 @@
+{
+  "command": "python -m weld_eval --config configs/eval.yaml --output outputs/challenge_seed --challenge seed:20260901",
+  "config": "outputs/challenge_seed/base/config.yaml",
+  "inputs": [
+    "outputs/challenge_seed/base/config.yaml",
+    "configs/thresholds.yaml",
+    "outputs/challenge_seed/base/final_decisions.csv",
+    "outputs/challenge_seed/base/detections.jsonl",
+    "data/weld/eval/metadata.csv",
+    "data/weld/labels/annotations_eval.json"
+  ],
+  "outputs": [
+    "outputs/challenge_seed/base/eval_run.json",
+    "outputs/challenge_seed/base/cost_summary.json",
+    "outputs/challenge_seed/base/baseline_cost_summary.json",
+    "outputs/challenge_seed/base/eval_metrics.json",
+    "outputs/challenge_seed/base/run_args_eval.json"
+  ]
+}

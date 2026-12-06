@@ -1,0 +1,61 @@
+== 조건별 성능 ==
+ run condition  recall  precision  image_false_alarm_rate
+ dev  standard  0.8333     0.3784                  0.4286
+ dev low_light  0.9167     0.2667                  0.7143
+ dev     glare  0.3333     0.1579                  0.6429
+ dev   overall  0.6944     0.2667                  0.5952
+eval  standard  0.6667     0.2927                  0.7143
+eval low_light  0.8333     0.2581                  0.5714
+eval     glare  0.7500     0.2791                  0.7143
+eval   overall  0.7500     0.2740                  0.6667
+
+== 판정 방식 비교 ==
+ run  decision  missed defects  false rejects  re-inspections  total_cost
+ dev     3-way               0             60             164         224
+ dev fixed 0.5             200            405               0         605
+eval     3-way             200             90             172         462
+eval fixed 0.5             200            435               0         635
+
+== dev: 합성 조건(행) x 촬영 품질 플래그(열) ==
+flag       (none)  glare  low_light
+condition                          
+standard       24      2          0
+low_light      23      0          3
+glare          14     12          0
+
+== dev: 탐지 누락 11건, 정상 구역 오검출 25건 ==
+condition         glare  low_light  standard
+kind                                        
+false_alarm           9         10         6
+missed_detection      8          1         2
+
+== eval: 탐지 누락 9건, 정상 구역 오검출 28건 ==
+condition         glare  low_light  standard
+kind                                        
+false_alarm          10          8        10
+missed_detection      3          2         4
+
+== 분석 대상 실패 사례 ==
+split    weld_id condition  mean_brightness  saturated_fraction  max_confidence first_decision final_decision             kind  box_w  box_h  box_aspect  box_area_share best_iou_any_candidate
+  dev  dev_w0008     glare            137.9              0.0424          0.6235             재검            불합격 missed_detection    182    186        0.98           0.517                   0.12
+  dev  dev_w0018     glare            133.2              0.0527          0.5725             재검            불합격 missed_detection     38     38        1.00           0.022                    0.0
+  dev  dev_w0032     glare            142.7              0.0825          0.4817             재검            불합격 missed_detection     75     71        1.06           0.081                   0.39
+  dev  dev_w0020 low_light            104.7              0.0000          0.8614            불합격            불합격      false_alarm     64     96        0.67           0.094                       
+  dev  dev_w0015 low_light             94.5              0.0000          0.8355            불합격            불합격      false_alarm     96     96        1.00           0.141                       
+  dev  dev_w0021     glare             99.0              0.0129          0.7599            불합격            불합격      false_alarm     96     64        1.50           0.094                       
+ eval eval_w0005  standard            164.0              0.0591          0.5253             재검            불합격 missed_detection     56     56        1.00           0.048                   0.44
+ eval eval_w0030  standard            133.9              0.1000          0.4762             재검            불합격 missed_detection    143    104        1.38           0.227                   0.28
+ eval eval_w0031  standard            129.9              0.0045          0.4822          자동 합격             합격 missed_detection    142    188        0.76           0.407                   0.23
+ eval eval_w0022     glare            116.9              0.0222          0.8071            불합격            불합격      false_alarm     64     96        0.67           0.094                       
+ eval eval_w0026  standard            126.8              0.0056          0.8004            불합격            불합격      false_alarm     64     64        1.00           0.062                       
+ eval eval_w0057 low_light             90.6              0.0000          0.7834            불합격            불합격      false_alarm     64     64        1.00           0.062                       
+
+== 결함 누락 비용 민감도 (dev) ==
+ miss_cost  pass_threshold  fail_threshold  reinspections  reinspection_rate  missed_defects  false_rejects  total_cost
+        50            0.52            0.66             41              0.526               0              4         224
+        80            0.52            0.66             41              0.526               0              4         224
+       100            0.52            0.66             41              0.526               0              4         224
+       120            0.52            0.66             41              0.526               0              4         224
+       140            0.52            0.66             41              0.526               0              4         224
+       200            0.52            0.66             41              0.526               0              4         224
+       400            0.52            0.66             41              0.526               0              4         224

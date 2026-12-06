@@ -1,0 +1,29 @@
+split: dev
+thresholds: configs/thresholds_v2.yaml
+data_config: configs/weld_data.yaml
+reviewer: mock_annotation_review
+paths:
+  input: data/weld/dev
+  metadata: data/weld/dev/metadata.csv
+  detections: outputs/reconcile/dev_rejudge/detections.jsonl
+  first_decisions: outputs/reconcile/dev_rejudge/first_decisions.csv
+  review_queue: outputs/reconcile/dev_rejudge/review_queue.csv
+  final_decisions: outputs/reconcile/dev_rejudge/final_decisions.csv
+  annotations: data/weld/labels/annotations_dev.json
+  review_outcomes: data/weld/labels/review_outcomes_dev.csv
+costs:
+  missed_defect: 100
+  false_reject: 15
+  reinspection: 4
+baseline_threshold: 0.5
+gates:
+  defect_detection:
+    min: 16
+  defect_detection_by_condition:
+    min: 3
+  normal_final_reject:
+    max: 18
+  reinspections:
+    max: 44
+  total_cost:
+    max: 840

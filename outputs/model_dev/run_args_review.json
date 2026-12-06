@@ -1,0 +1,51 @@
+{
+  "command": "python -m weld_review --config configs/dev_model.yaml --output outputs/model_dev",
+  "config": "configs/dev_model.yaml",
+  "inputs": [
+    "configs/dev_model.yaml",
+    "outputs/model_dev/review_queue.csv",
+    "outputs/model_dev/first_decisions.csv",
+    "data/weld/dev/metadata.csv",
+    "data/weld/labels/review_outcomes_dev.csv",
+    "data/weld/dev/images/dev_0001_r2.png",
+    "data/weld/dev/images/dev_0002_r2.png",
+    "data/weld/dev/images/dev_0004_r2.png",
+    "data/weld/dev/images/dev_0015_r2.png",
+    "data/weld/dev/images/dev_0017_r2.png",
+    "data/weld/dev/images/dev_0018_r2.png",
+    "data/weld/dev/images/dev_0020_r2.png",
+    "data/weld/dev/images/dev_0021_r2.png",
+    "data/weld/dev/images/dev_0024_r2.png",
+    "data/weld/dev/images/dev_0025_r2.png",
+    "data/weld/dev/images/dev_0029_r2.png",
+    "data/weld/dev/images/dev_0033_r2.png",
+    "data/weld/dev/images/dev_0035_r2.png",
+    "data/weld/dev/images/dev_0036_r2.png",
+    "data/weld/dev/images/dev_0038_r2.png",
+    "data/weld/dev/images/dev_0039_r2.png",
+    "data/weld/dev/images/dev_0042_r2.png",
+    "data/weld/dev/images/dev_0044_r2.png",
+    "data/weld/dev/images/dev_0047_r2.png",
+    "data/weld/dev/images/dev_0049_r2.png",
+    "data/weld/dev/images/dev_0053_r2.png",
+    "data/weld/dev/images/dev_0056_r2.png",
+    "data/weld/dev/images/dev_0057_r2.png",
+    "data/weld/dev/images/dev_0061_r2.png",
+    "data/weld/dev/images/dev_0068_r2.png",
+    "data/weld/dev/images/dev_0070_r2.png",
+    "data/weld/dev/images/dev_0071_r2.png",
+    "data/weld/dev/images/dev_0072_r2.png",
+    "data/weld/dev/images/dev_0073_r2.png",
+    "data/weld/dev/images/dev_0075_r2.png",
+    "data/weld/dev/images/dev_0076_r2.png"
+  ],
+  "outputs": [
+    "outputs/model_dev/final_decisions.csv",
+    "outputs/model_dev/decision_history.csv",
+    "outputs/model_dev/run_args_review.json"
+  ],
+  "queue_sha256": {
+    "review_queue.csv": "8973fbcbba9d87f8e0b60716c938c241d528465c221e05e1458cfb55e51ae16e",
+    "first_decisions.csv": "09e6b8dfaf7bfe316c02cea08d4b855a2f4c2ce738cc59be417c5f736d7eb8bd"
+  }
+}

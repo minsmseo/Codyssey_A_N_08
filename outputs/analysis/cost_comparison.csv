@@ -1,0 +1,5 @@
+run,decision,missed defects,false rejects,re-inspections,total_cost
+dev,3-way,0,60,164,224
+dev,fixed 0.5,200,405,0,605
+eval,3-way,200,90,172,462
+eval,fixed 0.5,200,435,0,635

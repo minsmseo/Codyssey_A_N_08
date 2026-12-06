@@ -1,0 +1,92 @@
+{
+  "before": {
+    "disagreements": 4,
+    "reinspections": 41,
+    "total_cost": 224,
+    "gate_results": [
+      {
+        "name": "defect_detection",
+        "count": 27,
+        "value": 27,
+        "threshold": 14,
+        "passed": true
+      },
+      {
+        "name": "defect_detection_by_condition",
+        "count": 8,
+        "value": 8,
+        "threshold": 2,
+        "passed": true
+      },
+      {
+        "name": "normal_final_reject",
+        "count": 6,
+        "value": 6,
+        "threshold": 24,
+        "passed": true
+      },
+      {
+        "name": "reinspections",
+        "count": 43,
+        "value": 43,
+        "threshold": 50,
+        "passed": true
+      },
+      {
+        "name": "total_cost",
+        "count": 51,
+        "value": 462,
+        "threshold": 900,
+        "passed": true
+      }
+    ],
+    "by_type": {
+      "false_reject_dark": 4
+    }
+  },
+  "after": {
+    "disagreements": 3,
+    "reinspections": 45,
+    "total_cost": 225,
+    "gate_results": [
+      {
+        "name": "defect_detection",
+        "count": 27,
+        "value": 27,
+        "threshold": 14,
+        "passed": true
+      },
+      {
+        "name": "defect_detection_by_condition",
+        "count": 8,
+        "value": 8,
+        "threshold": 2,
+        "passed": true
+      },
+      {
+        "name": "normal_final_reject",
+        "count": 4,
+        "value": 4,
+        "threshold": 24,
+        "passed": true
+      },
+      {
+        "name": "reinspections",
+        "count": 47,
+        "value": 47,
+        "threshold": 50,
+        "passed": true
+      },
+      {
+        "name": "total_cost",
+        "count": 53,
+        "value": 448,
+        "threshold": 900,
+        "passed": true
+      }
+    ],
+    "by_type": {
+      "false_reject_dark": 3
+    }
+  }
+}

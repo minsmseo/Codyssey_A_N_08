@@ -1,0 +1,7 @@
+{
+  "threshold": 0.5,
+  "total_cost": 1415,
+  "missed_defects": 14,
+  "false_rejects": 1,
+  "reinspections": 0
+}

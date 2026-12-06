@@ -1,0 +1,24 @@
+$ python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile
+[Pass] sample: 78구역 (재검 41, 자동 판정 37)
+[Pass] disagreements: 4건 {'false_reject_dark': 4} -> outputs/reconcile/disagreements.csv
+[Pass] 유형 대표 근거 이미지: docs/figures/disagreement_false_reject_dark.png (dev_w0015)
+[Pass] revision v2 -> outputs/reconcile/criteria_revisions.csv
+[Pass] inspection: 78건 자동 합격=15 불합격=18 재검=45 -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\reconcile\dev_rejudge
+[Pass] review: 재검 45건 -> 합격=39 불합격=39 검토 대기=0 -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\reconcile\dev_rejudge
+[Pass] gate defect_detection: value=25 threshold=16
+[Pass] gate defect_detection_by_condition: value=4 threshold=3
+[Pass] gate normal_final_reject: value=3 threshold=18
+[Fail] gate reinspections: value=45 threshold=44
+[Pass] gate total_cost: value=225 threshold=840
+[Fail] eval dev: total_cost=225 missed=0 false_rejects=3 reinspections=45 (baseline@0.5: 605) -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\reconcile\dev_rejudge
+[Pass] inspection: 78건 자동 합격=14 불합격=17 재검=47 -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\reconcile\eval_rejudge
+[Pass] review: 재검 47건 -> 합격=40 불합격=38 검토 대기=0 -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\reconcile\eval_rejudge
+[Pass] gate defect_detection: value=27 threshold=14
+[Pass] gate defect_detection_by_condition: value=8 threshold=2
+[Pass] gate normal_final_reject: value=4 threshold=24
+[Pass] gate reinspections: value=47 threshold=50
+[Pass] gate total_cost: value=448 threshold=900
+[Pass] eval eval: total_cost=448 missed=2 false_rejects=4 reinspections=47 (baseline@0.5: 635) -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\reconcile\eval_rejudge
+[Pass] rejudge v2: 불일치 4 -> 3 / dev 재검 41 -> 45 / dev 총비용 224 -> 225 / eval 게이트 통과 True -> True
+[Info] 신뢰 출처와 이유를 적지 않은 사례 4건: outputs/reconcile/trusted_source_decisions.csv 를 채우고 다시 실행
+exit code: 0

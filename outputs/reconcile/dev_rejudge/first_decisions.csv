@@ -1,0 +1,79 @@
+inspection_id,weld_id,first_decision,decision_reason,max_confidence,method
+dev_0001_r1,dev_w0001,재검,낮은 신뢰도;강한 반사,0.5712,rule_saliency
+dev_0002_r1,dev_w0002,재검,낮은 신뢰도,0.6331,rule_saliency
+dev_0003_r1,dev_w0003,불합격,max_confidence>=fail_threshold,0.7958,rule_saliency
+dev_0004_r1,dev_w0004,재검,낮은 신뢰도,0.6563,rule_saliency
+dev_0005_r1,dev_w0005,불합격,max_confidence>=fail_threshold,0.9402,rule_saliency
+dev_0006_r1,dev_w0006,재검,낮은 신뢰도;강한 반사,0.5594,rule_saliency
+dev_0007_r1,dev_w0007,재검,낮은 신뢰도,0.6239,rule_saliency
+dev_0008_r1,dev_w0008,재검,낮은 신뢰도;강한 반사,0.6235,rule_saliency
+dev_0009_r1,dev_w0009,자동 합격,max_confidence<pass_threshold,0.4493,rule_saliency
+dev_0010_r1,dev_w0010,재검,낮은 신뢰도,0.6106,rule_saliency
+dev_0011_r1,dev_w0011,불합격,max_confidence>=fail_threshold,0.7236,rule_saliency
+dev_0012_r1,dev_w0012,불합격,max_confidence>=fail_threshold,0.6984,rule_saliency
+dev_0013_r1,dev_w0013,재검,낮은 신뢰도;강한 반사,0.6105,rule_saliency
+dev_0014_r1,dev_w0014,재검,낮은 신뢰도,0.6473,rule_saliency
+dev_0015_r1,dev_w0015,불합격,max_confidence>=fail_threshold,0.8355,rule_saliency
+dev_0016_r1,dev_w0016,재검,낮은 신뢰도,0.6561,rule_saliency
+dev_0017_r1,dev_w0017,재검,낮은 신뢰도,0.5420,rule_saliency
+dev_0018_r1,dev_w0018,재검,낮은 신뢰도;강한 반사,0.5725,rule_saliency
+dev_0019_r1,dev_w0019,불합격,max_confidence>=fail_threshold,0.7236,rule_saliency
+dev_0020_r1,dev_w0020,불합격,max_confidence>=fail_threshold,0.8614,rule_saliency
+dev_0021_r1,dev_w0021,불합격,max_confidence>=fail_threshold,0.7599,rule_saliency
+dev_0022_r1,dev_w0022,불합격,max_confidence>=fail_threshold,0.7423,rule_saliency
+dev_0023_r1,dev_w0023,재검,낮은 신뢰도,0.5658,rule_saliency
+dev_0024_r1,dev_w0024,재검,낮은 신뢰도;강한 반사,0.5697,rule_saliency
+dev_0025_r1,dev_w0025,재검,강한 반사,0.4816,rule_saliency
+dev_0026_r1,dev_w0026,자동 합격,max_confidence<pass_threshold,0.5128,rule_saliency
+dev_0027_r1,dev_w0027,자동 합격,max_confidence<pass_threshold,0.2987,rule_saliency
+dev_0028_r1,dev_w0028,자동 합격,max_confidence<pass_threshold,0.4221,rule_saliency
+dev_0029_r1,dev_w0029,자동 합격,max_confidence<pass_threshold,0.4734,rule_saliency
+dev_0030_r1,dev_w0030,재검,낮은 신뢰도,0.5497,rule_saliency
+dev_0031_r1,dev_w0031,불합격,max_confidence>=fail_threshold,0.8981,rule_saliency
+dev_0032_r1,dev_w0032,재검,강한 반사,0.4817,rule_saliency
+dev_0033_r1,dev_w0033,재검,낮은 신뢰도,0.5783,rule_saliency
+dev_0034_r1,dev_w0034,재검,낮은 신뢰도,0.6650,rule_saliency
+dev_0035_r1,dev_w0035,재검,저조도,0.3530,rule_saliency
+dev_0036_r1,dev_w0036,재검,낮은 신뢰도,0.5804,rule_saliency
+dev_0037_r1,dev_w0037,자동 합격,max_confidence<pass_threshold,0.4273,rule_saliency
+dev_0038_r1,dev_w0038,재검,낮은 신뢰도;저조도,0.6785,rule_saliency
+dev_0039_r1,dev_w0039,재검,낮은 신뢰도,0.6431,rule_saliency
+dev_0040_r1,dev_w0040,재검,강한 반사,0.4970,rule_saliency
+dev_0041_r1,dev_w0041,자동 합격,max_confidence<pass_threshold,0.4902,rule_saliency
+dev_0042_r1,dev_w0042,자동 합격,max_confidence<pass_threshold,0.4788,rule_saliency
+dev_0043_r1,dev_w0043,불합격,max_confidence>=fail_threshold,0.8232,rule_saliency
+dev_0044_r1,dev_w0044,재검,낮은 신뢰도,0.5874,rule_saliency
+dev_0045_r1,dev_w0045,자동 합격,max_confidence<pass_threshold,0.4949,rule_saliency
+dev_0046_r1,dev_w0046,불합격,max_confidence>=fail_threshold,0.7005,rule_saliency
+dev_0047_r1,dev_w0047,재검,낮은 신뢰도,0.6694,rule_saliency
+dev_0048_r1,dev_w0048,자동 합격,max_confidence<pass_threshold,0.4479,rule_saliency
+dev_0049_r1,dev_w0049,자동 합격,max_confidence<pass_threshold,0.4974,rule_saliency
+dev_0050_r1,dev_w0050,불합격,max_confidence>=fail_threshold,0.8500,rule_saliency
+dev_0051_r1,dev_w0051,재검,낮은 신뢰도,0.5639,rule_saliency
+dev_0052_r1,dev_w0052,불합격,max_confidence>=fail_threshold,0.7671,rule_saliency
+dev_0053_r1,dev_w0053,자동 합격,max_confidence<pass_threshold,0.4861,rule_saliency
+dev_0054_r1,dev_w0054,자동 합격,max_confidence<pass_threshold,0.5051,rule_saliency
+dev_0055_r1,dev_w0055,불합격,max_confidence>=fail_threshold,0.8682,rule_saliency
+dev_0056_r1,dev_w0056,재검,강한 반사,0.7227,rule_saliency
+dev_0057_r1,dev_w0057,재검,낮은 신뢰도,0.6785,rule_saliency
+dev_0058_r1,dev_w0058,자동 합격,max_confidence<pass_threshold,0.4065,rule_saliency
+dev_0059_r1,dev_w0059,불합격,max_confidence>=fail_threshold,0.7343,rule_saliency
+dev_0060_r1,dev_w0060,재검,낮은 신뢰도,0.5883,rule_saliency
+dev_0061_r1,dev_w0061,재검,저조도,0.8426,rule_saliency
+dev_0062_r1,dev_w0062,재검,낮은 신뢰도,0.6150,rule_saliency
+dev_0063_r1,dev_w0063,재검,낮은 신뢰도,0.6586,rule_saliency
+dev_0064_r1,dev_w0064,불합격,max_confidence>=fail_threshold,0.8273,rule_saliency
+dev_0065_r1,dev_w0065,재검,낮은 신뢰도,0.5682,rule_saliency
+dev_0066_r1,dev_w0066,불합격,max_confidence>=fail_threshold,0.8434,rule_saliency
+dev_0067_r1,dev_w0067,재검,낮은 신뢰도,0.5953,rule_saliency
+dev_0068_r1,dev_w0068,재검,낮은 신뢰도,0.6845,rule_saliency
+dev_0069_r1,dev_w0069,재검,낮은 신뢰도,0.6538,rule_saliency
+dev_0070_r1,dev_w0070,재검,낮은 신뢰도,0.6271,rule_saliency
+dev_0071_r1,dev_w0071,재검,낮은 신뢰도;강한 반사,0.5704,rule_saliency
+dev_0072_r1,dev_w0072,재검,낮은 신뢰도;강한 반사,0.6733,rule_saliency
+dev_0073_r1,dev_w0073,재검,낮은 신뢰도,0.6486,rule_saliency
+dev_0074_r1,dev_w0074,재검,낮은 신뢰도,0.5779,rule_saliency
+dev_0075_r1,dev_w0075,재검,낮은 신뢰도;강한 반사,0.5464,rule_saliency
+dev_0076_r1,dev_w0076,자동 합격,max_confidence<pass_threshold,0.3630,rule_saliency
+dev_0077_r1,dev_w0077,재검,낮은 신뢰도,0.6364,rule_saliency
+dev_0078_r1,dev_w0078,재검,낮은 신뢰도;강한 반사,0.5404,rule_saliency

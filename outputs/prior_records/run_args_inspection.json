@@ -1,0 +1,14 @@
+{
+  "command": "python -m weld_inspection --config configs/dev.yaml --records data/prior/inspection_records.jsonl --output outputs/prior_records",
+  "config": "configs/dev.yaml",
+  "inputs": [
+    "configs/thresholds.yaml",
+    "configs/dev.yaml",
+    "data/prior/inspection_records.jsonl"
+  ],
+  "outputs": [
+    "outputs/prior_records/first_decisions.csv",
+    "outputs/prior_records/review_queue.csv",
+    "outputs/prior_records/run_args_inspection.json"
+  ]
+}

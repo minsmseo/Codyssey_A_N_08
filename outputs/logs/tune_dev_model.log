@@ -1,0 +1,9 @@
+feasible settings: 16857
+cost= 168 pass=0.04 fail=0.48 mean_below=70 sat_above=1.0 missed=0 false_rejects=0 reinspections=42 detected=33 worst_cond=10
+cost= 168 pass=0.04 fail=0.50 mean_below=70 sat_above=1.0 missed=0 false_rejects=0 reinspections=42 detected=33 worst_cond=10
+cost= 172 pass=0.04 fail=0.42 mean_below=70 sat_above=0.1 missed=0 false_rejects=0 reinspections=43 detected=33 worst_cond=10
+cost= 172 pass=0.04 fail=0.48 mean_below=75 sat_above=1.0 missed=0 false_rejects=0 reinspections=43 detected=33 worst_cond=10
+cost= 172 pass=0.04 fail=0.48 mean_below=80 sat_above=1.0 missed=0 false_rejects=0 reinspections=43 detected=33 worst_cond=10
+cost= 172 pass=0.04 fail=0.50 mean_below=75 sat_above=1.0 missed=0 false_rejects=0 reinspections=43 detected=33 worst_cond=10
+selected: pass=0.04 fail=0.42 mean_below=70 sat_above=0.1 cost=172 reinspections=43
+current file: {'total_cost': 200, 'missed_defects': 0, 'false_rejects': 0, 'reinspections': 50} [('defect_detection', 33, True), ('defect_detection_by_condition', 10, True), ('normal_final_reject', 0, True), ('reinspections', 50, False), ('total_cost', 200, True)]

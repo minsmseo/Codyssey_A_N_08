@@ -1,0 +1,19 @@
+train: 470 zones (defect 212, normal 258), validation: 79 zones from 5 of 31 photos, classes ['slag_inclusion', 'spatter', 'undercut']
+epoch 1/16 loss=1.1238 val_loss=1.5234 elapsed=123s
+epoch 2/16 loss=1.0473 val_loss=0.8792 elapsed=197s
+epoch 3/16 loss=0.9712 val_loss=1.0116 elapsed=263s
+epoch 4/16 loss=0.9752 val_loss=1.0809 elapsed=323s
+epoch 5/16 loss=0.9724 val_loss=1.207 elapsed=381s
+epoch 6/16 loss=0.9407 val_loss=0.9896 elapsed=448s
+epoch 7/16 loss=0.8197 val_loss=1.6075 elapsed=517s
+epoch 8/16 loss=0.8863 val_loss=1.3674 elapsed=580s
+epoch 9/16 loss=0.8184 val_loss=1.1869 elapsed=641s
+epoch 10/16 loss=0.7617 val_loss=1.3096 elapsed=708s
+epoch 11/16 loss=0.7751 val_loss=1.2889 elapsed=768s
+epoch 12/16 loss=0.6367 val_loss=1.1781 elapsed=833s
+epoch 13/16 loss=0.6131 val_loss=1.191 elapsed=901s
+epoch 14/16 loss=0.5646 val_loss=1.2501 elapsed=959s
+epoch 15/16 loss=0.5404 val_loss=1.2409 elapsed=1017s
+epoch 16/16 loss=0.5223 val_loss=1.2443 elapsed=1072s
+best epoch by validation loss: 2 (val_loss=0.8792)
+[Pass] model saved: C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\models\weld_frcnn.pt (38.1 MB)

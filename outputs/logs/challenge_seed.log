@@ -1,0 +1,20 @@
+$ python -m weld_eval --config configs/eval.yaml --output outputs/challenge_seed --challenge seed:20260901
+[Pass] generated peer_challenge (seed 20260901): zones=78
+[Pass] inspection: 78건 자동 합격=14 불합격=21 재검=43 -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\challenge_seed\base
+[Pass] review: 재검 43건 -> 합격=38 불합격=40 검토 대기=0 -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\challenge_seed\base
+[Pass] gate defect_detection: value=27 threshold=14
+[Pass] gate defect_detection_by_condition: value=8 threshold=2
+[Pass] gate normal_final_reject: value=6 threshold=24
+[Pass] gate reinspections: value=43 threshold=50
+[Pass] gate total_cost: value=462 threshold=900
+[Pass] eval eval: total_cost=462 missed=2 false_rejects=6 reinspections=43 (baseline@0.5: 635) -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\challenge_seed\base
+[Pass] inspection: 78건 자동 합격=13 불합격=21 재검=44 -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\challenge_seed
+[Pass] review: 재검 44건 -> 합격=36 불합격=42 검토 대기=0 -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\challenge_seed
+[Pass] gate defect_detection: value=26 threshold=14
+[Pass] gate defect_detection_by_condition: value=8 threshold=2
+[Pass] gate normal_final_reject: value=8 threshold=24
+[Pass] gate reinspections: value=44 threshold=50
+[Pass] gate total_cost: value=496 threshold=900
+[Pass] eval peer_challenge: total_cost=496 missed=2 false_rejects=8 reinspections=44 (baseline@0.5: 750) -> C:\Users\meiei\Desktop\projects\Codyssey\weld-qc\outputs\challenge_seed
+[Pass] peer challenge seed:20260901 -> outputs/challenge_seed/peer_challenge_run.json
+exit code: 0

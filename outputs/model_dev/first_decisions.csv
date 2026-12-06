@@ -1,0 +1,79 @@
+inspection_id,weld_id,first_decision,decision_reason,max_confidence,method
+dev_0001_r1,dev_w0001,재검,낮은 신뢰도,0.3600,fasterrcnn_mobilenet
+dev_0002_r1,dev_w0002,재검,낮은 신뢰도,0.0613,fasterrcnn_mobilenet
+dev_0003_r1,dev_w0003,재검,낮은 신뢰도,0.2883,fasterrcnn_mobilenet
+dev_0004_r1,dev_w0004,재검,낮은 신뢰도,0.1841,fasterrcnn_mobilenet
+dev_0005_r1,dev_w0005,불합격,max_confidence>=fail_threshold,0.8628,fasterrcnn_mobilenet
+dev_0006_r1,dev_w0006,불합격,max_confidence>=fail_threshold,0.8682,fasterrcnn_mobilenet
+dev_0007_r1,dev_w0007,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dev_0008_r1,dev_w0008,불합격,max_confidence>=fail_threshold,0.5012,fasterrcnn_mobilenet
+dev_0009_r1,dev_w0009,재검,낮은 신뢰도,0.0921,fasterrcnn_mobilenet
+dev_0010_r1,dev_w0010,자동 합격,max_confidence<pass_threshold,0.0239,fasterrcnn_mobilenet
+dev_0011_r1,dev_w0011,불합격,max_confidence>=fail_threshold,0.9479,fasterrcnn_mobilenet
+dev_0012_r1,dev_w0012,불합격,max_confidence>=fail_threshold,0.5051,fasterrcnn_mobilenet
+dev_0013_r1,dev_w0013,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dev_0014_r1,dev_w0014,불합격,max_confidence>=fail_threshold,0.8480,fasterrcnn_mobilenet
+dev_0015_r1,dev_w0015,재검,낮은 신뢰도,0.0688,fasterrcnn_mobilenet
+dev_0016_r1,dev_w0016,재검,낮은 신뢰도,0.1829,fasterrcnn_mobilenet
+dev_0017_r1,dev_w0017,재검,낮은 신뢰도,0.1191,fasterrcnn_mobilenet
+dev_0018_r1,dev_w0018,재검,낮은 신뢰도,0.0454,fasterrcnn_mobilenet
+dev_0019_r1,dev_w0019,불합격,max_confidence>=fail_threshold,0.8316,fasterrcnn_mobilenet
+dev_0020_r1,dev_w0020,재검,낮은 신뢰도,0.1106,fasterrcnn_mobilenet
+dev_0021_r1,dev_w0021,재검,낮은 신뢰도,0.1179,fasterrcnn_mobilenet
+dev_0022_r1,dev_w0022,불합격,max_confidence>=fail_threshold,0.5601,fasterrcnn_mobilenet
+dev_0023_r1,dev_w0023,불합격,max_confidence>=fail_threshold,0.8150,fasterrcnn_mobilenet
+dev_0024_r1,dev_w0024,재검,강한 반사,0.4786,fasterrcnn_mobilenet
+dev_0025_r1,dev_w0025,재검,강한 반사,0.0364,fasterrcnn_mobilenet
+dev_0026_r1,dev_w0026,재검,낮은 신뢰도,0.0496,fasterrcnn_mobilenet
+dev_0027_r1,dev_w0027,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dev_0028_r1,dev_w0028,자동 합격,max_confidence<pass_threshold,0.0281,fasterrcnn_mobilenet
+dev_0029_r1,dev_w0029,재검,낮은 신뢰도,0.0594,fasterrcnn_mobilenet
+dev_0030_r1,dev_w0030,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dev_0031_r1,dev_w0031,불합격,max_confidence>=fail_threshold,0.9282,fasterrcnn_mobilenet
+dev_0032_r1,dev_w0032,불합격,max_confidence>=fail_threshold,0.4347,fasterrcnn_mobilenet
+dev_0033_r1,dev_w0033,재검,낮은 신뢰도,0.0447,fasterrcnn_mobilenet
+dev_0034_r1,dev_w0034,불합격,max_confidence>=fail_threshold,0.8784,fasterrcnn_mobilenet
+dev_0035_r1,dev_w0035,재검,낮은 신뢰도;저조도,0.0459,fasterrcnn_mobilenet
+dev_0036_r1,dev_w0036,재검,낮은 신뢰도,0.1738,fasterrcnn_mobilenet
+dev_0037_r1,dev_w0037,재검,낮은 신뢰도,0.0932,fasterrcnn_mobilenet
+dev_0038_r1,dev_w0038,재검,저조도,0.5843,fasterrcnn_mobilenet
+dev_0039_r1,dev_w0039,재검,낮은 신뢰도,0.2065,fasterrcnn_mobilenet
+dev_0040_r1,dev_w0040,불합격,max_confidence>=fail_threshold,0.9692,fasterrcnn_mobilenet
+dev_0041_r1,dev_w0041,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dev_0042_r1,dev_w0042,재검,낮은 신뢰도,0.2053,fasterrcnn_mobilenet
+dev_0043_r1,dev_w0043,불합격,max_confidence>=fail_threshold,0.8874,fasterrcnn_mobilenet
+dev_0044_r1,dev_w0044,재검,낮은 신뢰도,0.0580,fasterrcnn_mobilenet
+dev_0045_r1,dev_w0045,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dev_0046_r1,dev_w0046,재검,낮은 신뢰도,0.1962,fasterrcnn_mobilenet
+dev_0047_r1,dev_w0047,재검,낮은 신뢰도,0.2486,fasterrcnn_mobilenet
+dev_0048_r1,dev_w0048,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dev_0049_r1,dev_w0049,재검,낮은 신뢰도,0.1214,fasterrcnn_mobilenet
+dev_0050_r1,dev_w0050,불합격,max_confidence>=fail_threshold,0.9559,fasterrcnn_mobilenet
+dev_0051_r1,dev_w0051,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dev_0052_r1,dev_w0052,불합격,max_confidence>=fail_threshold,0.9464,fasterrcnn_mobilenet
+dev_0053_r1,dev_w0053,재검,낮은 신뢰도,0.1154,fasterrcnn_mobilenet
+dev_0054_r1,dev_w0054,자동 합격,max_confidence<pass_threshold,0.0338,fasterrcnn_mobilenet
+dev_0055_r1,dev_w0055,불합격,max_confidence>=fail_threshold,0.7527,fasterrcnn_mobilenet
+dev_0056_r1,dev_w0056,재검,낮은 신뢰도;강한 반사,0.1393,fasterrcnn_mobilenet
+dev_0057_r1,dev_w0057,재검,낮은 신뢰도,0.2305,fasterrcnn_mobilenet
+dev_0058_r1,dev_w0058,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dev_0059_r1,dev_w0059,불합격,max_confidence>=fail_threshold,0.8838,fasterrcnn_mobilenet
+dev_0060_r1,dev_w0060,재검,낮은 신뢰도,0.0413,fasterrcnn_mobilenet
+dev_0061_r1,dev_w0061,재검,저조도,0.9201,fasterrcnn_mobilenet
+dev_0062_r1,dev_w0062,재검,낮은 신뢰도,0.0590,fasterrcnn_mobilenet
+dev_0063_r1,dev_w0063,자동 합격,max_confidence<pass_threshold,0.0000,fasterrcnn_mobilenet
+dev_0064_r1,dev_w0064,불합격,max_confidence>=fail_threshold,0.8738,fasterrcnn_mobilenet
+dev_0065_r1,dev_w0065,재검,낮은 신뢰도,0.1806,fasterrcnn_mobilenet
+dev_0066_r1,dev_w0066,불합격,max_confidence>=fail_threshold,0.8483,fasterrcnn_mobilenet
+dev_0067_r1,dev_w0067,재검,낮은 신뢰도,0.4071,fasterrcnn_mobilenet
+dev_0068_r1,dev_w0068,재검,낮은 신뢰도,0.1431,fasterrcnn_mobilenet
+dev_0069_r1,dev_w0069,불합격,max_confidence>=fail_threshold,0.9342,fasterrcnn_mobilenet
+dev_0070_r1,dev_w0070,재검,낮은 신뢰도,0.1667,fasterrcnn_mobilenet
+dev_0071_r1,dev_w0071,재검,강한 반사,0.0000,fasterrcnn_mobilenet
+dev_0072_r1,dev_w0072,재검,낮은 신뢰도;강한 반사,0.0831,fasterrcnn_mobilenet
+dev_0073_r1,dev_w0073,재검,낮은 신뢰도,0.1510,fasterrcnn_mobilenet
+dev_0074_r1,dev_w0074,재검,낮은 신뢰도,0.1407,fasterrcnn_mobilenet
+dev_0075_r1,dev_w0075,재검,낮은 신뢰도;강한 반사,0.1421,fasterrcnn_mobilenet
+dev_0076_r1,dev_w0076,재검,낮은 신뢰도,0.0570,fasterrcnn_mobilenet
+dev_0077_r1,dev_w0077,불합격,max_confidence>=fail_threshold,0.8575,fasterrcnn_mobilenet
+dev_0078_r1,dev_w0078,재검,낮은 신뢰도,0.1172,fasterrcnn_mobilenet

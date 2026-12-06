@@ -1,0 +1,3 @@
+$ python -m weld_inspection --config configs/dev.yaml --records data/prior/inspection_records.jsonl --output outputs/prior_records
+[Pass] inspection: 24건 자동 합격=4 불합격=2 재검=18 -> outputs\prior_records
+exit code: 0

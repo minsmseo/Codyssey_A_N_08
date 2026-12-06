@@ -1,0 +1,35 @@
+# 개정한 판정 설정 v2 (원본 configs/thresholds.yaml 은 고치지 않는다)
+# configs/reconcile.yaml 의 revised_thresholds 가 이 파일을 가리키고 결과는 outputs/reconcile/ 에만 쓴다.
+revision:
+  target_type: 임계값 조정
+  change: fail_threshold 0.66 -> 0.69
+  reason: dev 불일치 4건이 모두 정상 구역 자동 불합격(false_reject_dark)이고 그중 dev_w0068 은 신뢰도 0.6845 로 불합격 기준 바로 위였다. 기준 근처의 자동 불합격을 재검으로 돌리려는 개정이다
+version: v2
+
+# 3단계 판정 (0 <= pass_threshold < fail_threshold <= 1)
+#   촬영 품질 플래그가 있으면 신뢰도와 관계없이 재검
+#   품질 정상: conf < pass -> 자동 합격 / pass <= conf < fail -> 재검 / conf >= fail -> 불합격
+pass_threshold: 0.52
+fail_threshold: 0.69
+
+# 촬영 품질 판정식 (구역 이미지의 자체 지표만 사용)
+quality:
+  low_light:
+    mean_below: 70.0                  # 구역 평균 밝기(0~255)가 이 값 미만이면 low_light
+  glare:
+    saturated_fraction_above: 0.04    # 값 250 이상 픽셀 비율이 이 값을 넘으면 glare
+
+method: rule_saliency       # 영상 처리 방법 하나: 다중 크기 중심-주변 대비 (OpenCV 적분 영상)
+detector:
+  window_sizes: [[64, 64], [96, 96], [128, 128], [160, 128], [128, 160], [96, 64], [64, 96]]
+  stride: 8
+  ring: 0.35                # 둘레 띠 너비 = 창 짧은 변의 35%
+  texture_weight: 0.5
+  contrast_weight: 0.3
+  saturation_level: 250
+  max_saturated_in_window: 0.3
+  min_score: 0.3
+  nms_iou: 0.3
+  max_candidates: 5
+  score_offset: 0.6         # 점수 -> 신뢰도: 1 - exp(-(s - offset) / scale)
+  score_scale: 1.0

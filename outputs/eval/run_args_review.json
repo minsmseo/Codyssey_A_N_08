@@ -1,0 +1,50 @@
+{
+  "command": "python -m weld_review --config configs/eval.yaml --output outputs/eval",
+  "config": "configs/eval.yaml",
+  "inputs": [
+    "configs/eval.yaml",
+    "outputs/eval/review_queue.csv",
+    "outputs/eval/first_decisions.csv",
+    "data/weld/eval/metadata.csv",
+    "data/weld/labels/review_outcomes_eval.csv",
+    "data/weld/eval/images/eval_0007_r2.png",
+    "data/weld/eval/images/eval_0008_r2.png",
+    "data/weld/eval/images/eval_0009_r2.png",
+    "data/weld/eval/images/eval_0010_r2.png",
+    "data/weld/eval/images/eval_0011_r2.png",
+    "data/weld/eval/images/eval_0025_r2.png",
+    "data/weld/eval/images/eval_0028_r2.png",
+    "data/weld/eval/images/eval_0032_r2.png",
+    "data/weld/eval/images/eval_0034_r2.png",
+    "data/weld/eval/images/eval_0035_r2.png",
+    "data/weld/eval/images/eval_0037_r2.png",
+    "data/weld/eval/images/eval_0038_r2.png",
+    "data/weld/eval/images/eval_0039_r2.png",
+    "data/weld/eval/images/eval_0041_r2.png",
+    "data/weld/eval/images/eval_0042_r2.png",
+    "data/weld/eval/images/eval_0047_r2.png",
+    "data/weld/eval/images/eval_0048_r2.png",
+    "data/weld/eval/images/eval_0049_r2.png",
+    "data/weld/eval/images/eval_0051_r2.png",
+    "data/weld/eval/images/eval_0052_r2.png",
+    "data/weld/eval/images/eval_0053_r2.png",
+    "data/weld/eval/images/eval_0061_r2.png",
+    "data/weld/eval/images/eval_0062_r2.png",
+    "data/weld/eval/images/eval_0064_r2.png",
+    "data/weld/eval/images/eval_0067_r2.png",
+    "data/weld/eval/images/eval_0072_r2.png",
+    "data/weld/eval/images/eval_0073_r2.png",
+    "data/weld/eval/images/eval_0074_r2.png",
+    "data/weld/eval/images/eval_0077_r2.png",
+    "data/weld/eval/images/eval_0078_r2.png"
+  ],
+  "outputs": [
+    "outputs/eval/final_decisions.csv",
+    "outputs/eval/decision_history.csv",
+    "outputs/eval/run_args_review.json"
+  ],
+  "queue_sha256": {
+    "review_queue.csv": "d8ed45cdc308ad81b2cf752b10da8c317be7a37b73da5ba2e4c49708cc8b4437",
+    "first_decisions.csv": "f7d2069687f54496904b3a8bbbec5cdae458ed28fac071084d22a414782500c2"
+  }
+}

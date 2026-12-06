@@ -1,0 +1,29 @@
+split: peer_challenge
+thresholds: configs/thresholds.yaml
+data_config: configs/weld_data.yaml
+reviewer: mock_annotation_review
+paths:
+  input: data/weld/peer_challenge
+  metadata: data/weld/peer_challenge/metadata.csv
+  detections: outputs/challenge_seed/detections.jsonl
+  first_decisions: outputs/challenge_seed/first_decisions.csv
+  review_queue: outputs/challenge_seed/review_queue.csv
+  final_decisions: outputs/challenge_seed/final_decisions.csv
+  annotations: data/weld/labels/annotations_peer_challenge.json
+  review_outcomes: data/weld/labels/review_outcomes_peer_challenge.csv
+costs:
+  missed_defect: 100
+  false_reject: 15
+  reinspection: 4
+baseline_threshold: 0.5
+gates:
+  defect_detection:
+    min: 14
+  defect_detection_by_condition:
+    min: 2
+  normal_final_reject:
+    max: 24
+  reinspections:
+    max: 50
+  total_cost:
+    max: 900

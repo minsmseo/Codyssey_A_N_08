@@ -1,0 +1,4 @@
+weld_id,ai_final,inspector_label,annotation_label,disagreement_type,evidence_image,trusted_source
+dev_w0015,불합격,,합격,false_reject_dark,outputs/reconcile/evidence_after/dev_w0015.png,annotation
+dev_w0020,불합격,,합격,false_reject_dark,outputs/reconcile/evidence_after/dev_w0020.png,undecided
+dev_w0021,불합격,,합격,false_reject_dark,outputs/reconcile/evidence_after/dev_w0021.png,undecided

@@ -1,0 +1,19 @@
+{
+  "command": "python -m weld_eval --config configs/reconcile.yaml --output outputs/reconcile",
+  "config": "outputs/reconcile/dev_rejudge/config.yaml",
+  "inputs": [
+    "outputs/reconcile/dev_rejudge/config.yaml",
+    "configs/thresholds_v2.yaml",
+    "outputs/reconcile/dev_rejudge/final_decisions.csv",
+    "outputs/reconcile/dev_rejudge/detections.jsonl",
+    "data/weld/dev/metadata.csv",
+    "data/weld/labels/annotations_dev.json"
+  ],
+  "outputs": [
+    "outputs/reconcile/dev_rejudge/eval_run.json",
+    "outputs/reconcile/dev_rejudge/cost_summary.json",
+    "outputs/reconcile/dev_rejudge/baseline_cost_summary.json",
+    "outputs/reconcile/dev_rejudge/eval_metrics.json",
+    "outputs/reconcile/dev_rejudge/run_args_eval.json"
+  ]
+}

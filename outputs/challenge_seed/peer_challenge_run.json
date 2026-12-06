@@ -1,0 +1,93 @@
+{
+  "challenge_type": "seed",
+  "challenge_value": "20260901",
+  "base_config_hash": "6a3486df54de1e522e12e51b363f876ffd49e2e117d9cf719f829708620b3eab",
+  "challenge_config_hash": "49b392227b494c8acb177622efb6e5314bcdb953385b10c1e3610e47b039991d",
+  "code_commit_before": "48ba0c4709cc43ab07667a04bc0a9b70155b626b",
+  "code_commit_after": "48ba0c4709cc43ab07667a04bc0a9b70155b626b",
+  "code_changed": false,
+  "inspection_labels_exposed": false,
+  "base_gate_results": [
+    {
+      "name": "defect_detection",
+      "count": 27,
+      "value": 27,
+      "threshold": 14,
+      "passed": true
+    },
+    {
+      "name": "defect_detection_by_condition",
+      "count": 8,
+      "value": 8,
+      "threshold": 2,
+      "passed": true
+    },
+    {
+      "name": "normal_final_reject",
+      "count": 6,
+      "value": 6,
+      "threshold": 24,
+      "passed": true
+    },
+    {
+      "name": "reinspections",
+      "count": 43,
+      "value": 43,
+      "threshold": 50,
+      "passed": true
+    },
+    {
+      "name": "total_cost",
+      "count": 51,
+      "value": 462,
+      "threshold": 900,
+      "passed": true
+    }
+  ],
+  "challenge_gate_results": [
+    {
+      "name": "defect_detection",
+      "count": 26,
+      "value": 26,
+      "threshold": 14,
+      "passed": true
+    },
+    {
+      "name": "defect_detection_by_condition",
+      "count": 8,
+      "value": 8,
+      "threshold": 2,
+      "passed": true
+    },
+    {
+      "name": "normal_final_reject",
+      "count": 8,
+      "value": 8,
+      "threshold": 24,
+      "passed": true
+    },
+    {
+      "name": "reinspections",
+      "count": 44,
+      "value": 44,
+      "threshold": 50,
+      "passed": true
+    },
+    {
+      "name": "total_cost",
+      "count": 54,
+      "value": 496,
+      "threshold": 900,
+      "passed": true
+    }
+  ],
+  "gate_deltas": {
+    "defect_detection": -1,
+    "defect_detection_by_condition": 0,
+    "normal_final_reject": 2,
+    "reinspections": 1,
+    "total_cost": 34
+  },
+  "base_passed": true,
+  "challenge_passed": true
+}

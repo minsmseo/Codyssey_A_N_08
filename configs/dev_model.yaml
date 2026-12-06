@@ -1,0 +1,25 @@
+# 보너스 5: dev 분할을 검출 모델로 검사 / 검토 / 평가하는 설정 (필수 과제 결과 outputs/dev 와 분리)
+split: dev
+thresholds: configs/thresholds_model.yaml   # 보너스 5: 미세조정한 검출 모델용 판정 설정
+data_config: configs/weld_data.yaml
+reviewer: mock_annotation_review
+paths:
+  input: data/weld/dev
+  metadata: data/weld/dev/metadata.csv
+  detections: outputs/model_dev/detections.jsonl
+  first_decisions: outputs/model_dev/first_decisions.csv
+  review_queue: outputs/model_dev/review_queue.csv
+  final_decisions: outputs/model_dev/final_decisions.csv
+  annotations: data/weld/labels/annotations_dev.json
+  review_outcomes: data/weld/labels/review_outcomes_dev.csv
+costs:                                   # weld_spec.md 6절 상대 비용
+  missed_defect: 100
+  false_reject: 15
+  reinspection: 4
+baseline_threshold: 0.5
+gates:
+  defect_detection: {min: 16}
+  defect_detection_by_condition: {min: 3}
+  normal_final_reject: {max: 18}
+  reinspections: {max: 44}
+  total_cost: {max: 840}

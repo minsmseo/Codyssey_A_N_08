@@ -1,0 +1,13 @@
+split,weld_id,image_path,condition,mean_brightness,saturated_fraction,max_confidence,first_decision,final_decision,kind,box_w,box_h,box_aspect,box_area_share,best_iou_any_candidate
+dev,dev_w0008,data/weld/dev/images/dev_0008_r1.png,glare,137.9,0.0424,0.6235,재검,불합격,missed_detection,182,186,0.98,0.517,0.12
+dev,dev_w0018,data/weld/dev/images/dev_0018_r1.png,glare,133.2,0.0527,0.5725,재검,불합격,missed_detection,38,38,1.0,0.022,0.0
+dev,dev_w0032,data/weld/dev/images/dev_0032_r1.png,glare,142.7,0.0825,0.4817,재검,불합격,missed_detection,75,71,1.06,0.081,0.39
+dev,dev_w0020,data/weld/dev/images/dev_0020_r1.png,low_light,104.7,0.0,0.8614,불합격,불합격,false_alarm,64,96,0.67,0.094,
+dev,dev_w0015,data/weld/dev/images/dev_0015_r1.png,low_light,94.5,0.0,0.8355,불합격,불합격,false_alarm,96,96,1.0,0.141,
+dev,dev_w0021,data/weld/dev/images/dev_0021_r1.png,glare,99.0,0.0129,0.7599,불합격,불합격,false_alarm,96,64,1.5,0.094,
+eval,eval_w0005,data/weld/eval/images/eval_0005_r1.png,standard,164.0,0.0591,0.5253,재검,불합격,missed_detection,56,56,1.0,0.048,0.44
+eval,eval_w0030,data/weld/eval/images/eval_0030_r1.png,standard,133.9,0.1,0.4762,재검,불합격,missed_detection,143,104,1.38,0.227,0.28
+eval,eval_w0031,data/weld/eval/images/eval_0031_r1.png,standard,129.9,0.0045,0.4822,자동 합격,합격,missed_detection,142,188,0.76,0.407,0.23
+eval,eval_w0022,data/weld/eval/images/eval_0022_r1.png,glare,116.9,0.0222,0.8071,불합격,불합격,false_alarm,64,96,0.67,0.094,
+eval,eval_w0026,data/weld/eval/images/eval_0026_r1.png,standard,126.8,0.0056,0.8004,불합격,불합격,false_alarm,64,64,1.0,0.062,
+eval,eval_w0057,data/weld/eval/images/eval_0057_r1.png,low_light,90.6,0.0,0.7834,불합격,불합격,false_alarm,64,64,1.0,0.062,

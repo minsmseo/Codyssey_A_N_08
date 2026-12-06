@@ -1,10 +1,15 @@
 # 불일치 수집과 개정 재판정 설정
+mode: individual          # 개인 진행: 검사자 육안 판정과 inspector_labels.csv 는 생략
 dev_config: configs/dev.yaml
 eval_config: configs/eval.yaml
 sample:
-  size: 36          # dev 1차 검사 구역에서 뽑는 검사자 표본 (30개 이상)
-  seed: 20260824
-  min_review: 12    # 재검 구역 최소 수 (나머지는 자동 판정 구역)
+  size: 78                # dev 1차 검사 구역 표본 (30개 이상). 사람이 판정할 일이 없어 dev 전체를 쓴다
+  seed: 20260824          # 표본을 줄일 때 쓰는 순서 seed (weld_id 해시 순)
+  min_review: 12          # 재검 구역 최소 수 (나머지는 자동 판정 구역)
+types:                    # 불일치 유형을 나누는 1차 이미지 지표
+  dark_mean_below: 110.0              # dev standard 구역의 가장 어두운 평균 밝기(110.9)보다 어두움
+  bright_spot_fraction_above: 0.01    # 값 250 이상 픽셀이 1% 를 넘음
+revised_thresholds: configs/thresholds_v2.yaml   # 개정한 판정 설정 (원본 thresholds.yaml 은 그대로 둠)
+figures_dir: docs/figures
 paths:
-  inspector_labels: outputs/reconcile/inspector_labels.csv
-  eval_metrics: outputs/eval/eval_metrics.json
+  eval_metrics: outputs/eval/eval_metrics.json   # 처음 평가한 eval 결과 (rejudge_summary 의 before)

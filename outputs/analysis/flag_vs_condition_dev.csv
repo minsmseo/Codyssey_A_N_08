@@ -1,0 +1,4 @@
+condition,(none),glare,low_light
+standard,24,2,0
+low_light,23,0,3
+glare,14,12,0

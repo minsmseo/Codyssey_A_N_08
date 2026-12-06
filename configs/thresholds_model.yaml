@@ -1,0 +1,13 @@
+# 보너스 5: 미세조정한 검출 모델의 판정 설정. 판정 구조는 필수 과제와 같다.
+# (품질 플래그 -> 재검 / conf < pass -> 자동 합격 / pass <= conf < fail -> 재검 / conf >= fail -> 불합격)
+version: model-v1                 # dev 로만 정함 (tools/tune_thresholds.py --thresholds configs/thresholds_model.yaml)
+pass_threshold: 0.04
+fail_threshold: 0.42
+quality:
+  low_light:
+    mean_below: 70.0
+  glare:
+    saturated_fraction_above: 0.1
+method: fasterrcnn_mobilenet      # torchvision fasterrcnn_mobilenet_v3_large_fpn (COCO 사전학습) 미세조정
+model_path: models/weld_frcnn.pt
+model_min_score: 0.02             # 모델 후보의 최소 점수

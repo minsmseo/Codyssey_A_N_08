@@ -1,250 +1,243 @@
-"""Reconcile AI final decisions, inspector labels and annotations; track criteria revisions.
+"""Collect disagreements between the AI final decision and the annotation, record the criteria
+revision and re-judge with the revised decision config.
 
-python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile --make-sample
-python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile --label --inspector NAME
-python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile            # disagreements
-python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile --record-revision ...
-python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile --rejudge  # after revision
+python -m weld_reconcile --config configs/reconcile.yaml --output outputs/reconcile
+
+Individual mode (configs/reconcile.yaml `mode: individual`): the inspector's visual labelling
+and inspector_labels.csv are omitted, so `inspector_label` stays empty and a disagreement is
+"AI final decision != annotation label".
+
+One run does, in order:
+  1. fix the sample of dev first-inspection zones (sample.csv, same sample after a revision)
+  2. disagreements.csv + one evidence image per case (AI candidates and annotation boxes)
+  3. trusted_source_decisions.csv - the per-case trusted source and reason, edited by a person
+  4. if a revised decision config is named: append the revision to criteria_revisions.csv,
+     re-judge dev and re-measure eval once with it (outputs under the output folder only),
+     and write disagreements_after.csv and rejudge_summary.json
+configs/thresholds.yaml, configs/eval.yaml and outputs/eval/ are never modified.
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
-import os
 from collections import Counter
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+import cv2
 
-from weld_common import (FAIL, PASS, REPO_ROOT, REVIEW, git_commit, load_yaml, posix, read_csv,
-                         read_json, read_jsonl, sha256_file, utc_now, write_csv, write_json)
+from weld_common import (FAIL, PASS, REPO_ROOT, REVIEW, append_csv, git_commit, load_yaml, posix,
+                         read_bgr, read_csv, read_gray, read_json, read_jsonl, sha256_file,
+                         utc_now, write_csv, write_json, write_png)
 from weld_eval.metrics import cost_summary, load_truth
+from weld_inspection.quality import quality_stats
 
 SAMPLE_COLS = ["weld_id", "image_path", "stratum"]
-LABEL_COLS = ["weld_id", "inspector_label", "inspector", "labeled_at"]
 DIS_COLS = ["weld_id", "ai_final", "inspector_label", "annotation_label", "disagreement_type",
             "evidence_image", "trusted_source"]
 REV_COLS = ["version", "changed_at", "target_type", "change", "reason", "inspector_feedback",
             "feedback_applied", "code_commit"]
-DECISION_COLS = ["weld_id", "trusted_source", "reason"]
+DECISION_COLS = ["weld_id", "disagreement_type", "trusted_source", "reason"]
+TRUSTED = ("ai", "inspector", "annotation", "undecided")
 
-# 불일치 유형 체계: 누가 혼자 다른지 x 어느 방향으로 다른지
+# 불일치 유형 체계 (개인 진행): 어긋난 방향 x 1차 이미지의 상태(자체 지표)
 TYPES = {
-    "ai_missed_defect": "AI 만 합격 (검사자와 어노테이션은 불합격)",
-    "ai_false_reject": "AI 만 불합격 (검사자와 어노테이션은 합격)",
-    "ai_pending": "AI 가 검토 대기로 남김",
-    "inspector_missed_defect": "검사자만 합격 (AI 와 어노테이션은 불합격)",
-    "inspector_over_reject": "검사자만 불합격 (AI 와 어노테이션은 합격)",
-    "annotation_possibly_missing": "어노테이션만 합격 (AI 와 검사자는 불합격) - 라벨 누락 가능성",
-    "annotation_not_visible": "어노테이션만 불합격 (AI 와 검사자는 합격) - 사진에서 결함이 안 보임",
+    "miss_auto_pass": "어노테이션은 결함인데 AI 가 자동 합격시킴",
+    "false_reject_dark": "어노테이션은 정상인데 AI 가 자동 불합격시킴 - 품질 플래그는 없지만 어두운 구역",
+    "false_reject_bright_spot": "어노테이션은 정상인데 AI 가 자동 불합격시킴 - 품질 플래그는 없지만 포화 픽셀이 있는 구역",
+    "false_reject_clear": "어노테이션은 정상인데 AI 가 자동 불합격시킴 - 밝기와 포화 모두 정상인 구역",
+    "pending_review": "AI 최종 판정이 검토 대기로 남음",
 }
-# 기본 신뢰 출처 (사람이 trusted_source_decisions.csv 로 사례마다 고쳐 쓴다)
-DEFAULT_TRUST = {"ai_missed_defect": "annotation", "ai_false_reject": "annotation",
-                 "ai_pending": "inspector", "inspector_missed_defect": "annotation",
-                 "inspector_over_reject": "undecided", "annotation_possibly_missing": "undecided",
-                 "annotation_not_visible": "undecided"}
 
 
-def classify(ai: str, insp: str, ann: str) -> str | None:
-    if ai == insp == ann:
+def classify(ai: str, ann: str, stats: dict, tc: dict) -> str | None:
+    if ai == ann:
         return None
     if ai not in (PASS, FAIL):
-        return "ai_pending"
-    if insp == ann:
-        return "ai_missed_defect" if ai == PASS else "ai_false_reject"
-    if ai == ann:
-        return "inspector_missed_defect" if insp == PASS else "inspector_over_reject"
-    return "annotation_possibly_missing" if ann == PASS else "annotation_not_visible"
+        return "pending_review"
+    if ai == PASS:
+        return "miss_auto_pass"
+    if stats["mean"] < tc["dark_mean_below"]:
+        return "false_reject_dark"
+    if stats["saturated_fraction"] > tc["bright_spot_fraction_above"]:
+        return "false_reject_bright_spot"
+    return "false_reject_clear"
 
 
-class Ctx:
-    def __init__(self, config_path, output):
-        self.cfg = load_yaml(config_path)
-        self.out = Path(output)
-        self.out.mkdir(parents=True, exist_ok=True)
-        self.dev = load_yaml(REPO_ROOT / self.cfg["dev_config"])
-        p = self.dev["paths"]
-        self.meta = [r for r in read_csv(REPO_ROOT / p["metadata"])
-                     if str(r["inspection_round"]) == "1"]
-        self.sample_path = self.out / "inspector_sample.csv"
-        self.labels_path = REPO_ROOT / self.cfg["paths"]["inspector_labels"]
+class Stage:
+    """One judged state of dev: the config it was run with and where its outputs are."""
 
-    def finals(self):
-        return read_csv(REPO_ROOT / self.dev["paths"]["final_decisions"])
-
-    def truth(self):
-        p = self.dev["paths"]
-        return load_truth(read_json(REPO_ROOT / p["annotations"]), read_csv(REPO_ROOT / p["metadata"]))
+    def __init__(self, cfg: dict):
+        self.cfg = cfg
+        p = cfg["paths"]
+        self.meta = read_csv(REPO_ROOT / p["metadata"])
+        self.finals = read_csv(REPO_ROOT / p["final_decisions"])
+        self.truth = load_truth(read_json(REPO_ROOT / p["annotations"]), self.meta)
+        self.records = {r["item_id"]: r for r in read_jsonl(REPO_ROOT / p["detections"])}
+        self.th = load_yaml(REPO_ROOT / cfg["thresholds"])
 
 
-def make_sample(ctx: Ctx) -> None:
-    """Fixed sample of dev first-inspection zones; keeps both review and auto-decided zones."""
-    if ctx.sample_path.exists():
-        print(f"[Pass] sample already fixed: {posix(ctx.sample_path)} (개정 뒤에도 같은 표본 사용)")
-        return
-    sc = ctx.cfg["sample"]
-    first = {f["weld_id"]: f["first_decision"] for f in ctx.finals()}
-
-    def key(r):
-        return hashlib.sha256(f"{sc['seed']}:{r['weld_id']}".encode()).hexdigest()
-
-    rows = sorted(ctx.meta, key=key)
+def make_sample(rc: dict, stage: Stage, path: Path) -> list[dict]:
+    """Seeded sample of dev first-inspection zones holding both 재검 and auto-decided zones."""
+    if path.exists():
+        return read_csv(path)
+    sc = rc["sample"]
+    first = {f["weld_id"]: f["first_decision"] for f in stage.finals}
+    rows = [r for r in stage.meta if str(r["inspection_round"]) == "1"]
+    rows.sort(key=lambda r: hashlib.sha256(f"{sc['seed']}:{r['weld_id']}".encode()).hexdigest())
     review = [r for r in rows if first.get(r["weld_id"]) == REVIEW]
     auto = [r for r in rows if first.get(r["weld_id"]) != REVIEW]
-    n_review = min(len(review), max(sc["min_review"], sc["size"] * len(review) // max(len(rows), 1)))
-    picked = review[:n_review] + auto[:sc["size"] - n_review]
-    picked.sort(key=lambda r: r["weld_id"])
-    write_csv(ctx.sample_path, SAMPLE_COLS,
-              [{"weld_id": r["weld_id"], "image_path": r["image_path"],
-                "stratum": "review" if first.get(r["weld_id"]) == REVIEW else "auto"} for r in picked])
-    print(f"[Pass] sample: {len(picked)}구역 (재검 {n_review}, 자동 판정 {len(picked) - n_review}) "
-          f"-> {posix(ctx.sample_path)}")
+    size = min(int(sc["size"]), len(rows))
+    n_review = min(len(review), max(int(sc["min_review"]), size * len(review) // max(len(rows), 1)))
+    picked = sorted(review[:n_review] + auto[:size - n_review], key=lambda r: r["weld_id"])
+    if len(picked) < 30:
+        raise SystemExit(f"[Fail] 표본은 30개 이상이어야 함: {len(picked)}")
+    out = [{"weld_id": r["weld_id"], "image_path": r["image_path"],
+            "stratum": "review" if first.get(r["weld_id"]) == REVIEW else "auto"} for r in picked]
+    write_csv(path, SAMPLE_COLS, out)
+    return out
 
 
-def label(ctx: Ctx, inspector: str) -> None:
-    """Interactive labelling: the inspector sees only the image, not the AI result or annotation."""
-    sample = read_csv(ctx.sample_path)
-    done = {r["weld_id"]: r for r in read_csv(ctx.labels_path)} if ctx.labels_path.exists() else {}
-    for i, s in enumerate(sample, 1):
-        if s["weld_id"] in done:
-            continue
-        img = REPO_ROOT / s["image_path"]
-        try:
-            os.startfile(img)  # Windows: default image viewer
-        except Exception:
-            pass
-        ans = ""
-        while ans not in ("p", "f", "q"):
-            ans = input(f"[{i}/{len(sample)}] {s['weld_id']} {s['image_path']} - 합격 p / 불합격 f / 중단 q: ").strip().lower()
-        if ans == "q":
-            break
-        done[s["weld_id"]] = {"weld_id": s["weld_id"], "inspector_label": PASS if ans == "p" else FAIL,
-                              "inspector": inspector, "labeled_at": utc_now()}
-        write_csv(ctx.labels_path, LABEL_COLS, [done[k] for k in sorted(done)])
-    print(f"[Pass] inspector labels: {len(done)}/{len(sample)} -> {posix(ctx.labels_path)}")
-
-
-def evidence(ctx: Ctx, weld_id: str, image_path: str, rec: dict, boxes: list) -> str:
+def draw_evidence(image_path: str, rec: dict | None, boxes: list, th: dict, dest: Path) -> None:
     """AI candidates (red, with confidence) and annotation boxes (green) on one image."""
-    with Image.open(REPO_ROOT / image_path) as im:
-        im = im.convert("RGB").resize((512, 512), Image.NEAREST)
-    d = ImageDraw.Draw(im)
+    gray = read_gray(REPO_ROOT / image_path)
+    im = cv2.cvtColor(cv2.resize(gray, None, fx=2, fy=2, interpolation=cv2.INTER_NEAREST),
+                      cv2.COLOR_GRAY2BGR)
     for b in boxes:
-        d.rectangle([v * 2 for v in b], outline=(0, 220, 0), width=2)
+        x0, y0, x1, y1 = [int(round(v * 2)) for v in b]
+        cv2.rectangle(im, (x0, y0), (x1, y1), (0, 220, 0), 2)
     for det in (rec or {}).get("detections", []):
-        x0, y0, x1, y1 = [v * 2 for v in det["bbox"]]
-        d.rectangle([x0, y0, x1, y1], outline=(255, 40, 40), width=2)
-        d.text((x0 + 3, y0 + 3), f"{det['category']} {det['confidence']:.2f}", fill=(255, 255, 0))
-    d.text((4, 496), "red=AI candidate  green=annotation", fill=(255, 255, 255))
-    path = ctx.out / "evidence" / f"{weld_id}.png"
-    path.parent.mkdir(parents=True, exist_ok=True)
-    im.save(path)
-    return posix(path)
+        x0, y0, x1, y1 = [int(v * 2) for v in det["bbox"]]
+        cv2.rectangle(im, (x0, y0), (x1, y1), (40, 40, 255), 2)
+        cv2.putText(im, f"{det['category']} {det['confidence']:.2f}", (x0 + 3, y0 + 14),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.42, (0, 255, 255), 1, cv2.LINE_AA)
+    cv2.putText(im, f"red=AI candidate green=annotation pass={th['pass_threshold']} "
+                    f"fail={th['fail_threshold']}", (4, 506), cv2.FONT_HERSHEY_SIMPLEX, 0.4,
+                (255, 255, 255), 1, cv2.LINE_AA)
+    write_png(dest, im)
 
 
-def compute(ctx: Ctx, draw: bool = True) -> tuple[list[dict], dict]:
-    if not ctx.labels_path.exists():
-        raise SystemExit(f"[Fail] 검사자 판정 파일이 없음: {posix(ctx.labels_path)} "
-                         f"(--make-sample 다음 --label 로 만든다)")
-    labels = {r["weld_id"]: r["inspector_label"] for r in read_csv(ctx.labels_path)}
-    sample = read_csv(ctx.sample_path) if ctx.sample_path.exists() else \
-        [{"weld_id": w} for w in sorted(labels)]
-    missing = [s["weld_id"] for s in sample if s["weld_id"] not in labels]
-    if missing:
-        raise SystemExit(f"[Fail] 검사자 판정이 빠진 표본 {len(missing)}건: {missing[:5]}")
-    if len(sample) < 30:
-        raise SystemExit(f"[Fail] 검사자 표본은 30개 이상: {len(sample)}")
-    finals = {f["weld_id"]: f for f in ctx.finals()}
-    truth = ctx.truth()
-    recs = {r["item_id"]: r for r in read_jsonl(REPO_ROOT / ctx.dev["paths"]["detections"])}
-    img = {r["weld_id"]: r["image_path"] for r in ctx.meta}
-    dpath = ctx.out / "trusted_source_decisions.csv"
-    decided = {r["weld_id"]: r for r in read_csv(dpath)} if dpath.exists() else {}
+def disagreements(rc: dict, stage: Stage, sample: list[dict], ev_dir: Path, decided: dict):
+    finals = {f["weld_id"]: f for f in stage.finals}
+    img = {r["weld_id"]: r["image_path"] for r in stage.meta if str(r["inspection_round"]) == "1"}
     rows = []
     for s in sample:
         wid = s["weld_id"]
         ai = finals[wid]["final_decision"]
-        ann = FAIL if truth[wid] else PASS
-        kind = classify(ai, labels[wid], ann)
+        ann = FAIL if stage.truth[wid] else PASS
+        kind = classify(ai, ann, quality_stats(read_gray(REPO_ROOT / img[wid])), rc["types"])
         if kind is None:
             continue
-        trusted = decided.get(wid, {}).get("trusted_source") or DEFAULT_TRUST[kind]
-        ev = evidence(ctx, wid, img[wid], recs.get(wid), truth[wid]) if draw else \
-            posix(ctx.out / "evidence" / f"{wid}.png")
-        rows.append({"weld_id": wid, "ai_final": ai, "inspector_label": labels[wid],
-                     "annotation_label": ann, "disagreement_type": kind, "evidence_image": ev,
-                     "trusted_source": trusted})
-    # template for the per-case reasons the human fills in
-    current = {r["weld_id"]: {"weld_id": r["weld_id"], "trusted_source": r["trusted_source"],
-                              "reason": decided.get(r["weld_id"], {}).get("reason", "")} for r in rows}
-    # cases that stopped disagreeing after a revision keep their recorded reason
-    merged = {**{k: v for k, v in decided.items() if k not in current}, **current}
-    write_csv(dpath, DECISION_COLS, [merged[k] for k in sorted(merged)])
-    return rows, snapshot(ctx, rows)
+        dest = ev_dir / f"{wid}.png"
+        draw_evidence(img[wid], stage.records.get(wid), stage.truth[wid], stage.th, dest)
+        trusted = decided.get(wid, {}).get("trusted_source") or "undecided"
+        if trusted not in TRUSTED:
+            raise SystemExit(f"[Fail] trusted_source 값 오류 {wid}: {trusted}")
+        rows.append({"weld_id": wid, "ai_final": ai, "inspector_label": "",
+                     "annotation_label": ann, "disagreement_type": kind,
+                     "evidence_image": posix(dest), "trusted_source": trusted})
+    return rows
 
 
-def snapshot(ctx: Ctx, rows: list[dict]) -> dict:
-    cost = cost_summary(ctx.finals(), ctx.truth(), ctx.dev["costs"])
-    em = REPO_ROOT / ctx.cfg["paths"]["eval_metrics"]
-    gates = read_json(em)["gates"] if em.exists() else []
+def state(stage: Stage, rows: list[dict], gates: list) -> dict:
+    cost = cost_summary(stage.finals, stage.truth, stage.cfg["costs"])
     return {"disagreements": len(rows), "reinspections": cost["reinspections"],
             "total_cost": cost["total_cost"], "gate_results": gates,
-            "by_type": dict(sorted(Counter(r["disagreement_type"] for r in rows).items())),
-            "thresholds_sha256": sha256_file(REPO_ROOT / ctx.dev["thresholds"])}
+            "by_type": dict(sorted(Counter(r["disagreement_type"] for r in rows).items()))}
 
 
-def record_revision(ctx: Ctx, a) -> None:
-    path = ctx.out / "criteria_revisions.csv"
-    rows = read_csv(path) if path.exists() else []
-    if a.feedback_applied not in ("반영", "미반영"):
-        raise SystemExit("[Fail] --feedback-applied 는 반영 또는 미반영")
-    rows.append({"version": a.version, "changed_at": utc_now(), "target_type": a.target_type,
-                 "change": a.change, "reason": a.reason, "inspector_feedback": a.inspector_feedback,
-                 "feedback_applied": a.feedback_applied, "code_commit": git_commit()})
-    write_csv(path, REV_COLS, rows)
-    print(f"[Pass] revision {a.version} -> {posix(path)}")
+def rejudge(cfg_path: Path, thresholds: str, out: Path, once: bool) -> dict:
+    """Run inspection -> review -> eval with the revised decision config under `out`."""
+    from weld_eval.__main__ import _pipeline
+    cfg = load_yaml(cfg_path)
+    cfg["thresholds"] = thresholds
+    done = out / "eval_run.json"
+    derived = out / "config.yaml"
+    if once and done.exists() and derived.exists() and \
+            read_json(done).get("thresholds_sha256") == sha256_file(REPO_ROOT / thresholds):
+        print(f"[Pass] 이미 측정함 (같은 개정 설정으로 한 번만 측정): {posix(out)}")
+    else:
+        _pipeline(cfg, derived, out, derived)
+    return load_yaml(derived)
+
+
+def run(config_path, output) -> int:
+    rc = load_yaml(config_path)
+    out = Path(output).resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    if rc.get("mode") != "individual":
+        raise SystemExit("[Fail] 이 저장소는 개인 진행(mode: individual)만 구현함 - "
+                         "검사자 판정을 쓰려면 inspector_labels.csv 비교를 추가해야 함")
+
+    before = Stage(load_yaml(REPO_ROOT / rc["dev_config"]))
+    sample = make_sample(rc, before, out / "sample.csv")
+    n_rev = sum(s["stratum"] == "review" for s in sample)
+    print(f"[Pass] sample: {len(sample)}구역 (재검 {n_rev}, 자동 판정 {len(sample) - n_rev})")
+
+    dpath = out / "trusted_source_decisions.csv"
+    decided = {r["weld_id"]: r for r in read_csv(dpath)} if dpath.exists() else {}
+    rows = disagreements(rc, before, sample, out / "evidence", decided)
+    write_csv(out / "disagreements.csv", DIS_COLS, rows)
+    print(f"[Pass] disagreements: {len(rows)}건 "
+          f"{dict(Counter(r['disagreement_type'] for r in rows))} -> {posix(out / 'disagreements.csv')}")
+
+    # representative evidence image per type for the report
+    fig_dir = REPO_ROOT / rc["figures_dir"]
+    for kind in sorted({r["disagreement_type"] for r in rows}):
+        rep = next(r for r in rows if r["disagreement_type"] == kind)
+        write_png(fig_dir / f"disagreement_{kind}.png", read_bgr(REPO_ROOT / rep["evidence_image"]))
+        print(f"[Pass] 유형 대표 근거 이미지: {posix(fig_dir / f'disagreement_{kind}.png')} ({rep['weld_id']})")
+
+    eval_gates = read_json(REPO_ROOT / rc["paths"]["eval_metrics"])["gates"]
+    before_state = state(before, rows, eval_gates)
+
+    revised = rc.get("revised_thresholds")
+    after_rows = None
+    if revised and (REPO_ROOT / revised).exists():
+        th2 = load_yaml(REPO_ROOT / revised)
+        rev = th2["revision"]
+        rpath = out / "criteria_revisions.csv"
+        known = {r["version"] for r in read_csv(rpath)} if rpath.exists() else set()
+        if th2["version"] not in known:  # append-only: one row per revision
+            append_csv(rpath, REV_COLS, [{
+                "version": th2["version"], "changed_at": utc_now(), "target_type": rev["target_type"],
+                "change": rev["change"], "reason": rev["reason"], "inspector_feedback": "",
+                "feedback_applied": "", "code_commit": git_commit()}])
+            print(f"[Pass] revision {th2['version']} -> {posix(rpath)}")
+        dev2 = rejudge(REPO_ROOT / rc["dev_config"], revised, out / "dev_rejudge", once=False)
+        eval2 = rejudge(REPO_ROOT / rc["eval_config"], revised, out / "eval_rejudge", once=True)
+        after = Stage(dev2)
+        after_rows = disagreements(rc, after, sample, out / "evidence_after", decided)
+        write_csv(out / "disagreements_after.csv", DIS_COLS, after_rows)
+        after_gates = read_json(out / "eval_rejudge" / "eval_metrics.json")["gates"]
+        after_state = state(after, after_rows, after_gates)
+        write_json(out / "rejudge_summary.json", {"before": before_state, "after": after_state})
+        print(f"[Pass] rejudge {th2['version']}: 불일치 {before_state['disagreements']} -> "
+              f"{after_state['disagreements']} / dev 재검 {before_state['reinspections']} -> "
+              f"{after_state['reinspections']} / dev 총비용 {before_state['total_cost']} -> "
+              f"{after_state['total_cost']} / eval 게이트 통과 "
+              f"{all(g['passed'] for g in eval_gates)} -> {all(g['passed'] for g in after_gates)}")
+
+    # per-case trusted source and reason: written by a person, kept across runs
+    cases = {r["weld_id"]: r for r in (after_rows or [])}
+    cases.update({r["weld_id"]: r for r in rows})
+    merged = dict(decided)
+    for wid, r in cases.items():
+        merged[wid] = {"weld_id": wid, "disagreement_type": r["disagreement_type"],
+                       "trusted_source": decided.get(wid, {}).get("trusted_source", "undecided"),
+                       "reason": decided.get(wid, {}).get("reason", "")}
+    write_csv(dpath, DECISION_COLS, [merged[k] for k in sorted(merged)])
+    todo = [w for w in cases if not merged[w]["reason"]]
+    if todo:
+        print(f"[Info] 신뢰 출처와 이유를 적지 않은 사례 {len(todo)}건: {posix(dpath)} 를 채우고 다시 실행")
+    return 0
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", required=True)
     ap.add_argument("--output", required=True)
-    ap.add_argument("--make-sample", action="store_true")
-    ap.add_argument("--label", action="store_true")
-    ap.add_argument("--inspector", default="inspector")
-    ap.add_argument("--rejudge", action="store_true")
-    ap.add_argument("--record-revision", action="store_true")
-    for k in ("version", "target-type", "change", "reason", "inspector-feedback", "feedback-applied"):
-        ap.add_argument(f"--{k}", default="")
     a = ap.parse_args(argv)
-    ctx = Ctx(a.config, a.output)
-    if a.make_sample:
-        make_sample(ctx)
-        return 0
-    if a.label:
-        label(ctx, a.inspector)
-        return 0
-    if a.record_revision:
-        record_revision(ctx, a)
-        return 0
-    rows, snap = compute(ctx)
-    before_path = ctx.out / "before_snapshot.json"
-    if a.rejudge:
-        if not before_path.exists():
-            raise SystemExit("[Fail] 개정 전 실행 기록(before_snapshot.json)이 없음")
-        before = read_json(before_path)
-        write_csv(ctx.out / "disagreements_after.csv", DIS_COLS, rows)
-        keys = ("disagreements", "reinspections", "total_cost", "gate_results", "by_type")
-        write_json(ctx.out / "rejudge_summary.json",
-                   {"before": {k: before[k] for k in keys}, "after": {k: snap[k] for k in keys}})
-        print(f"[Pass] rejudge: 불일치 {before['disagreements']} -> {snap['disagreements']}, "
-              f"재검 {before['reinspections']} -> {snap['reinspections']}, "
-              f"총비용 {before['total_cost']} -> {snap['total_cost']}")
-        return 0
-    write_csv(ctx.out / "disagreements.csv", DIS_COLS, rows)
-    write_json(before_path, snap)
-    print(f"[Pass] disagreements: {len(rows)}건 {snap['by_type']} -> {posix(ctx.out / 'disagreements.csv')}")
-    return 0
+    return run(a.config, a.output)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,93 @@
+{
+  "challenge_type": "cost",
+  "challenge_value": "missed_defect=120,false_reject=20,reinspection=6",
+  "base_config_hash": "6a3486df54de1e522e12e51b363f876ffd49e2e117d9cf719f829708620b3eab",
+  "challenge_config_hash": "66520341067669ca3cd600155d31c3853447ababecfcb49fd3de23a43d4ac97c",
+  "code_commit_before": "48ba0c4709cc43ab07667a04bc0a9b70155b626b",
+  "code_commit_after": "48ba0c4709cc43ab07667a04bc0a9b70155b626b",
+  "code_changed": false,
+  "inspection_labels_exposed": false,
+  "base_gate_results": [
+    {
+      "name": "defect_detection",
+      "count": 27,
+      "value": 27,
+      "threshold": 14,
+      "passed": true
+    },
+    {
+      "name": "defect_detection_by_condition",
+      "count": 8,
+      "value": 8,
+      "threshold": 2,
+      "passed": true
+    },
+    {
+      "name": "normal_final_reject",
+      "count": 6,
+      "value": 6,
+      "threshold": 24,
+      "passed": true
+    },
+    {
+      "name": "reinspections",
+      "count": 43,
+      "value": 43,
+      "threshold": 50,
+      "passed": true
+    },
+    {
+      "name": "total_cost",
+      "count": 51,
+      "value": 462,
+      "threshold": 900,
+      "passed": true
+    }
+  ],
+  "challenge_gate_results": [
+    {
+      "name": "defect_detection",
+      "count": 27,
+      "value": 27,
+      "threshold": 14,
+      "passed": true
+    },
+    {
+      "name": "defect_detection_by_condition",
+      "count": 8,
+      "value": 8,
+      "threshold": 2,
+      "passed": true
+    },
+    {
+      "name": "normal_final_reject",
+      "count": 6,
+      "value": 6,
+      "threshold": 24,
+      "passed": true
+    },
+    {
+      "name": "reinspections",
+      "count": 43,
+      "value": 43,
+      "threshold": 50,
+      "passed": true
+    },
+    {
+      "name": "total_cost",
+      "count": 51,
+      "value": 618,
+      "threshold": 900,
+      "passed": true
+    }
+  ],
+  "gate_deltas": {
+    "defect_detection": 0,
+    "defect_detection_by_condition": 0,
+    "normal_final_reject": 0,
+    "reinspections": 0,
+    "total_cost": 156
+  },
+  "base_passed": true,
+  "challenge_passed": true
+}
