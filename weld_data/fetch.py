@@ -66,6 +66,22 @@ def plan(cfg: dict) -> list[dict]:
     return items
 
 
+def _get_range(url: str, tmp: Path, size: int) -> None:
+    """Download into tmp, resuming a partial file with an HTTP Range request when possible."""
+    have = tmp.stat().st_size if tmp.exists() else 0
+    if size and have >= size:
+        have = 0
+    headers = dict(UA, Accept="*/*")
+    if have:
+        headers["Range"] = f"bytes={have}-"
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=90) as r:
+        resumed = have and r.status == 206      # 200 = the server ignored Range: start over
+        with open(tmp, "ab" if resumed else "wb") as f:
+            while chunk := r.read(1 << 16):
+                f.write(chunk)
+
+
 def _download(item: dict, raw: Path) -> str:
     """Returns kept / downloaded / failed. The server sometimes answers 200 with a
     JSON error body instead of the file, so every file is checked against its SHA-256."""
@@ -77,13 +93,13 @@ def _download(item: dict, raw: Path) -> str:
     for attempt in range(4):
         time.sleep(attempt * 2)
         try:
-            tmp.write_bytes(_get(item["url"], tries=3))
-        except RuntimeError:
-            continue
+            _get_range(item["url"], tmp, item["size"])
+        except Exception:
+            continue  # a cut connection keeps the .part file for the Range resume
         if not item["sha256"] or sha256_file(tmp) == item["sha256"]:
             tmp.replace(dest)
             return "downloaded"
-        tmp.unlink()
+        tmp.unlink()  # wrong content (error body): never resume from it
     return "failed"
 
 
@@ -100,6 +116,10 @@ def main(argv=None) -> int:
     todo = items
     for rnd in range(1, 9):  # failed files are retried in later, slower rounds
         workers = max(1, int(cfg["fetch"].get("workers", 4)) // rnd)
+        if rnd > 1:  # download URLs expire after about five minutes: list the files again
+            fresh = {i["rel"]: i["url"] for i in plan(cfg)}
+            for i in todo:
+                i["url"] = fresh.get(i["rel"], i["url"])
         with ThreadPoolExecutor(max_workers=workers) as ex:
             results = list(ex.map(lambda i: _download(i, raw), todo))
         for res in results:

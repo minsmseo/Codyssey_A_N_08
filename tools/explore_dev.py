@@ -1,34 +1,58 @@
-"""Dev-only exploration: score separation, localisation hit rate and quality statistics."""
-import sys
-import numpy as np
+"""dev 탐색: 구역마다 촬영 품질 지표와 탐지 결과를 표로 만들어 품질 기준의 근거를 본다.
+
+PYTHONPATH=. python tools/explore_dev.py [--thresholds configs/thresholds.yaml]
+출력: outputs/analysis/dev_zone_table.csv 와 품질 지표 구간별 탐지 성공률 (dev 만 읽는다)
+"""
+import argparse
+
+import pandas as pd
+
 from weld_common import REPO_ROOT, load_yaml, read_csv, read_json
-from weld_eval.metrics import iou, load_truth
+from weld_eval.metrics import IOU_MATCH, iou, load_truth
 from weld_inspection.detector import build_detector, load_gray
 from weld_inspection.quality import quality_stats
 
-th = load_yaml(sys.argv[sys.argv.index("--thresholds") + 1] if "--thresholds" in sys.argv
-               else REPO_ROOT / "configs/thresholds.yaml")
-meta = read_csv(REPO_ROOT / "data/weld/dev/metadata.csv")
-truth = load_truth(read_json(REPO_ROOT / "data/weld/labels/annotations_dev.json"), meta)
-det = build_detector(th)
-rows = []
-for r in meta:
-    if r["inspection_round"] != "1":
-        continue
-    img = load_gray(REPO_ROOT / r["image_path"])
-    dets, score = det.detect(img, [])
-    gt = truth[r["weld_id"]]
-    hit = [max((iou(d["bbox"], g) for g in gt), default=0) >= 0.3 for d in dets]
-    rows.append((r["weld_id"], r["condition"], bool(gt), score, hit, quality_stats(img), dets))
-for cond in ("standard", "low_light", "glare", None):
-    sel = [x for x in rows if cond is None or x[1] == cond]
-    d = np.array([x[3] for x in sel if x[2]]); n = np.array([x[3] for x in sel if not x[2]])
-    auc = (d[:, None] > n[None, :]).mean() + 0.5 * (d[:, None] == n[None, :]).mean()
-    top1 = sum(bool(x[4]) and x[4][0] for x in sel if x[2]); anyhit = sum(any(x[4]) for x in sel if x[2])
-    print(f"{cond or 'all':9s} AUC={auc:.3f} top1hit={top1}/{len(d)} top5hit={anyhit}/{len(d)} "
-          f"def q25/50/75={np.percentile(d,[25,50,75]).round(2)} norm={np.percentile(n,[25,50,75]).round(2)}")
-if "-q" in sys.argv:
-    for cond in ("standard", "low_light", "glare"):
-        m = sorted(round(x[5]["mean"]) for x in rows if x[1] == cond)
-        s = sorted(round(x[5]["saturated_fraction"], 3) for x in rows if x[1] == cond)
-        print(cond, "mean", m[::3], "\n   sat", s[::3])
+
+def zone_table(split: str, th: dict) -> pd.DataFrame:
+    cfg = load_yaml(REPO_ROOT / f"configs/{split}.yaml")
+    meta = read_csv(REPO_ROOT / cfg["paths"]["metadata"])
+    truth = load_truth(read_json(REPO_ROOT / cfg["paths"]["annotations"]), meta)
+    det = build_detector(th)
+    rows = []
+    for r in meta:
+        if r["inspection_round"] != "1":
+            continue
+        img = load_gray(REPO_ROOT / r["image_path"])
+        dets, score = det.detect(img, [])
+        q = quality_stats(img)
+        gt = truth[r["weld_id"]]
+        hits = [d["confidence"] for d in dets[:5] if any(iou(d["bbox"], g) >= IOU_MATCH for g in gt)]
+        rows.append({"weld_id": r["weld_id"], "condition": r["condition"], "defect": bool(gt),
+                     "mean": round(q["mean"], 1), "saturated_fraction": round(q["saturated_fraction"], 4),
+                     "max_confidence": score, "best_matched_confidence": max(hits) if hits else 0.0,
+                     "located": bool(hits)})
+    return pd.DataFrame(rows)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--thresholds", default="configs/thresholds.yaml")
+    a = ap.parse_args()
+    df = zone_table("dev", load_yaml(REPO_ROOT / a.thresholds))
+    out = REPO_ROOT / "outputs/analysis/dev_zone_table.csv"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    df.to_csv(out, index=False, lineterminator="\n")
+    pd.set_option("display.width", 200)
+    print("== 조건별 품질 지표 ==")
+    print(df.groupby("condition")[["mean", "saturated_fraction"]].describe().round(3).T.to_string())
+    d = df[df.defect]
+    print("\n== 결함 구역: 평균 밝기 구간별 위치 일치 후보가 있는 비율 (후보 5개 안, IoU 0.3) ==")
+    d1 = d.assign(bin=pd.cut(d["mean"], [0, 60, 70, 80, 90, 100, 120, 256]))
+    print(d1.groupby("bin", observed=True)["located"].agg(["count", "sum", "mean"]).round(2).to_string())
+    print("\n== 결함 구역: 포화 픽셀 비율 구간별 위치 일치 후보가 있는 비율 ==")
+    d2 = d.assign(bin=pd.cut(d["saturated_fraction"], [-1, 0.005, 0.01, 0.02, 0.03, 0.05, 1]))
+    print(d2.groupby("bin", observed=True)["located"].agg(["count", "sum", "mean"]).round(2).to_string())
+    print("\n== 조건별 최대 신뢰도 (결함 / 정상) ==")
+    print(df.groupby(["condition", "defect"])["max_confidence"].describe().round(3).to_string())
+    print("\n== 조건별 결함 구역의 위치 일치 비율 ==")
+    print(d.groupby("condition")["located"].agg(["count", "sum", "mean"]).round(2).to_string())

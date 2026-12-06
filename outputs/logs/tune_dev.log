@@ -1,0 +1,11 @@
+feasible settings: 6481
+cost= 221 pass=0.52 fail=0.70 mean_below=0 sat_above=0.04 missed=0 false_rejects=3 reinspections=44 detected=25 worst_cond=4
+cost= 221 pass=0.52 fail=0.70 mean_below=0 sat_above=0.05 missed=0 false_rejects=3 reinspections=44 detected=25 worst_cond=4
+cost= 221 pass=0.54 fail=0.70 mean_below=0 sat_above=0.04 missed=0 false_rejects=3 reinspections=44 detected=25 worst_cond=4
+cost= 221 pass=0.54 fail=0.70 mean_below=0 sat_above=0.05 missed=0 false_rejects=3 reinspections=44 detected=25 worst_cond=4
+cost= 224 pass=0.52 fail=0.66 mean_below=70 sat_above=0.04 missed=0 false_rejects=4 reinspections=41 detected=25 worst_cond=4
+cost= 224 pass=0.52 fail=0.66 mean_below=70 sat_above=0.05 missed=0 false_rejects=4 reinspections=41 detected=25 worst_cond=4
+cost= 224 pass=0.54 fail=0.66 mean_below=70 sat_above=0.04 missed=0 false_rejects=4 reinspections=41 detected=25 worst_cond=4
+cost= 224 pass=0.54 fail=0.66 mean_below=70 sat_above=0.05 missed=0 false_rejects=4 reinspections=41 detected=25 worst_cond=4
+selected: pass=0.52 fail=0.66 mean_below=70 sat_above=0.04 cost=224 reinspections=41
+current thresholds.yaml: {'total_cost': 224, 'missed_defects': 0, 'false_rejects': 4, 'reinspections': 41} [('defect_detection', 25, True), ('defect_detection_by_condition', 4, True), ('normal_final_reject', 4, True), ('reinspections', 41, True), ('total_cost', 224, True)]

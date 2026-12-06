@@ -8,6 +8,7 @@
     "data/weld/dry_run/metadata.csv",
     "data/weld/labels/review_outcomes_dry_run.csv",
     "data/weld/dry_run/images/dry_run_0002_r2.png",
+    "data/weld/dry_run/images/dry_run_0006_r2.png",
     "data/weld/dry_run/images/dry_run_0008_r2.png"
   ],
   "outputs": [
@@ -16,7 +17,7 @@
     "outputs/dry_run/run_args_review.json"
   ],
   "queue_sha256": {
-    "review_queue.csv": "a1859ea872d7ff95179347dd32f6413ee008e89f86273d7e6be39ed28dcd91ad",
-    "first_decisions.csv": "8c59e1b65fdd255c1ff361e49c463b156f9be3bfd35077e0956de7d948b3b95b"
+    "review_queue.csv": "4325ac9c80ed52dcbd12a61b5d932ba5a476ce6eb91550daf1fdd7be0888d1b3",
+    "first_decisions.csv": "2a3b048a03921060dab21b94fb948f584b51784c9d6b93b121775fb02e480ed6"
   }
 }

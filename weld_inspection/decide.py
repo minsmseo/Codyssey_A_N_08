@@ -29,21 +29,23 @@ def condition_from_flags(flags) -> str:
 def first_decision(record: dict, th: dict) -> tuple[str, str, list[str]]:
     """-> (decision, decision_reason, review_reasons).
 
-    * confidence >= fail_threshold            -> 불합격 (also under poor image quality:
-      a defect that is visible despite the poor image is still a defect)
-    * poor image quality, otherwise            -> 재검 (never auto-pass what we could not see)
-    * pass_threshold <= confidence < fail      -> 재검 (낮은 신뢰도)
-    * confidence < pass_threshold, good image  -> 자동 합격
+    * poor image quality                        -> 재검, whatever the confidence is
+      (neither an auto pass nor an auto reject is trusted on an image we could not see well)
+    * good image, confidence >= fail_threshold  -> 불합격
+    * good image, pass <= confidence < fail     -> 재검 (낮은 신뢰도)
+    * good image, confidence < pass_threshold   -> 자동 합격
     """
     conf = max_confidence(record)
     p, f = float(th["pass_threshold"]), float(th["fail_threshold"])
+    if not 0.0 <= p < f <= 1.0:
+        raise SystemExit(f"[Fail] 0 <= pass_threshold < fail_threshold <= 1 이어야 함: {p} {f}")
     flags = [x for x in (record.get("quality_flags") or []) if x in FLAG_REASON]
-    if conf >= f:
-        return FAIL, "max_confidence>=fail_threshold", []
     reasons = []
     if p <= conf < f:
         reasons.append(REASON_LOW_CONF)
     reasons += [FLAG_REASON[x] for x in ("low_light", "glare") if x in flags]
-    if reasons:
+    if flags or reasons:
         return REVIEW, ";".join(reasons), reasons
+    if conf >= f:
+        return FAIL, "max_confidence>=fail_threshold", []
     return AUTO_PASS, "max_confidence<pass_threshold", []

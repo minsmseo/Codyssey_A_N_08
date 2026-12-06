@@ -1,6 +1,7 @@
 """Candidate detectors.
 
-rule_saliency (default): multi-scale centre/surround saliency on integral images.
+rule_saliency (the one image-processing method of the required part): multi-scale
+  centre/surround saliency on OpenCV integral images (cv2.integral).
   A weld defect in this data is a blob tens to ~150 px wide whose brightness or texture
   differs from the surface around it, so every window is scored by
       |mean_in - mean_ring| / sigma  +  w_tex * |std_in - std_ring| / sigma
@@ -13,19 +14,19 @@ A trained model (bonus 5) plugs in through build_detector when thresholds.yaml n
 """
 from __future__ import annotations
 
+import cv2
 import numpy as np
-from PIL import Image
+
+from weld_common import read_gray
 
 
 def load_gray(path) -> np.ndarray:
-    with Image.open(path) as im:
-        return np.asarray(im.convert("L"), dtype=np.uint8)
+    return read_gray(path)
 
 
 def _integral(a: np.ndarray) -> np.ndarray:
-    out = np.zeros((a.shape[0] + 1, a.shape[1] + 1), dtype=np.float64)
-    out[1:, 1:] = a.cumsum(0).cumsum(1)
-    return out
+    """Summed-area table with a leading zero row and column (cv2.integral)."""
+    return cv2.integral(a, sdepth=cv2.CV_64F)
 
 
 def _box_sum(ii, x0, y0, x1, y1):

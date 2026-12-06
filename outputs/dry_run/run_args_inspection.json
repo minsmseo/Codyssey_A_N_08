@@ -5,7 +5,6 @@
     "configs/thresholds.yaml",
     "configs/dry_run.yaml",
     "data/weld/dry_run/metadata.csv",
-    "models/weld_frcnn.pt",
     "data/weld/dry_run/images/dry_run_0001_r1.png",
     "data/weld/dry_run/images/dry_run_0002_r1.png",
     "data/weld/dry_run/images/dry_run_0003_r1.png",
@@ -17,6 +16,7 @@
   ],
   "outputs": [
     "outputs/dry_run/detections.jsonl",
+    "outputs/dry_run/retake_guidance.csv",
     "outputs/dry_run/first_decisions.csv",
     "outputs/dry_run/review_queue.csv",
     "outputs/dry_run/run_args_inspection.json"

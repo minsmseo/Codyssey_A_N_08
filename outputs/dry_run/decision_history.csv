@@ -1,12 +1,14 @@
 weld_id,seq,decision,actor,changed_at
-dry_run_w0001,1,불합격,system,2026-12-04T11:22:36.200035Z
-dry_run_w0002,1,재검,system,2026-12-04T11:22:36.200092Z
-dry_run_w0002,2,합격,mock_annotation_review,2026-12-04T11:22:36.250043Z
-dry_run_w0003,1,불합격,system,2026-12-04T11:22:36.250078Z
-dry_run_w0004,1,불합격,system,2026-12-04T11:22:36.250089Z
-dry_run_w0005,1,자동 합격,system,2026-12-04T11:22:36.250096Z
-dry_run_w0006,1,불합격,system,2026-12-04T11:22:36.250102Z
-dry_run_w0007,1,재검,system,2026-12-04T11:22:36.250107Z
-dry_run_w0007,2,합격,mock_annotation_review,2026-12-04T11:22:36.250116Z
-dry_run_w0008,1,재검,system,2026-12-04T11:22:36.250122Z
-dry_run_w0008,2,불합격,mock_annotation_review,2026-12-04T11:22:36.254626Z
+dry_run_w0001,1,재검,system,2026-12-06T07:54:03.478457Z
+dry_run_w0001,2,불합격,mock_annotation_review,2026-12-06T07:54:03.478505Z
+dry_run_w0002,1,재검,system,2026-12-06T07:54:03.478527Z
+dry_run_w0002,2,합격,mock_annotation_review,2026-12-06T07:54:03.669641Z
+dry_run_w0003,1,불합격,system,2026-12-06T07:54:03.669681Z
+dry_run_w0004,1,불합격,system,2026-12-06T07:54:03.669693Z
+dry_run_w0005,1,자동 합격,system,2026-12-06T07:54:03.669701Z
+dry_run_w0006,1,재검,system,2026-12-06T07:54:03.669708Z
+dry_run_w0006,2,불합격,mock_annotation_review,2026-12-06T07:54:03.671307Z
+dry_run_w0007,1,재검,system,2026-12-06T07:54:03.671333Z
+dry_run_w0007,2,합격,mock_annotation_review,2026-12-06T07:54:03.671342Z
+dry_run_w0008,1,재검,system,2026-12-06T07:54:03.671357Z
+dry_run_w0008,2,불합격,mock_annotation_review,2026-12-06T07:54:03.672902Z

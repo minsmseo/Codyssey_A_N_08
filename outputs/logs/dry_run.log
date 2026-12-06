@@ -1,0 +1,9 @@
+$ python -m weld_inspection --config configs/dry_run.yaml --input data/weld/dry_run --output outputs/dry_run
+[Pass] inspection: 8건 자동 합격=1 불합격=2 재검=5 -> outputs\dry_run
+exit code: 0
+$ python -m weld_review --config configs/dry_run.yaml --output outputs/dry_run
+[Pass] review: 재검 5건 -> 합격=3 불합격=5 검토 대기=0 -> outputs\dry_run
+exit code: 0
+$ python -m weld_eval --config configs/dry_run.yaml --output outputs/dry_run
+[Pass] eval dry_run: total_cost=35 missed=0 false_rejects=1 reinspections=5 (baseline@0.5: 30) -> outputs\dry_run
+exit code: 0

@@ -7,6 +7,7 @@ model:
   min_size: 320
 train:
   seed: 20260824
+  val_fraction: 0.15            # train 촬영본의 15% 를 검증 데이터로 떼어 둠 (촬영본 단위)
   epochs: 16
   batch_size: 4
   lr: 0.003

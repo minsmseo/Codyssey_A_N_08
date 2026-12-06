@@ -1,20 +1,21 @@
-# 판정 설정 파일 - dev 로 정하고, 불일치 사례가 쌓이면 개정한다 (criteria_revisions.csv)
-version: v4
+# 판정 설정 파일 (필수 과제, 규칙 기반 탐지). dev 로만 정한 값이며 eval 최초 평가에 쓴 값이다.
+# 개정본은 이 파일을 고치지 않고 별도 파일(configs/thresholds_v2.yaml)로 둔다.
+version: v1
 
-# 3단계 판정: conf >= fail -> 불합격 / pass <= conf < fail -> 재검 / conf < pass -> 자동 합격
-pass_threshold: 0.04
-fail_threshold: 0.60
+# 3단계 판정 (0 <= pass_threshold < fail_threshold <= 1)
+#   촬영 품질 플래그가 있으면 신뢰도와 관계없이 재검
+#   품질 정상: conf < pass -> 자동 합격 / pass <= conf < fail -> 재검 / conf >= fail -> 불합격
+pass_threshold: 0.52
+fail_threshold: 0.66
 
-# 촬영 품질 판정식 (나쁘면 자동 합격시키지 않고 재검으로 보냄)
+# 촬영 품질 판정식 (구역 이미지의 자체 지표만 사용)
 quality:
   low_light:
-    mean_below: 90.0                  # 구역 평균 밝기(0~255)가 이 값 미만
+    mean_below: 70.0                  # 구역 평균 밝기(0~255)가 이 값 미만이면 low_light
   glare:
-    saturated_fraction_above: 0.05    # 값 250 이상 픽셀 비율이 이 값 초과
+    saturated_fraction_above: 0.04    # 값 250 이상 픽셀 비율이 이 값을 넘으면 glare
 
-method: fasterrcnn_mobilenet      # rule_saliency 로 바꾸면 규칙 기반 탐지기 (configs/thresholds_rule.yaml 참고)
-model_path: models/weld_frcnn.pt
-model_min_score: 0.02             # 모델 후보의 최소 점수
+method: rule_saliency       # 영상 처리 방법 하나: 다중 크기 중심-주변 대비 (OpenCV 적분 영상)
 detector:
   window_sizes: [[64, 64], [96, 96], [128, 128], [160, 128], [128, 160], [96, 64], [64, 96]]
   stride: 8

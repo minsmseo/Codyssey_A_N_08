@@ -11,10 +11,8 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from PIL import Image
-
-from weld_common import (AUTO_PASS, FAIL, PASS, PENDING, REPO_ROOT, REVIEW, RunLog, load_yaml,
-                         read_csv, sha256_file, utc_now, write_csv)
+from weld_common import (AUTO_PASS, FAIL, PASS, PENDING, REPO_ROOT, REVIEW, RunLog, append_csv,
+                         load_yaml, read_csv, read_gray, sha256_file, utc_now, write_csv)
 
 FINAL_COLS = ["weld_id", "first_decision", "final_decision", "reviewer", "changed_at", "condition",
               "max_confidence"]
@@ -27,8 +25,7 @@ def _open_evidence(path: str, log: RunLog) -> bool:
         return False
     p = REPO_ROOT / path
     try:
-        with Image.open(p) as im:
-            im.load()
+        read_gray(p)
         log.read(p)
         return True
     except Exception:
@@ -53,19 +50,40 @@ def run(config_path, output, outcomes_path=None, no_outcomes=False, interactive=
     condition = {r["weld_id"]: r["condition"] for r in meta if str(r["inspection_round"]) == "1"}
 
     reviewer = cfg.get("reviewer", "mock_annotation_review")
+    queued = {q["weld_id"]: q for q in queue}
     outcomes = {}
     if not no_outcomes and not interactive:
         src = Path(outcomes_path) if outcomes_path else REPO_ROOT / paths["review_outcomes"]
-        if src.exists():
-            outcomes = {r["weld_id"]: r["final_label"] for r in read_csv(log.read(src))}
+        if src.exists():  # only the rows of zones that are in the review queue are used
+            outcomes = {r["weld_id"]: r["final_label"] for r in read_csv(log.read(src))
+                        if r["weld_id"] in queued}
 
-    queued = {q["weld_id"]: q for q in queue}
+    # decision_history.csv is append-only: rows are added when a decision is set or changes,
+    # earlier rows are never rewritten. A re-run with the same result adds nothing.
+    hist_path = out / "decision_history.csv"
+    past: dict[str, list[str]] = {}
+    if hist_path.exists():
+        for h in read_csv(hist_path):
+            past.setdefault(h["weld_id"], []).append(h["decision"])
     finals, history = [], []
+
+    def record(wid, chain):
+        """chain: [(decision, actor, changed_at)] - first decision, then the review result."""
+        old = past.setdefault(wid, [])
+        want = [c[0] for c in chain]
+        if old[-len(want):] == want:
+            return
+        if old and old[-1] == want[0]:
+            chain = chain[1:]  # e.g. 재검 was already recorded while the zone was 검토 대기
+        for decision, actor, when in chain:
+            old.append(decision)
+            history.append({"weld_id": wid, "seq": len(old), "decision": decision, "actor": actor,
+                            "changed_at": when})
+
     for f in first:
         wid, fd = f["weld_id"], f["first_decision"]
         now = utc_now()
-        history.append({"weld_id": wid, "seq": 1, "decision": fd, "actor": "system",
-                        "changed_at": now})
+        chain = [(fd, "system", now)]
         if fd == AUTO_PASS:
             final, actor = PASS, "system"
         elif fd == FAIL:
@@ -85,14 +103,14 @@ def run(config_path, output, outcomes_path=None, no_outcomes=False, interactive=
             else:
                 final, actor = (PASS if label == "normal" else FAIL), reviewer
                 now = utc_now()
-                history.append({"weld_id": wid, "seq": 2, "decision": final, "actor": actor,
-                                "changed_at": now})
+                chain.append((final, actor, now))
+        record(wid, chain)
         finals.append({"weld_id": wid, "first_decision": fd, "final_decision": final,
                        "reviewer": actor, "changed_at": now,
                        "condition": condition.get(wid, ""), "max_confidence": f["max_confidence"]})
 
     write_csv(log.wrote(out / "final_decisions.csv"), FINAL_COLS, finals)
-    write_csv(log.wrote(out / "decision_history.csv"), HIST_COLS, history)
+    append_csv(log.wrote(hist_path), HIST_COLS, history)
     log.save(out / "run_args_review.json", queue_sha256=queue_sha)
     n = {k: sum(x["final_decision"] == k for x in finals) for k in (PASS, FAIL, PENDING)}
     print(f"[Pass] review: 재검 {sum(x['first_decision'] == REVIEW for x in finals)}건 -> "

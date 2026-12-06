@@ -1,0 +1,4 @@
+weld_id,inspection_id,quality_flags,mean_brightness,saturated_fraction,cause,retake_guidance
+dry_run_w0001,dry_run_0001_r1,glare,164.7,0.0542,포화 픽셀 비율 0.054 > 기준 0.04,조명 각도를 바꾸거나 확산판·편광 필터로 정반사를 줄여 재촬영 (포화 픽셀 비율 0.04 이하)
+dry_run_w0002,dry_run_0002_r1,glare,169.5,0.0521,포화 픽셀 비율 0.052 > 기준 0.04,조명 각도를 바꾸거나 확산판·편광 필터로 정반사를 줄여 재촬영 (포화 픽셀 비율 0.04 이하)
+dry_run_w0007,dry_run_0007_r1,glare,147.5,0.0723,포화 픽셀 비율 0.072 > 기준 0.04,조명 각도를 바꾸거나 확산판·편광 필터로 정반사를 줄여 재촬영 (포화 픽셀 비율 0.04 이하)

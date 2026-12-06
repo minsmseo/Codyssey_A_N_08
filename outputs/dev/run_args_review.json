@@ -9,23 +9,34 @@
     "data/weld/labels/review_outcomes_dev.csv",
     "data/weld/dev/images/dev_0001_r2.png",
     "data/weld/dev/images/dev_0002_r2.png",
+    "data/weld/dev/images/dev_0004_r2.png",
+    "data/weld/dev/images/dev_0007_r2.png",
+    "data/weld/dev/images/dev_0008_r2.png",
+    "data/weld/dev/images/dev_0013_r2.png",
+    "data/weld/dev/images/dev_0014_r2.png",
     "data/weld/dev/images/dev_0017_r2.png",
     "data/weld/dev/images/dev_0018_r2.png",
     "data/weld/dev/images/dev_0024_r2.png",
     "data/weld/dev/images/dev_0025_r2.png",
     "data/weld/dev/images/dev_0030_r2.png",
+    "data/weld/dev/images/dev_0032_r2.png",
+    "data/weld/dev/images/dev_0033_r2.png",
     "data/weld/dev/images/dev_0035_r2.png",
+    "data/weld/dev/images/dev_0036_r2.png",
     "data/weld/dev/images/dev_0038_r2.png",
-    "data/weld/dev/images/dev_0042_r2.png",
-    "data/weld/dev/images/dev_0047_r2.png",
-    "data/weld/dev/images/dev_0053_r2.png",
+    "data/weld/dev/images/dev_0039_r2.png",
+    "data/weld/dev/images/dev_0040_r2.png",
+    "data/weld/dev/images/dev_0044_r2.png",
     "data/weld/dev/images/dev_0056_r2.png",
-    "data/weld/dev/images/dev_0057_r2.png",
-    "data/weld/dev/images/dev_0068_r2.png",
+    "data/weld/dev/images/dev_0061_r2.png",
+    "data/weld/dev/images/dev_0063_r2.png",
+    "data/weld/dev/images/dev_0069_r2.png",
+    "data/weld/dev/images/dev_0070_r2.png",
     "data/weld/dev/images/dev_0071_r2.png",
     "data/weld/dev/images/dev_0072_r2.png",
     "data/weld/dev/images/dev_0073_r2.png",
-    "data/weld/dev/images/dev_0075_r2.png"
+    "data/weld/dev/images/dev_0075_r2.png",
+    "data/weld/dev/images/dev_0077_r2.png"
   ],
   "outputs": [
     "outputs/dev/final_decisions.csv",
@@ -33,7 +44,7 @@
     "outputs/dev/run_args_review.json"
   ],
   "queue_sha256": {
-    "review_queue.csv": "3a1878cf5aac7887a8ee4b80600bbb8009894706134f5b0d970d7f68afedb2d3",
-    "first_decisions.csv": "4ecf0a82ed3b3b5e7110acde50a98d47d0f8f1a77f6fc1e0114ba14ce61387dd"
+    "review_queue.csv": "960fe45848c9c0dbd0e2445002d095745dc1723001099b06adbb103c5ea3bf76",
+    "first_decisions.csv": "099f7acfb8479eed82be66c5ad7a7b76a47f27a96554ea793aeabc56363bbaf0"
   }
 }

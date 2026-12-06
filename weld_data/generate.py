@@ -12,13 +12,14 @@ import shutil
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import cv2
+import matplotlib
 import numpy as np
-import PIL
+import pandas
 import yaml
-from PIL import Image
 
-from weld_common import (CONDITIONS, REPO_ROOT, load_yaml, posix, read_csv, read_json,
-                         sha256_file, write_csv, write_json)
+from weld_common import (CONDITIONS, REPO_ROOT, load_yaml, posix, read_bgr, read_csv, read_json,
+                         sha256_file, to_gray, write_csv, write_json, write_png)
 
 META_COLS = ["inspection_id", "weld_id", "split", "condition", "inspection_round", "pair_id",
              "source_photo", "width", "height", "image_path"]
@@ -92,8 +93,7 @@ class Zone:
 
 def _gray(tile: Tile, cache: dict) -> np.ndarray:
     if tile.name not in cache:
-        with Image.open(tile.path) as im:
-            cache[tile.name] = np.asarray(im.convert("L"), dtype=np.uint8)
+        cache[tile.name] = to_gray(read_bgr(tile.path))
     return cache[tile.name]
 
 
@@ -230,8 +230,7 @@ def assign_conditions(zones: list[Zone], plan, rng) -> None:
 
 # ----------------------------------------------------------------------------- writing
 def _save_png(arr: np.ndarray, path: Path) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    Image.fromarray(arr, mode="L").save(path, format="PNG", optimize=False, compress_level=6)
+    write_png(path, np.ascontiguousarray(arr))
 
 
 def write_split(name: str, zones: list[Zone], out_root: Path, seed: int, cfg: dict, cache: dict,
@@ -407,7 +406,9 @@ def write_manifest(out_root: Path, cfg: dict) -> None:
     write_json(out_root / "manifest.json", {
         "rule_version": cfg["rule_version"],
         "python": platform.python_version(),
-        "libraries": {"numpy": np.__version__, "pillow": PIL.__version__, "pyyaml": yaml.__version__},
+        "libraries": {"opencv-python-headless": cv2.__version__, "numpy": np.__version__,
+                      "pandas": pandas.__version__, "matplotlib": matplotlib.__version__,
+                      "pyyaml": yaml.__version__},
         "seed": cfg["seed"],
         "photo_assignment": cfg.get("_assignment", {}),
         "counts": split_counts(out_root),

@@ -1,0 +1,12 @@
+[Pass] 이미지 읽힘: 821장 모두 읽힘
+[Pass] 바운딩 박스 범위: 429개 모두 구역 범위 안
+[Pass] 변형 복제본 합침: 합친 뒤 조각 220개
+[Pass] 촬영본 겹침: 분할 사이 겹치는 촬영본 0개
+[Pass] 정상 구역 겹침: 결함 바운딩 박스와 겹치는 정상 구역 0개
+[Pass] 조건 값: 세 가지 이외의 값 0개
+[Pass] inspection_id 고유성: 중복 0개
+[Pass] split=train round1=549 defect=249 normal=300 standard=274 standard_defect=124 low_light=137 low_light_defect=62 glare=138 glare_defect=63
+[Pass] split=dev round1=78 defect=36 normal=42 standard=26 standard_defect=12 low_light=26 low_light_defect=12 glare=26 glare_defect=12
+[Pass] split=eval round1=78 defect=36 normal=42 standard=26 standard_defect=12 low_light=26 low_light_defect=12 glare=26 glare_defect=12
+[Pass] split=dry_run round1=8 defect=4 normal=4 standard=4 standard_defect=2 low_light=2 low_light_defect=1 glare=2 glare_defect=1
+validate: PASS (0 failed) exit_code=0
